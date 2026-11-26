@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-11-25 11:59:44 by ryi58813-->
+<!--Saved on 2026-12-02 10:32:58 by ryi58813-->
 <display version="2.0.0">
   <name>CRYOCOOLER XV $(P)</name>
   <x>4</x>
-  <y use_class="true">0</y>
-  <width>1399</width>
-  <height>959</height>
-  <background_color use_class="true">
+  <width>1300</width>
+  <height>1060</height>
+  <background_color>
     <color name="Read_Background" red="240" green="240" blue="240">
     </color>
   </background_color>
@@ -27,18 +26,19 @@
     <y>25</y>
     <width>240</width>
     <height>50</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="29" green="41" blue="69">
       </color>
     </background_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="rectangle" version="2.0.0">
     <name>EDM activeRectangleClass</name>
@@ -81,19 +81,20 @@
     <y>25</y>
     <width>240</width>
     <height>50</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="29" green="41" blue="69">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
@@ -110,18 +111,19 @@
     <y>25</y>
     <width>78</width>
     <height>50</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="29" green="41" blue="69">
       </color>
     </background_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="rectangle" version="2.0.0">
     <name>EDM activeRectangleClass</name>
@@ -287,9 +289,10 @@
         </deselected_color>
       </tab>
     </tabs>
+    <x>10</x>
     <y>80</y>
-    <width>1280</width>
-    <height>910</height>
+    <width>1255</width>
+    <height>965</height>
     <tab_width>0</tab_width>
     <tab_height>0</tab_height>
     <scripts>
@@ -306,23 +309,15 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
     <text></text>
     <width>1280</width>
     <height>25</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="29" green="41" blue="69">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
     <transparent>false</transparent>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
@@ -338,18 +333,19 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
     <y>25</y>
     <width>240</width>
     <height>50</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="29" green="41" blue="69">
       </color>
     </background_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
@@ -366,18 +362,19 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
     <y>25</y>
     <width>240</width>
     <height>50</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="29" green="41" blue="69">
       </color>
     </background_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
@@ -394,18 +391,19 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
     <y>25</y>
     <width>240</width>
     <height>50</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="29" green="41" blue="69">
       </color>
     </background_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="rectangle" version="2.0.0">
     <name>EDM activeRectangleClass</name>
@@ -496,16 +494,16 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
     <x>1180</x>
     <width>96</width>
     <height>22</height>
-    <style use_class="true">3</style>
-    <font use_class="true">
+    <style>3</style>
+    <font>
       <font family="Arial" style="REGULAR" size="15.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="29" green="41" blue="69">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color name="Read_Background" red="240" green="240" blue="240">
       </color>
     </background_color>
@@ -519,22 +517,14 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
       <height>12</height>
       <numBits>1</numBits>
       <square>true</square>
-      <off_color use_class="true">
+      <off_color>
         <color red="237" green="237" blue="237">
         </color>
       </off_color>
-      <on_color use_class="true">
+      <on_color>
         <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
-      <foreground_color use_class="true">
-        <color name="Text" red="0" green="0" blue="0">
-        </color>
-      </foreground_color>
-      <font use_class="true">
-        <font name="Default" family="Liberation Sans" style="REGULAR" size="14.0">
-        </font>
-      </font>
     </widget>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
@@ -543,23 +533,15 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
       <y>5</y>
       <width>62</width>
       <height>16</height>
-      <font use_class="true">
+      <font>
         <font family="Arial" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="29" green="41" blue="69">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="label" version="2.0.0">
@@ -567,23 +549,15 @@ widget.setPropertyValue('active_tab', PVUtil.getInt(pvs[0]))
     <text>Error! No connection to PLC!</text>
     <width>480</width>
     <height>25</height>
-    <font use_class="true">
+    <font>
       <font family="Arial" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="29" green="41" blue="69">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
     <transparent>false</transparent>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
         <exp bool_exp="pv0&gt;=0.0 &amp;&amp; pv0&lt;1.0">
