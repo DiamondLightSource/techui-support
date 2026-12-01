@@ -1,7 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-02-09 13:19:57 by kgv66629-->
+<!--Saved on 2026-12-01 10:24:41 by sfx44126-->
 <display version="2.0.0">
   <name>Motorised Filter Flipper</name>
+  <y use_class="true">0</y>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
   <widget type="label" version="2.0.0">
     <name>Title</name>
     <text>$(P)</text>
@@ -9,10 +14,22 @@
     <y>20</y>
     <width>200</width>
     <height>70</height>
-    <font>
-      <font name="Header 1" family="Liberation Sans" style="BOLD" size="22.0">
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>Action Button</name>
@@ -22,6 +39,18 @@
     <y>60</y>
     <width>210</width>
     <height>50</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
+      </color>
+    </background_color>
   </widget>
   <widget type="led" version="2.0.0">
     <name>LED</name>
@@ -30,6 +59,18 @@
     <y>123</y>
     <width>30</width>
     <height>30</height>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255">
+      </color>
+    </on_color>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="12.0">
+      </font>
+    </font>
   </widget>
   <widget type="label" version="2.0.0">
     <name>Label</name>
@@ -38,5 +79,21 @@
     <y>129</y>
     <width>196</width>
     <height>30</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
 </display>
