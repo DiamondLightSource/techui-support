@@ -139,6 +139,15 @@ support_modules:
       - file: currAmp/CurrAmp-embed.bob
         type: embedded
 
+  quadEM.TetrAMM:
+    prefix: "{{ P }}"
+    macros:
+      - P
+      - R
+    screens:
+      - file: quadEM/quadEM.bob
+        type: embedded
+
   # Motion Controllers
 
   pmac.dls_pmac_asyn_motor:

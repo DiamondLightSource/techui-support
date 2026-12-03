@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-03 09:00:56 by ryi58813-->
+<display version="2.0.0">
+  <name>quadEM TimeSeriesPlot</name>
+  <x>2253</x>
+  <y use_class="true">0</y>
+  <width>610</width>
+  <height>380</height>
+  <background_color use_class="true">
+    <color name="Read_Background" red="240" green="240" blue="240" />
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <width>621</width>
+    <height>31</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="CO title" red="169" green="210" blue="240">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="CO title" red="169" green="210" blue="240">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>$(P)$(R)$(M) Time Series</text>
+    <y>5</y>
+    <width>620</width>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Arial" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="29" green="41" blue="69" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="xyplot" version="3.0.0">
+    <name>EDM xyGraphClass</name>
+    <x>5</x>
+    <y>40</y>
+    <width>600</width>
+    <foreground_color use_class="true">
+      <color red="29" green="41" blue="69" />
+    </foreground_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+    <title>$(P)$(R)$(M)</title>
+    <title_font>
+      <font family="arial" style="BOLD" size="14.0">
+      </font>
+    </title_font>
+    <show_legend>false</show_legend>
+    <x_axis>
+      <title>Time (s)</title>
+      <autoscale>true</autoscale>
+      <log_scale>false</log_scale>
+      <minimum>0.0</minimum>
+      <maximum>100.0</maximum>
+      <show_grid>false</show_grid>
+      <title_font>
+        <font family="arial" style="BOLD" size="14.0">
+        </font>
+      </title_font>
+      <scale_font>
+        <font family="arial" style="BOLD" size="14.0">
+        </font>
+      </scale_font>
+      <visible>true</visible>
+    </x_axis>
+    <y_axes>
+      <y_axis>
+        <title>Amplitude</title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>100.0</maximum>
+        <show_grid>false</show_grid>
+        <title_font>
+          <font family="arial" style="BOLD" size="14.0">
+          </font>
+        </title_font>
+        <scale_font>
+          <font family="arial" style="BOLD" size="14.0">
+          </font>
+        </scale_font>
+        <on_right>false</on_right>
+        <visible>true</visible>
+        <color>
+          <color name="Black" red="0" green="0" blue="0">
+          </color>
+        </color>
+      </y_axis>
+      <y_axis>
+        <title />
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>100.0</maximum>
+        <show_grid>false</show_grid>
+        <title_font>
+          <font family="arial" style="BOLD" size="14.0">
+          </font>
+        </title_font>
+        <scale_font>
+          <font family="arial" style="BOLD" size="14.0">
+          </font>
+        </scale_font>
+        <on_right>false</on_right>
+        <visible>false</visible>
+        <color>
+          <color name="Text" red="0" green="0" blue="0">
+          </color>
+        </color>
+      </y_axis>
+    </y_axes>
+    <traces>
+      <trace>
+        <name />
+        <x_pv>$(P)$(R)TS:TSTimeAxis</x_pv>
+        <y_pv>$(P)$(R)TS:$(M):TimeSeries</y_pv>
+        <err_pv />
+        <axis>0</axis>
+        <trace_type>1</trace_type>
+        <color>
+          <color name="Red LED: Off" red="128" green="0" blue="0">
+          </color>
+        </color>
+        <line_width>1</line_width>
+        <line_style>0</line_style>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>true</visible>
+      </trace>
+    </traces>
+  </widget>
+</display>
