@@ -148,6 +148,15 @@ support_modules:
       - file: quadEM/quadEM.bob
         type: embedded
 
+  water.flow:
+    prefix: "{{ P }}{{ Q }}"
+    macros:
+      - P
+      - Q
+    screens:
+      - file: water/flow-embed.bob
+        type: embedded
+
   dlsPLC.temperature:
     prefix: "{{ device }}"
     macros:

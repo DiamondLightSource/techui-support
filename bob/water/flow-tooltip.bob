@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-03 14:41:31 by ryi58813-->
+<display version="2.0.0">
+  <name>Tooltip</name>
+  <x>417</x>
+  <y use_class="true">0</y>
+  <width>215</width>
+  <height>145</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250" />
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="polyline" version="2.0.0">
+    <name>EDM activeLineClass</name>
+    <x>1</x>
+    <y>1</y>
+    <width>215</width>
+    <height>145</height>
+    <points>
+      <point x="0.0" y="145.0">
+      </point>
+      <point x="0.0" y="0.0">
+      </point>
+      <point x="215.0" y="0.0">
+      </point>
+    </points>
+    <line_width>2</line_width>
+    <line_color>
+      <color name="Top Shadow" red="236" green="236" blue="236">
+      </color>
+    </line_color>
+    <arrow_length>15</arrow_length>
+  </widget>
+  <widget type="polyline" version="2.0.0">
+    <name>EDM activeLineClass</name>
+    <width>214</width>
+    <height>144</height>
+    <points>
+      <point x="0.0" y="144.0">
+      </point>
+      <point x="214.0" y="144.0">
+      </point>
+      <point x="214.0" y="0.0">
+      </point>
+    </points>
+    <line_width>2</line_width>
+    <line_color>
+      <color name="Bottom Shadow" red="90" green="90" blue="90">
+      </color>
+    </line_color>
+    <arrow_length>15</arrow_length>
+  </widget>
+  <widget type="polyline" version="2.0.0">
+    <name>EDM activeLineClass</name>
+    <x>130</x>
+    <y>20</y>
+    <width>35</width>
+    <height>45</height>
+    <points>
+      <point x="35.0" y="0.0">
+      </point>
+      <point x="0.0" y="45.0">
+      </point>
+    </points>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <arrows>2</arrows>
+    <arrow_length>15</arrow_length>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Flow
+Status</text>
+    <x>165</x>
+    <y>10</y>
+    <width>36</width>
+    <height>28</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activeSymbolClass</name>
+    <file>symbols-traffic-light-symbol.bob</file>
+    <x>190</x>
+    <y>45</y>
+    <width>20</width>
+    <height>20</height>
+    <resize>3</resize>
+    <group_name>EDM Group 0</group_name>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text># pvs[0] = loc://dummy5(5)
+from org.csstudio.display.builder.runtime.script import PVUtil
+val = PVUtil.getDouble(pvs[0])
+if -1.0 &lt;= val &lt; 0.0:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+elif 0.0 &lt;= val &lt; 3.0:
+    widget.setPropertyValue('group_name', 'EDM Group 1')
+elif 4.0 &lt;= val &lt; 5.0:
+    widget.setPropertyValue('group_name', 'EDM Group 2')
+elif 3.0 &lt;= val &lt; 4.0:
+    widget.setPropertyValue('group_name', 'EDM Group 3')
+else:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+</text>
+        <pv_name>loc://dummy5(5)</pv_name>
+      </script>
+    </scripts>
+    <tooltip>loc://dummy5(5)</tooltip>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Invalid:</text>
+    <x>150</x>
+    <y>45</y>
+    <width>40</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Good:</text>
+    <x>150</x>
+    <y>70</y>
+    <width>40</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activeSymbolClass</name>
+    <file>symbols-traffic-light-symbol.bob</file>
+    <x>190</x>
+    <y>70</y>
+    <width>20</width>
+    <height>20</height>
+    <resize>3</resize>
+    <group_name>EDM Group 0</group_name>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text># pvs[0] = loc://dummy0(0)
+from org.csstudio.display.builder.runtime.script import PVUtil
+val = PVUtil.getDouble(pvs[0])
+if -1.0 &lt;= val &lt; 0.0:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+elif 0.0 &lt;= val &lt; 3.0:
+    widget.setPropertyValue('group_name', 'EDM Group 1')
+elif 4.0 &lt;= val &lt; 5.0:
+    widget.setPropertyValue('group_name', 'EDM Group 2')
+elif 3.0 &lt;= val &lt; 4.0:
+    widget.setPropertyValue('group_name', 'EDM Group 3')
+else:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+</text>
+        <pv_name>loc://dummy0(0)</pv_name>
+      </script>
+    </scripts>
+    <tooltip>loc://dummy0(0)</tooltip>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activeSymbolClass</name>
+    <file>symbols-traffic-light-symbol.bob</file>
+    <x>190</x>
+    <y>95</y>
+    <width>20</width>
+    <height>20</height>
+    <resize>3</resize>
+    <group_name>EDM Group 0</group_name>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text># pvs[0] = loc://dummy4(4)
+from org.csstudio.display.builder.runtime.script import PVUtil
+val = PVUtil.getDouble(pvs[0])
+if -1.0 &lt;= val &lt; 0.0:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+elif 0.0 &lt;= val &lt; 3.0:
+    widget.setPropertyValue('group_name', 'EDM Group 1')
+elif 4.0 &lt;= val &lt; 5.0:
+    widget.setPropertyValue('group_name', 'EDM Group 2')
+elif 3.0 &lt;= val &lt; 4.0:
+    widget.setPropertyValue('group_name', 'EDM Group 3')
+else:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+</text>
+        <pv_name>loc://dummy4(4)</pv_name>
+      </script>
+    </scripts>
+    <tooltip>loc://dummy4(4)</tooltip>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Low Flow:</text>
+    <x>120</x>
+    <y>95</y>
+    <width>70</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Low Low Flow:</text>
+    <x>110</x>
+    <y>120</y>
+    <width>80</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activeSymbolClass</name>
+    <file>symbols-traffic-light-symbol.bob</file>
+    <x>190</x>
+    <y>120</y>
+    <width>20</width>
+    <height>20</height>
+    <resize>3</resize>
+    <group_name>EDM Group 0</group_name>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text># pvs[0] = loc://dummy3(3)
+from org.csstudio.display.builder.runtime.script import PVUtil
+val = PVUtil.getDouble(pvs[0])
+if -1.0 &lt;= val &lt; 0.0:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+elif 0.0 &lt;= val &lt; 3.0:
+    widget.setPropertyValue('group_name', 'EDM Group 1')
+elif 4.0 &lt;= val &lt; 5.0:
+    widget.setPropertyValue('group_name', 'EDM Group 2')
+elif 3.0 &lt;= val &lt; 4.0:
+    widget.setPropertyValue('group_name', 'EDM Group 3')
+else:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+</text>
+        <pv_name>loc://dummy3(3)</pv_name>
+      </script>
+    </scripts>
+    <tooltip>loc://dummy3(3)</tooltip>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activeSymbolClass</name>
+    <file>symbols-traffic-light-symbol.bob</file>
+    <x>120</x>
+    <y>65</y>
+    <width>20</width>
+    <height>20</height>
+    <resize>3</resize>
+    <group_name>EDM Group 0</group_name>
+    <scripts>
+      <script file="EmbeddedPy">
+        <text># pvs[0] = $(flow):LO
+# pvs[1] = $(flow):LOLO
+from org.csstudio.display.builder.runtime.script import PVUtil
+val = 0
+if PVUtil.getInt(pvs[0]) != 0:
+    val += 1
+if PVUtil.getInt(pvs[1]) != 0:
+    val += 2
+if -1.0 &lt;= val &lt; 0.0:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+elif 3.0 &lt;= val &lt; 4.0:
+    widget.setPropertyValue('group_name', 'EDM Group 1')
+elif 2.0 &lt;= val &lt; 3.0:
+    widget.setPropertyValue('group_name', 'EDM Group 2')
+elif 0.0 &lt;= val &lt; 2.0:
+    widget.setPropertyValue('group_name', 'EDM Group 3')
+else:
+    widget.setPropertyValue('group_name', 'EDM Group 0')
+</text>
+        <pv_name>$(flow):LO</pv_name>
+        <pv_name>$(flow):LOLO</pv_name>
+      </script>
+    </scripts>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <file>generic-flow-config.bob</file>
+        <macros>
+          <flow>$(flow)</flow>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>$(label): </text>
+    <x>50</x>
+    <y>65</y>
+    <width>68</width>
+    <height>20</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249" />
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Flow Label:
+Click to bring
+up setup screen</text>
+    <x>5</x>
+    <y>95</y>
+    <width>88</width>
+    <height>42</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="polyline" version="2.0.0">
+    <name>EDM activeLineClass</name>
+    <x>80</x>
+    <y>85</y>
+    <width>10</width>
+    <height>35</height>
+    <points>
+      <point x="0.0" y="35.0">
+      </point>
+      <point x="10.0" y="0.0">
+      </point>
+    </points>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <arrows>2</arrows>
+    <arrow_length>15</arrow_length>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Help</text>
+    <x>60</x>
+    <y>5</y>
+    <width>70</width>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <transparent>false</transparent>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+</display>

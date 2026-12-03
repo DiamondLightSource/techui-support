@@ -1,161 +1,140 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-01 11:29:48 by sfx44126-->
+<!--Saved on 2026-12-03 15:28:02 by ryi58813-->
 <display version="2.0.0">
-  <name>Flow Config</name>
-  <y use_class="true">0</y>
+  <name>Device - $(P)</name>
+  <x>800</x>
   <width>255</width>
   <height>115</height>
-  <background_color use_class="true">
+  <background_color>
     <color red="245" green="247" blue="250">
     </color>
   </background_color>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
+  <widget type="led" version="2.0.0">
+    <name>LED</name>
+    <class>GOOD_BAD</class>
+    <pv_name>$(P)$(Q):LO</pv_name>
+    <x>85</x>
+    <y>55</y>
+    <off_color use_class="true">
+      <color name="OK" red="0" green="255" blue="0">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color name="MAJOR" red="255" green="0" blue="0">
+      </color>
+    </on_color>
+  </widget>
+  <widget type="led" version="2.0.0">
+    <name>LED</name>
+    <class>GOOD_BAD</class>
+    <pv_name>$(P)$(Q):LOLO</pv_name>
+    <x>225</x>
+    <y>55</y>
+    <off_color use_class="true">
+      <color name="OK" red="0" green="255" blue="0">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color name="MAJOR" red="255" green="0" blue="0">
+      </color>
+    </on_color>
+  </widget>
   <widget type="label" version="2.0.0">
-    <name>Label</name>
-    <class>TITLE</class>
-    <text>$(P):WF:$(id)</text>
-    <width>255</width>
-    <height>31</height>
-    <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="22.0">
+    <name>EDM activeXTextClass</name>
+    <text>Low Flow:</text>
+    <x>5</x>
+    <y>55</y>
+    <width>75</width>
+    <font>
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Low Low Flow:</text>
+    <x>110</x>
+    <y>55</y>
+    <width>110</width>
+    <font>
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="15" green="23" blue="42">
       </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
+    </foreground_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>$(label)</text>
+    <x>5</x>
+    <y>30</y>
+    <width>245</width>
+    <height>15</height>
+    <font>
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
   </widget>
   <widget type="action_button" version="3.0.0">
-    <name>Action Button</name>
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Display</description>
+        <file>$(dom)-interlocks.bob</file>
+        <target>tab</target>
+      </action>
+    </actions>
     <text>Interlocks</text>
-    <x>10</x>
-    <y>80</y>
+    <x>5</x>
+    <y>85</y>
+    <width>115</width>
     <height>25</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>
   </widget>
   <widget type="label" version="2.0.0">
-    <name>Label_1</name>
-    <text>Flow $(id)</text>
-    <x>95</x>
-    <y>35</y>
-    <width>70</width>
+    <name>Title</name>
+    <class>TITLE</class>
+    <text>$(P)$(Q)</text>
+    <x use_class="true">0</x>
+    <y use_class="true">0</y>
+    <width>255</width>
+    <height>31</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0">
+      <font name="Header 1" family="Liberation Sans" style="BOLD" size="22.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
+      <color name="Text" red="0" green="0" blue="0">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_2</name>
-    <text>Low Flow:</text>
-    <x>10</x>
-    <y>55</y>
-    <width>70</width>
-    <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0">
-      </font>
-    </font>
-    <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
-    </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
-  </widget>
-  <widget type="label" version="2.0.0">
-    <name>Label_3</name>
-    <text>Low Low Flow:</text>
-    <x>120</x>
-    <y>55</y>
-    <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0">
-      </font>
-    </font>
-    <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
-    </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
-  </widget>
-  <widget type="led" version="2.0.0">
-    <name>LED_1</name>
-    <pv_name>$(P):WF:$(id):LOLO</pv_name>
-    <x>220</x>
-    <y>55</y>
-    <off_color use_class="true">
+    <background_color>
       <color name="Transparent" red="255" green="255" blue="255" alpha="0">
       </color>
-    </off_color>
-    <on_color use_class="true">
-      <color name="Write_Background" red="128" green="255" blue="255">
-      </color>
-    </on_color>
-    <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="12.0">
-      </font>
-    </font>
-  </widget>
-  <widget type="led" version="2.0.0">
-    <name>LED</name>
-    <pv_name>$(P):WF:$(id):LO</pv_name>
-    <x>80</x>
-    <y>55</y>
-    <off_color use_class="true">
-      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
-      </color>
-    </off_color>
-    <on_color use_class="true">
-      <color name="Write_Background" red="128" green="255" blue="255">
-      </color>
-    </on_color>
-    <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="12.0">
-      </font>
-    </font>
+    </background_color>
+    <transparent use_class="true">true</transparent>
   </widget>
 </display>
