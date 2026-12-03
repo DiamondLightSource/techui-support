@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-01 11:29:31 by sfx44126-->
 <display version="2.0.0">
   <name>vaccumValveInterlocks</name>
+  <y use_class="true">0</y>
   <width>301</width>
   <height>466</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
   <grid_color>
     <color red="127" green="127" blue="127">
     </color>
@@ -14,12 +20,21 @@
     <width>10</width>
     <height>10</height>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Detail</name>
     <width>301</width>
     <height>114</height>
-    <background_color>
-      <color name="Read_Background" red="240" green="240" blue="240">
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
     <widget type="label" version="2.0.0">
@@ -27,8 +42,22 @@
       <text>Status</text>
       <width>135</width>
       <height>25</height>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle_36</name>
@@ -52,22 +81,22 @@
       <x>140</x>
       <y>3</y>
       <width>120</width>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="12.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -78,8 +107,22 @@
       <y>26</y>
       <width>130</width>
       <height>25</height>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle_37</name>
@@ -103,22 +146,22 @@
       <x>140</x>
       <y>29</y>
       <width>120</width>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="12.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -129,8 +172,22 @@
       <y>52</y>
       <width>130</width>
       <height>25</height>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="rectangle" version="2.0.0">
       <name>Rectangle_38</name>
@@ -154,33 +211,42 @@
       <x>140</x>
       <y>55</y>
       <width>120</width>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="12.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Interlocks</name>
     <y>114</y>
     <width>152</width>
     <height>350</height>
-    <background_color>
-      <color name="Read_Background" red="240" green="240" blue="240">
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
     <widget type="byte_monitor" version="2.0.0">
@@ -191,14 +257,22 @@
       <height>240</height>
       <numBits>16</numBits>
       <horizontal>false</horizontal>
-      <off_color>
-        <color red="89" green="0" blue="0">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
-        <color name="MAJOR" red="255" green="0" blue="0">
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="byte_monitor" version="2.0.0">
       <name>Byte Monitor_1</name>
@@ -209,14 +283,22 @@
       <height>240</height>
       <numBits>16</numBits>
       <horizontal>false</horizontal>
-      <off_color>
-        <color red="120" green="125" blue="0">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="byte_monitor" version="2.0.0">
       <name>Byte Monitor_2</name>
@@ -227,14 +309,22 @@
       <height>240</height>
       <numBits>16</numBits>
       <horizontal>false</horizontal>
-      <off_color>
-        <color red="0" green="105" blue="0">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
-        <color red="0" green="255" blue="0">
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="polyline" version="2.0.0">
       <name>Polyline_6</name>
@@ -286,12 +376,22 @@
       <x>43</x>
       <width>40</width>
       <height>14</height>
-      <font>
-        <font family="Liberation Sans" style="REGULAR" size="9.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_4</name>
@@ -300,12 +400,22 @@
       <y>10</y>
       <width>30</width>
       <height>14</height>
-      <font>
-        <font family="Liberation Sans" style="REGULAR" size="9.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_5</name>
@@ -314,12 +424,22 @@
       <y>21</y>
       <width>40</width>
       <height>14</height>
-      <font>
-        <font family="Liberation Sans" style="REGULAR" size="9.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Pressure_1</name>
@@ -328,22 +448,22 @@
       <y>40</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -354,22 +474,22 @@
       <y>55</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -380,22 +500,22 @@
       <y>69</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -406,22 +526,22 @@
       <y>84</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -432,22 +552,22 @@
       <y>100</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -458,22 +578,22 @@
       <y>115</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -484,22 +604,22 @@
       <y>130</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -510,22 +630,22 @@
       <y>145</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -536,22 +656,22 @@
       <y>160</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -562,22 +682,22 @@
       <y>175</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -588,22 +708,22 @@
       <y>189</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -614,22 +734,22 @@
       <y>204</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -640,22 +760,22 @@
       <y>220</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -666,22 +786,22 @@
       <y>235</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -692,22 +812,22 @@
       <y>250</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -718,22 +838,22 @@
       <y>266</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -743,16 +863,37 @@
       <y>294</y>
       <width>90</width>
       <height>20</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
+        </color>
+      </background_color>
     </widget>
   </widget>
-  <widget type="group" version="2.0.0">
+  <widget type="group" version="3.0.0">
     <name>Gauge Interlocks</name>
     <x>149</x>
     <y>114</y>
     <width>152</width>
     <height>313</height>
-    <background_color>
-      <color name="Read_Background" red="240" green="240" blue="240">
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
     <widget type="label" version="2.0.0">
@@ -761,12 +902,22 @@
       <x>37</x>
       <width>40</width>
       <height>14</height>
-      <font>
-        <font family="Liberation Sans" style="REGULAR" size="9.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_7</name>
@@ -775,12 +926,22 @@
       <y>10</y>
       <width>30</width>
       <height>14</height>
-      <font>
-        <font family="Liberation Sans" style="REGULAR" size="9.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="polyline" version="2.0.0">
       <name>Polyline_8</name>
@@ -819,14 +980,22 @@
       <height>240</height>
       <numBits>16</numBits>
       <horizontal>false</horizontal>
-      <off_color>
-        <color red="89" green="0" blue="0">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
-        <color name="MAJOR" red="255" green="0" blue="0">
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="byte_monitor" version="2.0.0">
       <name>Byte Monitor_4</name>
@@ -837,14 +1006,22 @@
       <height>240</height>
       <numBits>16</numBits>
       <horizontal>false</horizontal>
-      <off_color>
-        <color red="120" green="125" blue="0">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>Pressure_18</name>
@@ -853,22 +1030,22 @@
       <y>39</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -879,22 +1056,22 @@
       <y>54</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -905,22 +1082,22 @@
       <y>68</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -931,22 +1108,22 @@
       <y>83</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -957,22 +1134,22 @@
       <y>99</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -983,22 +1160,22 @@
       <y>114</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1009,22 +1186,22 @@
       <y>129</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1035,22 +1212,22 @@
       <y>144</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1061,22 +1238,22 @@
       <y>159</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1087,22 +1264,22 @@
       <y>174</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1113,22 +1290,22 @@
       <y>188</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1139,22 +1316,22 @@
       <y>203</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1165,22 +1342,22 @@
       <y>219</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1191,22 +1368,22 @@
       <y>234</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1217,22 +1394,22 @@
       <y>249</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1243,22 +1420,22 @@
       <y>265</y>
       <width>60</width>
       <height>11</height>
-      <font>
-        <font family="Monospaced" style="REGULAR" size="8.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color name="ActiveText" red="255" green="255" blue="0">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color red="76" green="100" blue="171">
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>

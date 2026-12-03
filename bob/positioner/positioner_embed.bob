@@ -42,7 +42,7 @@
             <P>$(P)</P>
             <MP>$(MP)</MP>
           </macros>
-          <target>tab</target>
+          <target>replace</target>
         </action>
       </actions>
       <text>Names</text>
@@ -149,7 +149,7 @@
             <MP>$(MP)</MP>
             <filename>$(filename)</filename>
           </macros>
-          <target>tab</target>
+          <target>replace</target>
         </action>
       </actions>
       <text>Values</text>

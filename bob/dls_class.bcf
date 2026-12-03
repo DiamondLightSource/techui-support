@@ -4,7 +4,7 @@
   <name>Widget Classes</name>
   <y use_class="true">0</y>
   <background_color use_class="true">
-    <color name="Read_Background" red="240" green="240" blue="240">
+    <color red="245" green="247" blue="250">
     </color>
   </background_color>
   <widget type="action_button" version="3.0.0">
@@ -14,15 +14,15 @@
     <width>170</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="255" green="255" blue="255">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>
@@ -34,15 +34,15 @@
     <width>170</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="255" green="255" blue="255">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>
@@ -53,11 +53,11 @@
     <width>180</width>
     <height>38</height>
     <font use_class="true">
-      <font family="Arial" style="BOLD" size="22.0">
+      <font family="Cantarell" style="BOLD" size="22.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -77,11 +77,11 @@
     <width>124</width>
     <height>23</height>
     <font use_class="true">
-      <font family="Arial" style="BOLD" size="24.0">
+      <font family="Cantarell" style="BOLD" size="24.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -101,11 +101,11 @@
     <width>124</width>
     <height>23</height>
     <font use_class="true">
-      <font family="Arial" style="BOLD" size="18.0">
+      <font family="Cantarell" style="BOLD" size="18.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -124,11 +124,11 @@
     <y>150</y>
     <width>116</width>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -147,15 +147,15 @@
     <width>340</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color name="Text" red="0" green="0" blue="0">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="255" green="255" blue="255">
+      <color red="229" green="235" blue="255">
       </color>
     </background_color>
     <precision use_class="true">-1</precision>
@@ -176,15 +176,15 @@
     <width>340</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color name="Text" red="0" green="0" blue="0">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="184" green="195" blue="223">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision use_class="true">-1</precision>
@@ -194,7 +194,7 @@
     <enabled use_class="true">false</enabled>
     <border_width use_class="true">2</border_width>
     <border_color use_class="true">
-      <color red="184" green="195" blue="223">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
@@ -205,7 +205,7 @@
     <width>40</width>
     <height>40</height>
     <off_color use_class="true">
-      <color red="237" green="237" blue="237">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
       </color>
     </off_color>
     <on_color use_class="true">
@@ -213,7 +213,7 @@
       </color>
     </on_color>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="12.0">
       </font>
     </font>
   </widget>
@@ -225,19 +225,19 @@
     <width>78</width>
     <height>20</height>
     <off_color use_class="true">
-      <color red="237" green="237" blue="237">
+      <color red="229" green="235" blue="255">
       </color>
     </off_color>
     <on_color use_class="true">
-      <color red="0" green="222" blue="0">
+      <color red="37" green="99" blue="235">
       </color>
     </on_color>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
   </widget>
@@ -249,19 +249,19 @@
     <height>220</height>
     <style use_class="true">0</style>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="15.0">
+      <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <line_color>
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </line_color>
     <background_color use_class="true">
-      <color name="Read_Background" red="240" green="240" blue="240">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
   </widget>
@@ -270,19 +270,19 @@
     <x>630</x>
     <y>48</y>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
+      <color red="229" green="235" blue="255">
       </color>
     </background_color>
     <selected_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
+      <color red="37" green="99" blue="235">
       </color>
     </selected_color>
     <items>
@@ -297,21 +297,21 @@
     <width>170</width>
     <height>30</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color name="Text" red="0" green="0" blue="0">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="184" green="195" blue="223">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <horizontal_alignment use_class="true">1</horizontal_alignment>
     <vertical_alignment use_class="true">1</vertical_alignment>
     <border_color use_class="true">
-      <color red="196" green="196" blue="196">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
@@ -334,7 +334,7 @@
     <width>405</width>
     <height>150</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
   </widget>
@@ -346,11 +346,11 @@
     <width>345</width>
     <height>212</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -381,7 +381,7 @@
     <y>83</y>
     <height>40</height>
     <off_color use_class="true">
-      <color red="237" green="237" blue="237">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
       </color>
     </off_color>
     <on_color use_class="true">
@@ -389,11 +389,11 @@
       </color>
     </on_color>
     <foreground_color use_class="true">
-      <color name="Text" red="0" green="0" blue="0">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <font use_class="true">
-      <font name="Default" family="Liberation Sans" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
   </widget>
@@ -413,7 +413,7 @@
       </color>
     </on_color>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
@@ -421,7 +421,7 @@
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
   </widget>
@@ -441,11 +441,11 @@
       </color>
     </on_color>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -460,11 +460,11 @@
     <width>225</width>
     <height>40</height>
     <fill_color use_class="true">
-      <color red="76" green="100" blue="171">
+      <color red="37" green="99" blue="235">
       </color>
     </fill_color>
     <background_color use_class="true">
-      <color red="250" green="250" blue="250">
+      <color red="226" green="232" blue="240">
       </color>
     </background_color>
   </widget>
@@ -489,11 +489,11 @@
       <minimum>0.0</minimum>
       <maximum>100.0</maximum>
       <title_font>
-        <font family="Arial" style="BOLD" size="14.0">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </title_font>
       <scale_font>
-        <font name="Default" family="Liberation Sans" style="REGULAR" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </scale_font>
     </x_axis>
@@ -503,11 +503,11 @@
       <minimum>0.0</minimum>
       <maximum>100.0</maximum>
       <title_font>
-        <font family="Arial" style="BOLD" size="14.0">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </title_font>
       <scale_font>
-        <font name="Default" family="Liberation Sans" style="REGULAR" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </scale_font>
     </y_axis>
@@ -529,15 +529,15 @@ $(actions)</tooltip>
     <width>231</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
+      <color red="229" green="235" blue="255">
       </color>
     </background_color>
     <items>
@@ -566,9 +566,13 @@ $(actions)</tooltip>
     <width>120</width>
     <height>30</height>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
   </widget>
   <widget type="xyplot" version="3.0.0">
     <name>DEFAULT</name>
@@ -577,7 +581,7 @@ $(actions)</tooltip>
     <width>230</width>
     <height>240</height>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
   </widget>
@@ -706,11 +710,11 @@ $(actions)</tooltip>
     <width>140</width>
     <height>60</height>
     <font use_class="true">
-      <font family="Arial" style="BOLD" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -744,19 +748,19 @@ $(actions)</tooltip>
     <height>90</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="15.0">
+      <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <line_color>
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </line_color>
     <background_color use_class="true">
-      <color name="Read_Background" red="240" green="240" blue="240">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
   </widget>
@@ -768,20 +772,141 @@ $(actions)</tooltip>
     <height>90</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="15.0">
+      <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <line_color>
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </line_color>
     <background_color use_class="true">
-      <color name="Read_Background" red="240" green="240" blue="240">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>MINOR</name>
+    <x>30</x>
+    <y>860</y>
+    <height>40</height>
+    <off_color use_class="true">
+      <color red="253" green="230" blue="138">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color red="245" green="158" blue="11">
+      </color>
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>MAJOR</name>
+    <x>30</x>
+    <y>910</y>
+    <height>40</height>
+    <off_color use_class="true">
+      <color red="252" green="165" blue="165">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color red="220" green="38" blue="38">
+      </color>
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>INFO</name>
+    <x>30</x>
+    <y>960</y>
+    <height>40</height>
+    <off_color use_class="true">
+      <color red="219" green="234" blue="254">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color red="37" green="99" blue="235">
+      </color>
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>HEADING</name>
+    <text>Heading</text>
+    <x>1100</x>
+    <y>48</y>
+    <width>116</width>
+    <height>30</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <transparent use_class="true">false</transparent>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>GROUP_LABEL</name>
+    <text>Group Label</text>
+    <x>1100</x>
+    <y>98</y>
+    <width>116</width>
+    <height>30</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <transparent use_class="true">false</transparent>
+    <border_width use_class="true">1</border_width>
+    <border_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </border_color>
   </widget>
 </display>

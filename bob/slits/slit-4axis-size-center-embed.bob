@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-08-12 14:40:51 by ryi58813-->
+<!--Saved on 2026-12-01 11:27:49 by sfx44126-->
 <display version="2.0.0">
   <name>slit-4axis-size-center-embed</name>
   <y use_class="true">0</y>
   <width>750</width>
   <height>500</height>
   <background_color use_class="true">
-    <color name="Read_Background" red="240" green="240" blue="240">
+    <color red="245" green="247" blue="250">
     </color>
   </background_color>
   <grid_step_x>5</grid_step_x>
@@ -17,15 +17,15 @@
     <height>470</height>
     <style use_class="true">0</style>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="15.0">
+      <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Read_Background" red="240" green="240" blue="240">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
     <widget type="embedded" version="2.0.0">
@@ -93,15 +93,15 @@
       <height>195</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Arial" style="REGULAR" size="15.0">
+        <font family="Cantarell" style="REGULAR" size="16.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="29" green="41" blue="69">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color name="Read_Background" red="240" green="240" blue="240">
+        <color red="246" green="247" blue="249">
         </color>
       </background_color>
       <transparent>true</transparent>

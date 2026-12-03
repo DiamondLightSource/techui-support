@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-01-21 16:14:47 by uns32131-->
+<!--Saved on 2026-11-30 16:37:05 by sfx44126-->
 <display version="2.0.0">
   <name>Camera Screen</name>
+  <y use_class="true">0</y>
   <width>880</width>
   <height>470</height>
-  <background_color>
-    <color name="Read_Background" red="240" green="240" blue="240">
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
     </color>
   </background_color>
   <actions>
@@ -16,41 +17,44 @@
     <name>CAMERA</name>
     <width>410</width>
     <height>331</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="15.0">
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
-    <foreground_color>
-      <color red="29" green="41" blue="69">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <line_color>
       <color red="29" green="41" blue="69">
       </color>
     </line_color>
-    <background_color>
-      <color name="Read_Background" red="240" green="240" blue="240">
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="label" version="2.0.0">
       <name>Label_1</name>
-      <class>Label</class>
       <text>Acquire</text>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -59,18 +63,22 @@
       <x>140</x>
       <y>25</y>
       <width>235</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -80,14 +88,22 @@
       <x>308</x>
       <width>20</width>
       <numBits>1</numBits>
-      <off_color>
-        <color red="237" green="237" blue="237">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
+      <on_color use_class="true">
         <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="byte_monitor" version="2.0.0">
       <name>Array Callbacks</name>
@@ -96,14 +112,22 @@
       <y>50</y>
       <width>20</width>
       <numBits>1</numBits>
-      <off_color>
-        <color red="237" green="237" blue="237">
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
         </color>
       </off_color>
-      <on_color>
+      <on_color use_class="true">
         <color name="Write_Background" red="128" green="255" blue="255">
         </color>
       </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
     </widget>
     <widget type="choice" version="2.0.0">
       <name>Array Callbacks_1</name>
@@ -112,20 +136,20 @@
       <y>50</y>
       <width>126</width>
       <height>20</height>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Background" red="255" green="255" blue="255">
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <selected_color>
-        <color name="Background" red="255" green="255" blue="255">
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235">
         </color>
       </selected_color>
       <items>
@@ -135,214 +159,234 @@
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_15</name>
-      <class>Label</class>
       <text>Array Counter</text>
       <y>25</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_16</name>
-      <class>Label</class>
       <text>Array Callbacks</text>
       <y>50</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_17</name>
-      <class>Label</class>
       <text>Acquire Time</text>
       <y>75</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_18</name>
-      <class>Label</class>
       <text>Acquire Period</text>
       <y>100</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_19</name>
-      <class>Label</class>
       <text>Num Images Counter</text>
       <y>125</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_20</name>
-      <class>Label</class>
       <text>Num Images</text>
       <y>150</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_21</name>
-      <class>Label</class>
       <text>Num Exposures</text>
       <y>175</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_22</name>
-      <class>Label</class>
       <text>Image Mode</text>
       <y>200</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_23</name>
-      <class>Label</class>
       <text>Detector State</text>
       <x>5</x>
       <y>250</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_24</name>
-      <class>Label</class>
       <text>Status Message</text>
       <x>1</x>
       <y>275</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -351,18 +395,22 @@
       <x>260</x>
       <y>75</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -372,18 +420,22 @@
       <x>260</x>
       <y>100</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -393,18 +445,22 @@
       <x>260</x>
       <y>150</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -414,18 +470,22 @@
       <x>260</x>
       <y>175</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -436,16 +496,16 @@
       <y>200</y>
       <width>115</width>
       <height>20</height>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Background" red="255" green="255" blue="255">
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
       <items>
@@ -463,20 +523,20 @@
       <x>140</x>
       <width>126</width>
       <height>20</height>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Background" red="255" green="255" blue="255">
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <selected_color>
-        <color name="Background" red="255" green="255" blue="255">
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235">
         </color>
       </selected_color>
       <items>
@@ -650,17 +710,25 @@
       <x>140</x>
       <y>75</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="255" green="255" blue="255">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <border_width>1</border_width>
-      <border_color>
+      <precision use_class="true">-1</precision>
+      <show_units use_class="true">true</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <enabled use_class="true">true</enabled>
+      <border_width use_class="true">1</border_width>
+      <border_color use_class="true">
         <color red="184" green="195" blue="223">
         </color>
       </border_color>
@@ -671,17 +739,25 @@
       <x>140</x>
       <y>100</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="255" green="255" blue="255">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <border_width>1</border_width>
-      <border_color>
+      <precision use_class="true">-1</precision>
+      <show_units use_class="true">true</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <enabled use_class="true">true</enabled>
+      <border_width use_class="true">1</border_width>
+      <border_color use_class="true">
         <color red="184" green="195" blue="223">
         </color>
       </border_color>
@@ -692,17 +768,25 @@
       <x>140</x>
       <y>150</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="255" green="255" blue="255">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <border_width>1</border_width>
-      <border_color>
+      <precision use_class="true">-1</precision>
+      <show_units use_class="true">true</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <enabled use_class="true">true</enabled>
+      <border_width use_class="true">1</border_width>
+      <border_color use_class="true">
         <color red="184" green="195" blue="223">
         </color>
       </border_color>
@@ -713,17 +797,25 @@
       <x>140</x>
       <y>175</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="255" green="255" blue="255">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <border_width>1</border_width>
-      <border_color>
+      <precision use_class="true">-1</precision>
+      <show_units use_class="true">true</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <enabled use_class="true">true</enabled>
+      <border_width use_class="true">1</border_width>
+      <border_color use_class="true">
         <color red="184" green="195" blue="223">
         </color>
       </border_color>
@@ -734,18 +826,22 @@
       <x>260</x>
       <y>200</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -755,18 +851,22 @@
       <x>140</x>
       <y>250</y>
       <width>235</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -776,40 +876,46 @@
       <x>141</x>
       <y>275</y>
       <width>235</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_25</name>
-      <class>Label</class>
       <text>Gain</text>
       <y>225</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="textentry" version="3.0.0">
@@ -818,17 +924,25 @@
       <x>139</x>
       <y>225</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="255" green="255" blue="255">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <border_width>1</border_width>
-      <border_color>
+      <precision use_class="true">-1</precision>
+      <show_units use_class="true">true</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <enabled use_class="true">true</enabled>
+      <border_width use_class="true">1</border_width>
+      <border_color use_class="true">
         <color red="184" green="195" blue="223">
         </color>
       </border_color>
@@ -839,18 +953,22 @@
       <x>259</x>
       <y>225</y>
       <width>115</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -876,18 +994,22 @@
       <x>140</x>
       <y>125</y>
       <width>235</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -897,41 +1019,44 @@
     <y>331</y>
     <width>410</width>
     <height>129</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="15.0">
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
-    <foreground_color>
-      <color red="29" green="41" blue="69">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <line_color>
       <color red="29" green="41" blue="69">
       </color>
     </line_color>
-    <background_color>
-      <color name="Read_Background" red="240" green="240" blue="240">
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
       </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="label" version="2.0.0">
       <name>Label_32</name>
-      <class>Label</class>
       <text>Mean</text>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="rectangle" version="2.0.0">
@@ -956,40 +1081,46 @@
       <x>140</x>
       <y>25</y>
       <width>235</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
     <widget type="label" version="2.0.0">
       <name>Label_34</name>
-      <class>Label</class>
       <text>Standard Deviation</text>
       <y>25</y>
       <width>135</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color>
-        <color red="29" green="41" blue="69">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color>
-        <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
         </color>
       </background_color>
-      <vertical_alignment>1</vertical_alignment>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
       <tooltip>$(text)</tooltip>
     </widget>
     <widget type="rectangle" version="2.0.0">
@@ -1013,18 +1144,22 @@
       <pv_name>$(P):STAT:MeanValue_RBV</pv_name>
       <x>140</x>
       <width>235</width>
-      <font>
-        <font family="Arial" style="REGULAR" size="14.0">
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <background_color>
-        <color red="184" green="195" blue="223">
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
         </color>
       </background_color>
-      <horizontal_alignment>1</horizontal_alignment>
-      <vertical_alignment>1</vertical_alignment>
-      <border_color>
-        <color red="196" green="196" blue="196">
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
         </color>
       </border_color>
     </widget>
@@ -1035,7 +1170,18 @@
     <x>410</x>
     <width>450</width>
     <height>450</height>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <foreground_color use_class="true">
+      <color name="Text" red="0" green="0" blue="0">
+      </color>
+    </foreground_color>
     <show_toolbar>true</show_toolbar>
+    <color_map use_class="true">
+      <name>VIRIDIS</name>
+    </color_map>
     <x_pv>$(P):STAT:CursorX</x_pv>
     <y_pv>$(P):STAT:CursorY</y_pv>
   </widget>
