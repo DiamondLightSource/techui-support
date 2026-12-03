@@ -7,7 +7,7 @@
   <width>450</width>
   <height>150</height>
   <background_color use_class="true">
-    <color name="Read_Background" red="240" green="240" blue="240">
+    <color red="245" green="247" blue="250">
     </color>
   </background_color>
   <grid_step_x>5</grid_step_x>
@@ -20,11 +20,11 @@
     <width>262</width>
     <height>16</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
@@ -50,15 +50,15 @@
     <y>81</y>
     <height>45</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="255" green="255" blue="255">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>

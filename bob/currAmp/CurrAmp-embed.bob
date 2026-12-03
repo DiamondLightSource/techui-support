@@ -7,7 +7,7 @@
   <width>190</width>
   <height>20</height>
   <background_color use_class="true">
-    <color name="Read_Background" red="240" green="240" blue="240">
+    <color red="245" green="247" blue="250">
     </color>
   </background_color>
   <grid_step_x>5</grid_step_x>
@@ -28,15 +28,15 @@
     <width>95</width>
     <height>20</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="255" green="255" blue="255">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="29" green="41" blue="69">
+      <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>
@@ -47,21 +47,21 @@
     <x>100</x>
     <width>90</width>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color name="Text" red="0" green="0" blue="0">
+      <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="184" green="195" blue="223">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <horizontal_alignment use_class="true">1</horizontal_alignment>
     <vertical_alignment use_class="true">1</vertical_alignment>
     <border_color use_class="true">
-      <color red="196" green="196" blue="196">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>

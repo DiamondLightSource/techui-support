@@ -7,7 +7,8 @@
   <width>610</width>
   <height>380</height>
   <background_color use_class="true">
-    <color name="Read_Background" red="240" green="240" blue="240" />
+    <color red="245" green="247" blue="250">
+    </color>
   </background_color>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
@@ -32,13 +33,16 @@
     <width>620</width>
     <height>25</height>
     <font use_class="true">
-      <font family="Arial" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
@@ -51,7 +55,8 @@
     <y>40</y>
     <width>600</width>
     <foreground_color use_class="true">
-      <color red="29" green="41" blue="69" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color>
       <color name="Canvas" red="200" green="200" blue="200">
@@ -104,7 +109,7 @@
         </color>
       </y_axis>
       <y_axis>
-        <title />
+        <title></title>
         <autoscale>true</autoscale>
         <log_scale>false</log_scale>
         <minimum>0.0</minimum>
@@ -128,10 +133,10 @@
     </y_axes>
     <traces>
       <trace>
-        <name />
+        <name></name>
         <x_pv>$(P)$(R)TS:TSTimeAxis</x_pv>
         <y_pv>$(P)$(R)TS:$(M):TimeSeries</y_pv>
-        <err_pv />
+        <err_pv></err_pv>
         <axis>0</axis>
         <trace_type>1</trace_type>
         <color>
