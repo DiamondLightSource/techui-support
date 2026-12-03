@@ -148,6 +148,16 @@ support_modules:
       - file: quadEM/quadEM.bob
         type: embedded
 
+  dlsPLC.temperature:
+    prefix: "{{ device }}"
+    macros:
+      - device
+      - temp
+      - desc
+    screens:
+      - file: temperature/temperature-embed.bob
+        type: embedded
+
   # Motion Controllers
 
   pmac.dls_pmac_asyn_motor:
