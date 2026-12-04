@@ -203,6 +203,16 @@ support_modules:
       - file: "pmac/motor_embed.bob"
         type: "embedded"
 
+  # Robots
+
+  mitsubishiRobot.BARTRobot:
+    prefix: "{{ P }}"
+    macros:
+      - P
+    screens:
+      - file: mitsubishiRobot/UserGUI.bob
+        type: embedded
+
   # Vacuum
 
   mks937a.mks937a:
