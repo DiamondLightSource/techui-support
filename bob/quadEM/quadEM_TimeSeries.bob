@@ -1,0 +1,688 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-03 09:00:51 by ryi58813-->
+<display version="2.0.0">
+  <name>quadEM TimeSeries</name>
+  <x>2158</x>
+  <y use_class="true">0</y>
+  <width>260</width>
+  <height>285</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <x>5</x>
+    <y>195</y>
+    <width>246</width>
+    <height>51</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <x>5</x>
+    <y>45</y>
+    <width>246</width>
+    <height>141</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="Canvas" red="200" green="200" blue="200">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Setup</text>
+    <x>5</x>
+    <y>40</y>
+    <width>45</width>
+    <height>15</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <transparent>false</transparent>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM activeMessageButtonClass</name>
+    <actions>
+      <action type="write_pv">
+        <description>Stop</description>
+        <pv_name>$(pv_name)</pv_name>
+        <value>0</value>
+      </action>
+    </actions>
+    <pv_name>$(P)$(R)TS:TSAcquire</pv_name>
+    <text>Stop</text>
+    <x>185</x>
+    <y>60</y>
+    <width>60</width>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM activeMessageButtonClass</name>
+    <actions>
+      <action type="write_pv">
+        <description>Start</description>
+        <pv_name>$(pv_name)</pv_name>
+        <value>1</value>
+      </action>
+    </actions>
+    <pv_name>$(P)$(R)TS:TSAcquire</pv_name>
+    <text>Start</text>
+    <x>115</x>
+    <y>60</y>
+    <width>60</width>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P)$(R)TS:TSAcquire</pv_name>
+    <x>80</x>
+    <y>65</y>
+    <width>20</width>
+    <numBits>1</numBits>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255">
+      </color>
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Acquire</text>
+    <x>10</x>
+    <y>60</y>
+    <width>55</width>
+    <height>30</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <width>261</width>
+    <height>31</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="CO title" red="169" green="210" blue="240">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="CO title" red="169" green="210" blue="240">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>quadEM Time Series Control</text>
+    <x>15</x>
+    <y>5</y>
+    <width>228</width>
+    <height>18</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <description>I1</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>Cur1</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I2</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>Cur2</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I3</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>Cur3</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I4</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>Cur4</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum X</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>SumX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum Y</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>SumY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum All</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>SumAll</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Diff X</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>DiffX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Diff Y</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>DiffY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Pos X</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>PosX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Pos Y</description>
+        <file>quadEM_TimeSeriesPlot.bob</file>
+        <macros>
+          <M>PosY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>Time Series</text>
+    <x>10</x>
+    <y>210</y>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="combo" version="2.0.0">
+    <name>EDM activeMenuButtonClass</name>
+    <pv_name>$(P)$(R)TS:TSAcquireMode</pv_name>
+    <x>115</x>
+    <y>95</y>
+    <width>130</width>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255">
+      </color>
+    </background_color>
+    <border_alarm_sensitive>false</border_alarm_sensitive>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Acquire mode</text>
+    <x>10</x>
+    <y>95</y>
+    <width>85</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM TextupdateClass</name>
+    <pv_name>$(P)$(R)TS:TSElapsedTime</pv_name>
+    <x>160</x>
+    <y>130</y>
+    <width>85</width>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Elapsed time</text>
+    <x>10</x>
+    <y>130</y>
+    <width>80</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <description>I1</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>Cur1</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I2</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>Cur2</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I3</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>Cur3</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I4</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>Cur4</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum X</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>SumX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum Y</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>SumY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum All</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>SumAll</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Diff X</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>DiffX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Diff Y</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>DiffY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Pos X</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>PosX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Pos Y</description>
+        <file>quadEM_FFTPlot.bob</file>
+        <macros>
+          <M>PosY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I1 (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>Cur1</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I2 (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>Cur2</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I3 (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>Cur3</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>I4 (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>Cur4</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum X (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>SumX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum Y (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>SumY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Sum All (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>SumAll</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Diff X (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>DiffX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Diff Y (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>DiffY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Pos X (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>PosX</M>
+        </macros>
+        <target>tab</target>
+      </action>
+      <action type="open_display">
+        <description>Pos Y (Log)</description>
+        <file>quadEM_FFTPlot_Log.bob</file>
+        <macros>
+          <M>PosY</M>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>FFT</text>
+    <x>145</x>
+    <y>210</y>
+    <height>25</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
+      </color>
+    </background_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Plotting</text>
+    <x>5</x>
+    <y>190</y>
+    <width>55</width>
+    <height>15</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <transparent>false</transparent>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM TextupdateClass</name>
+    <pv_name>$(P)$(R)TS:TSTimePerPoint_RBV</pv_name>
+    <x>160</x>
+    <y>155</y>
+    <width>85</width>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Sample time</text>
+    <x>10</x>
+    <y>155</y>
+    <width>80</width>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+  </widget>
+</display>

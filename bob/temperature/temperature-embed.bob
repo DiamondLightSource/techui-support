@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-03 15:27:08 by ryi58813-->
+<display version="2.0.0">
+  <name>temperature-embed</name>
+  <x>499</x>
+  <width>190</width>
+  <height>20</height>
+  <background_color>
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="led" version="2.0.0">
+    <name>LED</name>
+    <pv_name>$(device)$(temp).SEVR</pv_name>
+    <x>170</x>
+    <off_color>
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </off_color>
+    <on_color>
+      <color name="Write_Background" red="128" green="255" blue="255">
+      </color>
+    </on_color>
+    <font>
+      <font family="Cantarell" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <rules>
+      <rule name="State on_color" prop_id="on_color" out_exp="false">
+        <exp bool_exp="-1 &lt;= pv0 &amp;&amp; pv0 &lt; 0">
+          <value>
+            <color name="INVALID" red="255" green="0" blue="255">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="0 &lt;= pv0 &amp;&amp; pv0 &lt; 1">
+          <value>
+            <color red="0" green="222" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="1 &lt;= pv0 &amp;&amp; pv0 &lt; 2">
+          <value>
+            <color name="Attention" red="255" green="160" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="2 &lt;= pv0 &amp;&amp; pv0 &lt; 3">
+          <value>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="true">
+          <value>
+            <color name="INVALID" red="255" green="0" blue="255">
+            </color>
+          </value>
+        </exp>
+        <pv_name>$(temp).SEVR</pv_name>
+      </rule>
+      <rule name="State off_color" prop_id="off_color" out_exp="false">
+        <exp bool_exp="-1 &lt;= pv0 &amp;&amp; pv0 &lt; 0">
+          <value>
+            <color name="INVALID" red="255" green="0" blue="255">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="0 &lt;= pv0 &amp;&amp; pv0 &lt; 1">
+          <value>
+            <color red="0" green="222" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="1 &lt;= pv0 &amp;&amp; pv0 &lt; 2">
+          <value>
+            <color name="Attention" red="255" green="160" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="2 &lt;= pv0 &amp;&amp; pv0 &lt; 3">
+          <value>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="true">
+          <value>
+            <color name="INVALID" red="255" green="0" blue="255">
+            </color>
+          </value>
+        </exp>
+        <pv_name>$(temp).SEVR</pv_name>
+      </rule>
+    </rules>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(device)$(temp)</pv_name>
+    <x>80</x>
+    <width>90</width>
+    <font>
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color red="245" green="247" blue="250">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+    <show_units>false</show_units>
+    <horizontal_alignment>1</horizontal_alignment>
+    <vertical_alignment>1</vertical_alignment>
+    <border_color>
+      <color red="203" green="213" blue="225">
+      </color>
+    </border_color>
+  </widget>
+  <widget type="action_button" version="3.0.0">
+    <name>EDM relatedDisplayClass</name>
+    <actions>
+      <action type="open_display">
+        <description>Open Display</description>
+        <file>temperature-config.bob</file>
+        <macros>
+          <temp>$(temp)</temp>
+          <P>$(P)</P>
+        </macros>
+        <target>tab</target>
+      </action>
+    </actions>
+    <text>$(label):</text>
+    <width>80</width>
+    <height>20</height>
+    <font>
+      <font family="Cantarell" style="BOLD" size="14.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="37" green="99" blue="235">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color red="241" green="245" blue="249">
+      </color>
+    </background_color>
+    <tooltip>$(actions)</tooltip>
+  </widget>
+</display>
