@@ -153,12 +153,13 @@ support_modules:
     macros:
       - P
       - Q
+      - DESC
     screens:
       - file: water/flow-embed.bob
         type: embedded
 
   dlsPLC.temperature:
-    prefix: "{{ device }}"
+    prefix: "{{ device }}{{ temp }}"
     macros:
       - device
       - temp

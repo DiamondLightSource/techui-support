@@ -59,7 +59,7 @@
             </color>
           </value>
         </exp>
-        <pv_name>$(temp).SEVR</pv_name>
+        <pv_name>$(device)$(temp).SEVR</pv_name>
       </rule>
       <rule name="State off_color" prop_id="off_color" out_exp="false">
         <exp bool_exp="-1 &lt;= pv0 &amp;&amp; pv0 &lt; 0">
@@ -92,7 +92,7 @@
             </color>
           </value>
         </exp>
-        <pv_name>$(temp).SEVR</pv_name>
+        <pv_name>$(device)$(temp).SEVR</pv_name>
       </rule>
     </rules>
   </widget>
@@ -130,7 +130,7 @@
         <file>temperature-config.bob</file>
         <macros>
           <temp>$(temp)</temp>
-          <P>$(P)</P>
+          <device>$(device)</device>
         </macros>
         <target>tab</target>
       </action>

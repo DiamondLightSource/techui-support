@@ -47,8 +47,8 @@
             </color>
           </value>
         </exp>
-        <pv_name>$(flow):LO</pv_name>
-        <pv_name>$(flow):LOLO</pv_name>
+        <pv_name>$(P)$(Q):LO</pv_name>
+        <pv_name>$(P)$(Q):LOLO</pv_name>
       </rule>
       <rule name="State off_color" prop_id="off_color" out_exp="false">
         <exp bool_exp="pv0 == 0 &amp;&amp; pv1 == 0 || pv0 != 0 &amp;&amp; pv1 == 0">
@@ -69,8 +69,8 @@
             </color>
           </value>
         </exp>
-        <pv_name>$(flow):LO</pv_name>
-        <pv_name>$(flow):LOLO</pv_name>
+        <pv_name>$(P)$(Q):LO</pv_name>
+        <pv_name>$(P)$(Q):LOLO</pv_name>
       </rule>
     </rules>
   </widget>
@@ -81,7 +81,7 @@
         <description>Open Display</description>
         <file>flow-config.bob</file>
         <macros>
-          <flow>$(flow)</flow>
+          <Q>$(Q)</Q>
           <label>$(label)</label>
           <P>$(P)</P>
         </macros>
