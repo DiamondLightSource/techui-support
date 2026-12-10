@@ -1,0 +1,4393 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-04 13:27:35 by ryi58813-->
+<display version="2.0.0">
+  <name>Input / Output Overrides</name>
+  <x>50</x>
+  <y use_class="true">0</y>
+  <width>1680</width>
+  <height>623</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250" />
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <x>11</x>
+    <y>464</y>
+    <width>1658</width>
+    <height>101</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="Wid-alt/Anno-sec" red="174" green="174" blue="174">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <x>15</x>
+    <y>18</y>
+    <width>816</width>
+    <height>433</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="Wid-alt/Anno-sec" red="174" green="174" blue="174">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="rectangle" version="2.0.0">
+    <name>EDM activeRectangleClass</name>
+    <x>844</x>
+    <y>18</y>
+    <width>822</width>
+    <height>433</height>
+    <line_width>1</line_width>
+    <line_color>
+      <color name="Black" red="0" green="0" blue="0">
+      </color>
+    </line_color>
+    <background_color>
+      <color name="Wid-alt/Anno-sec" red="174" green="174" blue="174">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):ROBOT_IP_0</pv_name>
+    <x>188</x>
+    <y>58</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.ZRST</pv_name>
+    <x>240</x>
+    <y>59</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.ONST</pv_name>
+    <x>240</x>
+    <y>83</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.THST</pv_name>
+    <x>241</x>
+    <y>130</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.TWST</pv_name>
+    <x>241</x>
+    <y>106</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.SVST</pv_name>
+    <x>242</x>
+    <y>224</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.SXST</pv_name>
+    <x>242</x>
+    <y>200</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.FVST</pv_name>
+    <x>241</x>
+    <y>177</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.FRST</pv_name>
+    <x>241</x>
+    <y>153</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.ELST</pv_name>
+    <x>242</x>
+    <y>313</y>
+    <width>176</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.TEST</pv_name>
+    <x>242</x>
+    <y>291</y>
+    <width>174</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.NIST</pv_name>
+    <x>241</x>
+    <y>268</y>
+    <width>176</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.EIST</pv_name>
+    <x>242</x>
+    <y>246</y>
+    <width>175</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.FFST</pv_name>
+    <x>243</x>
+    <y>405</y>
+    <width>173</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.FTST</pv_name>
+    <x>243</x>
+    <y>381</y>
+    <width>175</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.TTST</pv_name>
+    <x>242</x>
+    <y>358</y>
+    <width>175</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_0.TVST</pv_name>
+    <x>243</x>
+    <y>336</y>
+    <width>175</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):ROBOT_IP_16</pv_name>
+    <x>608</x>
+    <y>58</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.ZRST</pv_name>
+    <x>660</x>
+    <y>59</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.ONST</pv_name>
+    <x>660</x>
+    <y>83</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.THST</pv_name>
+    <x>661</x>
+    <y>130</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.TWST</pv_name>
+    <x>661</x>
+    <y>106</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.SVST</pv_name>
+    <x>662</x>
+    <y>224</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.SXST</pv_name>
+    <x>662</x>
+    <y>200</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.FVST</pv_name>
+    <x>661</x>
+    <y>177</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.FRST</pv_name>
+    <x>661</x>
+    <y>153</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.ELST</pv_name>
+    <x>662</x>
+    <y>313</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.TEST</pv_name>
+    <x>662</x>
+    <y>291</y>
+    <width>145</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.NIST</pv_name>
+    <x>661</x>
+    <y>268</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.EIST</pv_name>
+    <x>662</x>
+    <y>246</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.FFST</pv_name>
+    <x>663</x>
+    <y>405</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.FTST</pv_name>
+    <x>663</x>
+    <y>381</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.TTST</pv_name>
+    <x>662</x>
+    <y>358</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_IP_16.TVST</pv_name>
+    <x>663</x>
+    <y>336</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.ZRST</pv_name>
+    <x>1059</x>
+    <y>56</y>
+    <width>212</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.ONST</pv_name>
+    <x>1059</x>
+    <y>80</y>
+    <width>215</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.THST</pv_name>
+    <x>1060</x>
+    <y>127</y>
+    <width>212</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.TWST</pv_name>
+    <x>1060</x>
+    <y>103</y>
+    <width>215</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.SVST</pv_name>
+    <x>1061</x>
+    <y>221</y>
+    <width>214</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.SXST</pv_name>
+    <x>1061</x>
+    <y>197</y>
+    <width>211</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.FVST</pv_name>
+    <x>1060</x>
+    <y>174</y>
+    <width>216</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.FRST</pv_name>
+    <x>1060</x>
+    <y>150</y>
+    <width>214</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.ELST</pv_name>
+    <x>1061</x>
+    <y>310</y>
+    <width>213</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.TEST</pv_name>
+    <x>1061</x>
+    <y>288</y>
+    <width>213</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.NIST</pv_name>
+    <x>1060</x>
+    <y>265</y>
+    <width>212</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.EIST</pv_name>
+    <x>1061</x>
+    <y>243</y>
+    <width>209</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.FFST</pv_name>
+    <x>1062</x>
+    <y>402</y>
+    <width>209</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.FTST</pv_name>
+    <x>1062</x>
+    <y>378</y>
+    <width>211</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.TTST</pv_name>
+    <x>1061</x>
+    <y>355</y>
+    <width>210</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_0.TVST</pv_name>
+    <x>1062</x>
+    <y>333</y>
+    <width>212</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):ROBOT_OP_16</pv_name>
+    <x>1435</x>
+    <y>55</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.ZRST</pv_name>
+    <x>1487</x>
+    <y>56</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.ONST</pv_name>
+    <x>1487</x>
+    <y>80</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.THST</pv_name>
+    <x>1488</x>
+    <y>126</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.TWST</pv_name>
+    <x>1488</x>
+    <y>103</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.SVST</pv_name>
+    <x>1489</x>
+    <y>217</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.SXST</pv_name>
+    <x>1489</x>
+    <y>195</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.FVST</pv_name>
+    <x>1488</x>
+    <y>171</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.FRST</pv_name>
+    <x>1488</x>
+    <y>150</y>
+    <width>175</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.ELST</pv_name>
+    <x>1489</x>
+    <y>310</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.TEST</pv_name>
+    <x>1489</x>
+    <y>288</y>
+    <width>138</width>
+    <height>22</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.NIST</pv_name>
+    <x>1488</x>
+    <y>263</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.EIST</pv_name>
+    <x>1489</x>
+    <y>241</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.FFST</pv_name>
+    <x>1490</x>
+    <y>402</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.FTST</pv_name>
+    <x>1490</x>
+    <y>378</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.TTST</pv_name>
+    <x>1489</x>
+    <y>355</y>
+    <width>138</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>EDM activeXTextDspClass_noedit</name>
+    <pv_name>$(P):ROBOT_OP_16.TVST</pv_name>
+    <x>1490</x>
+    <y>333</y>
+    <width>175</width>
+    <height>24</height>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250" />
+    </background_color>
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <show_units>false</show_units>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225" />
+    </border_color>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):ROBOT_OP_0</pv_name>
+    <x>1008</x>
+    <y>55</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):PLC_IP_0</pv_name>
+    <x>47</x>
+    <y>58</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):PLC_IP_16</pv_name>
+    <x>467</x>
+    <y>58</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>55</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>78</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>101</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_5_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>172</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_4_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>148</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>125</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_7_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>219</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_6_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>195</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_8_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>242</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>265</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>289</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_13_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>360</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_12_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>336</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_11_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>313</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_15_FORCE_OPTION</pv_name>
+    <x>919</x>
+    <y>407</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>919</x>
+    <y>383</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_16_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>55</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_17_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>78</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_18_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>101</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_21_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>172</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_20_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>148</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_19_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>125</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_23_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>219</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_22_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>195</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_24_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>242</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_25_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>266</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_26_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>289</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_29_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>360</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_28_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>336</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_27_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>313</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_31_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>407</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):OP_30_FORCE_OPTION</pv_name>
+    <x>1343</x>
+    <y>383</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>97</x>
+    <y>58</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>97</x>
+    <y>81</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>97</x>
+    <y>104</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>97</x>
+    <y>175</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>97</x>
+    <y>151</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <x>97</x>
+    <y>128</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_7_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>222</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_6_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>198</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_8_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>245</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_9_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>269</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_10_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>292</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_13_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>363</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_12_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>339</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_11_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>316</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_15_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>410</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_14_FORCE_OPTION</pv_name>
+    <x>97</x>
+    <y>386</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Force</text>
+    <x>120</x>
+    <y>39</y>
+    <width>40</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):PLC_OP_16_FINAL</pv_name>
+    <x>1290</x>
+    <y>55</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>$(P):PLC_OP_0_FINAL</pv_name>
+    <x>870</x>
+    <y>55</y>
+    <width>46</width>
+    <height>369</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_16_FORCE_OPTION</pv_name>
+    <x>520</x>
+    <y>58</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_17_FORCE_OPTION</pv_name>
+    <x>519</x>
+    <y>82</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_18_FORCE_OPTION</pv_name>
+    <x>519</x>
+    <y>104</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_21_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>173</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_20_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>149</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_19_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>126</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_23_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>220</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_22_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>196</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_24_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>243</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_25_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>267</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_26_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>290</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_29_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>361</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_28_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>337</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_27_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>314</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_31_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>408</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="choice" version="2.0.0">
+    <name>EDM activeChoiceButtonClass</name>
+    <pv_name>$(P):IP_30_FORCE_OPTION</pv_name>
+    <x>518</x>
+    <y>384</y>
+    <width>85</width>
+    <height>21</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="229" green="235" blue="255" />
+    </background_color>
+    <selected_color use_class="true">
+      <color red="37" green="99" blue="235" />
+    </selected_color>
+    <items>
+      <item>Item 1</item>
+      <item>Item 2</item>
+    </items>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Robot</text>
+    <x>189</x>
+    <y>39</y>
+    <width>43</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>PLC</text>
+    <x>56</x>
+    <y>39</y>
+    <width>29</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Inputs</text>
+    <x>28</x>
+    <y>13</y>
+    <width>52</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <transparent>false</transparent>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Outputs</text>
+    <x>858</x>
+    <y>10</y>
+    <width>65</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <transparent>false</transparent>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Robot</text>
+    <x>608</x>
+    <y>39</y>
+    <width>43</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Force</text>
+    <x>539</x>
+    <y>39</y>
+    <width>40</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>PLC</text>
+    <x>475</x>
+    <y>39</y>
+    <width>29</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Robot</text>
+    <x>1013</x>
+    <y>36</y>
+    <width>43</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Force</text>
+    <x>944</x>
+    <y>36</y>
+    <width>40</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>PLC</text>
+    <x>880</x>
+    <y>36</y>
+    <width>29</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Robot</text>
+    <x>1433</x>
+    <y>36</y>
+    <width>43</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Force</text>
+    <x>1364</x>
+    <y>36</y>
+    <width>40</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>PLC</text>
+    <x>1300</x>
+    <y>36</y>
+    <width>29</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>925</x>
+    <y>56</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>925</x>
+    <y>81</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>925</x>
+    <y>105</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>925</x>
+    <y>131</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>925</x>
+    <y>291</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>103</x>
+    <y>62</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>103</x>
+    <y>84</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>103</x>
+    <y>106</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>103</x>
+    <y>153</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>103</x>
+    <y>132</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>103</x>
+    <y>172</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>PLATE PRESENT 20</text>
+    <x>247</x>
+    <y>489</y>
+    <width>134</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>PLATE PRESENT 4</text>
+    <x>468</x>
+    <y>489</y>
+    <width>126</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>Outputs EPICS Overrides</text>
+    <x>29</x>
+    <y>456</y>
+    <width>182</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <transparent>false</transparent>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>OPEN 20C ALP</text>
+    <x>681</x>
+    <y>489</y>
+    <width>101</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>OPEN 4C ALP</text>
+    <x>868</x>
+    <y>489</y>
+    <width>93</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>CLOSE 20C ALP</text>
+    <x>1048</x>
+    <y>489</y>
+    <width>109</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>CLOSE 4C ALP</text>
+    <x>1243</x>
+    <y>487</y>
+    <width>101</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>EDM Group 0</name>
+    <class>NO_BOX</class>
+    <x>254</x>
+    <y>517</y>
+    <width>120</width>
+    <height>31</height>
+    <style use_class="true">3</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249" />
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="byte_monitor" version="2.0.0">
+      <name>EDM ByteClass</name>
+      <pv_name>$(P):PLATE_PRESENT_20</pv_name>
+      <x>97</x>
+      <y>5</y>
+      <width>18</width>
+      <numBits>1</numBits>
+      <horizontal>false</horizontal>
+      <square>true</square>
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+      </off_color>
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255" />
+      </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+    </widget>
+    <widget type="choice" version="2.0.0">
+      <name>EDM activeChoiceButtonClass</name>
+      <pv_name>$(P):OP_PLATE_PRESENT_FORCE_OPTION_20</pv_name>
+      <x>5</x>
+      <y>5</y>
+      <width>85</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255" />
+      </background_color>
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235" />
+      </selected_color>
+      <items>
+        <item>Item 1</item>
+        <item>Item 2</item>
+      </items>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>EDM Group 1</name>
+    <class>NO_BOX</class>
+    <x>469</x>
+    <y>517</y>
+    <width>125</width>
+    <height>31</height>
+    <style use_class="true">3</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249" />
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="byte_monitor" version="2.0.0">
+      <name>EDM ByteClass</name>
+      <pv_name>$(P):PLATE_PRESENT_4</pv_name>
+      <x>100</x>
+      <y>5</y>
+      <width>20</width>
+      <numBits>1</numBits>
+      <horizontal>false</horizontal>
+      <square>true</square>
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+      </off_color>
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255" />
+      </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+    </widget>
+    <widget type="choice" version="2.0.0">
+      <name>EDM activeChoiceButtonClass</name>
+      <pv_name>$(P):OP_PLATE_PRESENT_FORCE_OPTION_4</pv_name>
+      <x>5</x>
+      <y>5</y>
+      <width>85</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255" />
+      </background_color>
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235" />
+      </selected_color>
+      <items>
+        <item>Item 1</item>
+        <item>Item 2</item>
+      </items>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>EDM Group 2</name>
+    <class>NO_BOX</class>
+    <x>670</x>
+    <y>517</y>
+    <width>123</width>
+    <height>31</height>
+    <style use_class="true">3</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249" />
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="byte_monitor" version="2.0.0">
+      <name>EDM ByteClass</name>
+      <pv_name>$(P):AUTO_OPEN_20</pv_name>
+      <x>98</x>
+      <y>5</y>
+      <width>20</width>
+      <numBits>1</numBits>
+      <horizontal>false</horizontal>
+      <square>true</square>
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+      </off_color>
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255" />
+      </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+    </widget>
+    <widget type="choice" version="2.0.0">
+      <name>EDM activeChoiceButtonClass</name>
+      <pv_name>$(P):OP_AUTO_OPEN_FORCE_OPTION_20</pv_name>
+      <x>5</x>
+      <y>5</y>
+      <width>85</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255" />
+      </background_color>
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235" />
+      </selected_color>
+      <items>
+        <item>Item 1</item>
+        <item>Item 2</item>
+      </items>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>EDM Group 3</name>
+    <class>NO_BOX</class>
+    <x>853</x>
+    <y>517</y>
+    <width>122</width>
+    <height>31</height>
+    <style use_class="true">3</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249" />
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="byte_monitor" version="2.0.0">
+      <name>EDM ByteClass</name>
+      <pv_name>$(P):AUTO_OPEN_4</pv_name>
+      <x>97</x>
+      <y>5</y>
+      <width>20</width>
+      <numBits>1</numBits>
+      <horizontal>false</horizontal>
+      <square>true</square>
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+      </off_color>
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255" />
+      </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+    </widget>
+    <widget type="choice" version="2.0.0">
+      <name>EDM activeChoiceButtonClass</name>
+      <pv_name>$(P):OP_AUTO_OPEN_FORCE_OPTION_4</pv_name>
+      <x>5</x>
+      <y>5</y>
+      <width>85</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255" />
+      </background_color>
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235" />
+      </selected_color>
+      <items>
+        <item>Item 1</item>
+        <item>Item 2</item>
+      </items>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>EDM Group 4</name>
+    <class>NO_BOX</class>
+    <x>1042</x>
+    <y>517</y>
+    <width>120</width>
+    <height>31</height>
+    <style use_class="true">3</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249" />
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="byte_monitor" version="2.0.0">
+      <name>EDM ByteClass</name>
+      <pv_name>$(P):AUTO_OPEN_20</pv_name>
+      <x>95</x>
+      <y>5</y>
+      <width>20</width>
+      <numBits>1</numBits>
+      <horizontal>false</horizontal>
+      <square>true</square>
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+      </off_color>
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255" />
+      </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+    </widget>
+    <widget type="choice" version="2.0.0">
+      <name>EDM activeChoiceButtonClass</name>
+      <pv_name>$(P):OP_AUTO_CLOSE_FORCE_OPTION_20</pv_name>
+      <x>5</x>
+      <y>5</y>
+      <width>85</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255" />
+      </background_color>
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235" />
+      </selected_color>
+      <items>
+        <item>Item 1</item>
+        <item>Item 2</item>
+      </items>
+    </widget>
+  </widget>
+  <widget type="group" version="3.0.0">
+    <name>EDM Group 5</name>
+    <class>NO_BOX</class>
+    <x>1233</x>
+    <y>517</y>
+    <width>120</width>
+    <height>31</height>
+    <style use_class="true">3</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249" />
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="byte_monitor" version="2.0.0">
+      <name>EDM ByteClass</name>
+      <pv_name>$(P):AUTO_OPEN_4</pv_name>
+      <x>95</x>
+      <y>5</y>
+      <width>20</width>
+      <numBits>1</numBits>
+      <horizontal>false</horizontal>
+      <square>true</square>
+      <off_color use_class="true">
+        <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+      </off_color>
+      <on_color use_class="true">
+        <color name="Write_Background" red="128" green="255" blue="255" />
+      </on_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+    </widget>
+    <widget type="choice" version="2.0.0">
+      <name>EDM activeChoiceButtonClass</name>
+      <pv_name>$(P):OP_AUTO_CLOSE_FORCE_OPTION_4</pv_name>
+      <x>5</x>
+      <y>5</y>
+      <width>85</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0" />
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42" />
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255" />
+      </background_color>
+      <selected_color use_class="true">
+        <color red="37" green="99" blue="235" />
+      </selected_color>
+      <items>
+        <item>Item 1</item>
+        <item>Item 2</item>
+      </items>
+    </widget>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>923</x>
+    <y>386</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+  <widget type="label" version="2.0.0">
+    <name>EDM activeXTextClass</name>
+    <text>No override</text>
+    <x>922</x>
+    <y>266</y>
+    <width>75</width>
+    <height>16</height>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <background_color use_class="true">
+      <color name="Background" red="255" green="255" blue="255" />
+    </background_color>
+    <horizontal_alignment use_class="true">0</horizontal_alignment>
+    <vertical_alignment use_class="true">0</vertical_alignment>
+    <rotation_step use_class="true">0</rotation_step>
+    <wrap_words use_class="true">true</wrap_words>
+    <auto_size>true</auto_size>
+  </widget>
+</display>

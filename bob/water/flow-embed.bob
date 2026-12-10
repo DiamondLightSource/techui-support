@@ -1,59 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-01 11:29:57 by sfx44126-->
+<!--Saved on 2026-12-03 15:27:30 by ryi58813-->
 <display version="2.0.0">
-  <name>Flow Embed</name>
-  <y use_class="true">0</y>
-  <width>80</width>
+  <name>flow-embed-edl</name>
+  <x>429</x>
+  <width>90</width>
   <height>20</height>
-  <background_color use_class="true">
+  <background_color>
     <color red="245" green="247" blue="250">
     </color>
   </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="led" version="2.0.0">
+    <name>LED</name>
+    <pv_name>$(P)$(Q):LO</pv_name>
+    <x>70</x>
+    <off_color>
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </off_color>
+    <on_color>
+      <color name="Write_Background" red="128" green="255" blue="255">
+      </color>
+    </on_color>
+    <font>
+      <font family="Cantarell" style="BOLD" size="12.0">
+      </font>
+    </font>
+    <rules>
+      <rule name="State on_color" prop_id="on_color" out_exp="false">
+        <exp bool_exp="pv0 == 0 &amp;&amp; pv1 == 0 || pv0 != 0 &amp;&amp; pv1 == 0">
+          <value>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="pv0 == 0 &amp;&amp; pv1 != 0">
+          <value>
+            <color name="Attention" red="255" green="160" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="pv0 != 0 &amp;&amp; pv1 != 0">
+          <value>
+            <color red="0" green="222" blue="0">
+            </color>
+          </value>
+        </exp>
+        <pv_name>$(P)$(Q):LO</pv_name>
+        <pv_name>$(P)$(Q):LOLO</pv_name>
+      </rule>
+      <rule name="State off_color" prop_id="off_color" out_exp="false">
+        <exp bool_exp="pv0 == 0 &amp;&amp; pv1 == 0 || pv0 != 0 &amp;&amp; pv1 == 0">
+          <value>
+            <color name="MAJOR" red="255" green="0" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="pv0 == 0 &amp;&amp; pv1 != 0">
+          <value>
+            <color name="Attention" red="255" green="160" blue="0">
+            </color>
+          </value>
+        </exp>
+        <exp bool_exp="pv0 != 0 &amp;&amp; pv1 != 0">
+          <value>
+            <color red="0" green="222" blue="0">
+            </color>
+          </value>
+        </exp>
+        <pv_name>$(P)$(Q):LO</pv_name>
+        <pv_name>$(P)$(Q):LOLO</pv_name>
+      </rule>
+    </rules>
+  </widget>
   <widget type="action_button" version="3.0.0">
-    <name>Action Button</name>
+    <name>EDM relatedDisplayClass</name>
     <actions>
       <action type="open_display">
-        <description>Flow Config</description>
+        <description>Open Display</description>
         <file>flow-config.bob</file>
         <macros>
-          <flow>$(P):WF:$(id)</flow>
-          <label>Flow $(id)</label>
+          <Q>$(Q)</Q>
+          <label>$(label)</label>
+          <P>$(P)</P>
         </macros>
-        <target>replace</target>
+        <target>tab</target>
       </action>
     </actions>
-    <text>Flow $(id)</text>
-    <width>60</width>
+    <text>$(label): </text>
+    <width>68</width>
     <height>20</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <tooltip>$(actions)</tooltip>
-  </widget>
-  <widget type="led" version="2.0.0">
-    <name>LED</name>
-    <pv_name>$(P):WF:$(id):LO</pv_name>
-    <x>60</x>
-    <off_color use_class="true">
-      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
-      </color>
-    </off_color>
-    <on_color use_class="true">
-      <color name="Write_Background" red="128" green="255" blue="255">
-      </color>
-    </on_color>
-    <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="12.0">
-      </font>
-    </font>
   </widget>
 </display>

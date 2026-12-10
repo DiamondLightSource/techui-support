@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-04 13:27:31 by ryi58813-->
+<display version="2.0.0">
+  <name>PinDetection</name>
+  <x>699</x>
+  <y use_class="true">0</y>
+  <width>500</width>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250" />
+  </background_color>
+  <grid_visible>false</grid_visible>
+  <widget type="byte_monitor" version="2.0.0">
+    <name>EDM ByteClass</name>
+    <pv_name>BL03I-MO-ROBOT-01:PIN_DETECTION_BITS</pv_name>
+    <x>59</x>
+    <y>89</y>
+    <width>49</width>
+    <height>335</height>
+    <numBits>16</numBits>
+    <bitReverse>true</bitReverse>
+    <horizontal>false</horizontal>
+    <square>true</square>
+    <off_color use_class="true">
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+    </off_color>
+    <on_color use_class="true">
+      <color name="Write_Background" red="128" green="255" blue="255" />
+    </on_color>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42" />
+    </foreground_color>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="14.0" />
+    </font>
+  </widget>
+</display>

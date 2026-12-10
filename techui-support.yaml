@@ -131,6 +131,43 @@ support_modules:
         screen_macros:
           label: "BPMI"
 
+  currAmp.YMCS0012:
+    prefix: "{{ P }}"
+    macros:
+      - P
+    screens:
+      - file: currAmp/CurrAmp-embed.bob
+        type: embedded
+
+  quadEM.TetrAMM:
+    prefix: "{{ P }}"
+    macros:
+      - P
+      - R
+    screens:
+      - file: quadEM/quadEM.bob
+        type: embedded
+
+  water.flow:
+    prefix: "{{ P }}{{ Q }}"
+    macros:
+      - P
+      - Q
+      - DESC
+    screens:
+      - file: water/flow-embed.bob
+        type: embedded
+
+  dlsPLC.temperature:
+    prefix: "{{ device }}{{ temp }}"
+    macros:
+      - device
+      - temp
+      - desc
+    screens:
+      - file: temperature/temperature-embed.bob
+        type: embedded
+
   # Motion Controllers
 
   pmac.dls_pmac_asyn_motor:
@@ -166,6 +203,16 @@ support_modules:
     screens:
       - file: "pmac/motor_embed.bob"
         type: "embedded"
+
+  # Robots
+
+  mitsubishiRobot.BARTRobot:
+    prefix: "{{ P }}"
+    macros:
+      - P
+    screens:
+      - file: mitsubishiRobot/UserGUI.bob
+        type: embedded
 
   # Vacuum
 
@@ -275,4 +322,15 @@ support_modules:
       - Q
     screens:
       - file: oxCryo/OXNH700.bob
+        type: embedded
+
+  # CryoCooler
+
+  CryoCoolerXV.Cryocooler:
+    prefix: "{{ P }}{{ R}}"
+    macros:
+      - P
+      - R
+    screens:
+      - file: cryoCoolerXV/TopLevel.bob
         type: embedded
