@@ -16,6 +16,8 @@ this script:
   * replaces a title made of decoration groups at the top of the screen with one
     TITLE label, and removes the invisible popup button over it;
   * removes right-click tooltip actions the converter adds to display buttons;
+  * logs an error for each button the converter merged from overlapping EDM buttons,
+    which has to be split by hand;
   * removes the extra converter groups that wrap a heading label + its rectangle;
   * turns each large rectangle that frames a heading section into a LINE_BOX
     group with the same bounds, and moves the widgets inside it into that group;
@@ -45,6 +47,8 @@ from rich.logging import RichHandler
 from rich.markup import escape
 
 logger_ = logging.getLogger(__name__)
+# Indent for log lines that belong to the line above, e.g. steps under "Tidying ..."
+INDENT = " " * 4
 
 PHOEBUS = "phoebus.sh"
 CONVERTER = "org.csstudio.display.converter.edm.Converter"
@@ -332,7 +336,8 @@ def scripts_to_js(root):
         js = py_to_js(text.text or "")
         if js is None:
             if script.get("file") == "EmbeddedPy":
-                logger_.warning(f"Left script as Python, not one this knows how to convert:\n{text.text}")
+                logger_.warning(f"{INDENT}Left script as Python, not one this knows how to convert:\n"
+                                + textwrap.indent(text.text.strip("\n"), INDENT * 2))
             continue
         script.set("file", "EmbeddedJs")
         text.text = js
@@ -413,7 +418,7 @@ def fix_formulas(root):
             try:
                 formula = calc_to_formula(text)
             except ValueError as e:
-                logger_.warning(f"Left CALC PV as is, fix it by hand ({e}): {text}")
+                logger_.warning(f"{INDENT}Left CALC PV as is, fix it by hand ({e}):\n{INDENT * 2}{text}")
                 continue
             logger_.debug(f"CALC {text} -> {formula}")
             pv.text = formula
@@ -449,13 +454,16 @@ def is_decoration(g):
 
 
 def title_from_decoration(root):
-    """Replace decoration groups across the top of the screen with one TITLE label."""
+    """Replace decoration groups across the top of the screen with one TITLE label.
+
+    Returns the title text and how many groups it replaced, or None if there was no title.
+    """
     groups = [g for g in root.findall("widget")
               if g.get("type") == "group" and g.find("widget") is not None and is_decoration(g)]
     boxes = {g: content_box(g) for g in groups}
     groups = [g for g in groups if boxes[g][1] <= TOLERANCE * 3 and boxes[g][3] <= TITLE_BAND]
     if not groups:
-        return
+        return None
     labels = [lbl for g in groups for lbl in g.iter("widget") if lbl.get("type") == "label"]
     # The widest label holds the title text, e.g. the PV name rather than an icon caption
     text = max(labels, key=lambda lbl: geti(lbl, "width")).findtext("text").strip()
@@ -478,7 +486,7 @@ def title_from_decoration(root):
                 and geti(b, "y") + bbox(b)[3] <= TITLE_BAND):
             root.remove(b)
             logger_.debug(f"Removed invisible button over title: {bbox(b)}")
-    logger_.info(f"Title '{text}' replaces {len(groups)} decoration group(s)")
+    return text, len(groups)
 
 
 def drop_tooltip_actions(root):
@@ -502,6 +510,41 @@ def drop_tooltip_actions(root):
                               f"{a.findtext('file')}")
                 count += 1
     return count
+
+
+def check_merged_buttons(root):
+    """Log an error for each button the converter made by merging overlapping EDM buttons.
+
+    EDM shows overlapping buttons one at a time, each with its own PV and visibility.
+    The converter merges them into one button with the last one's label but the first
+    one's PV and visibility rule, so actions writing $(pv_name) all write the first PV.
+    They are left for fixing by hand, as the original PVs and rules can't be recovered
+    from the .bob.
+    """
+    parents = {c: p for p in root.iter() for c in p}
+    for b in root.iter("widget"):
+        actions = b.findall("actions/action")
+        if (b.get("type") != "action_button" or len(actions) < 2
+                or not any(a.get("type") == "write_pv" for a in actions)):
+            continue
+        parent = parents[b]
+        where = f" in group '{parent.findtext('name')}'" if parent.tag == "widget" else ""
+        logger_.error(f"{INDENT}Button '{b.findtext('text') or ''}' "
+                      f"at ({geti(b, 'x')}, {geti(b, 'y')}){where} "
+                      f"merges overlapping EDM buttons. Split it by hand referring to the .edl "
+                      f"(the PVs below are probably wrong):\n"
+                      + "\n".join(f"{INDENT * 2}'{a.findtext('description')}': {describe_action(a, b)}"
+                                   for a in actions))
+
+
+def describe_action(action, button):
+    """What a button action does, in words, for a log message."""
+    if action.get("type") == "write_pv":
+        pv = (action.findtext("pv_name") or "").replace("$(pv_name)", button.findtext("pv_name") or "")
+        return f"writes {action.findtext('value')} to {pv}"
+    if action.get("type") == "open_display":
+        return f"opens {action.findtext('file')}"
+    return action.get("type")
 
 
 def dissolve_heading_wrappers(root):
@@ -606,7 +649,10 @@ def log_phoebus_output(output):
         else:
             counts[(level, text)] = counts.get((level, text), 0) + 1
     for (level, text), n in counts.items():
-        logger_.log(level, f"Phoebus: {text}" + (f" ({n} times)" if n > 1 else ""))
+        message = f"Phoebus: {text}" + (f" ({n} times)" if n > 1 else "")
+        # Any continuation lines (e.g. a stack trace) go one level further in
+        first, *rest = message.split("\n")
+        logger_.log(level, INDENT + first + "".join(f"\n{INDENT * 2}{line}" for line in rest))
 
 
 def groups_to_no_box(root, line_boxes):
@@ -621,35 +667,44 @@ def groups_to_no_box(root, line_boxes):
     return count
 
 
-def tidy(path: Path, classes):
+def tidy(path: Path, classes, classes_file: Path):
     """Tidy a converted screen in place: the steps listed at the top of this file."""
     tree = ET.parse(path)
     root = tree.getroot()
 
-    report("traffic-light symbols replaced with LEDs", symbols_to_leds(root, classes))
-    report("scripts converted to JavaScript", scripts_to_js(root))
-    report("formula PVs fixed", fix_formulas(root))
-    title_from_decoration(root)
-    report("tooltip actions removed from buttons", drop_tooltip_actions(root))
-    report("heading wrapper groups removed", dissolve_heading_wrappers(root))
-    line_boxes = frames_to_groups(root)
-    report("LINE_BOX groups made from heading frames", len(line_boxes))
-    report("groups set to NO_BOX", groups_to_no_box(root, line_boxes))
+    report("Replaced {} traffic-light symbols with LEDs", symbols_to_leds(root, classes))
+    report("Converted {} scripts to JavaScript", scripts_to_js(root))
+    report("Fixed {} formula PVs", fix_formulas(root))
+    title = title_from_decoration(root)
+    if title:
+        text, groups = title
+        logger_.info(f"{INDENT}Made title '{text}' from {groups} decoration groups")
+    report("Removed {} tooltip actions from buttons", drop_tooltip_actions(root))
+    check_merged_buttons(root)
 
-    left = [w for w in root.findall("widget") if w not in line_boxes]
-    for w in left:
-        logger_.debug(f"Left at top level: {w.get('type')} {w.findtext('name')} "
-                      f"{w.findtext('text') or ''} {bbox(w)}")
-    report("widgets left at top level, outside a LINE_BOX", len(left))
+    dissolve_heading_wrappers(root)
+    line_boxes = frames_to_groups(root)
+    no_box = groups_to_no_box(root, line_boxes)
+
+    # A heading section whose frame wasn't recognised shows up here as loose widgets
+    for w in root.findall("widget"):
+        if w not in line_boxes:
+            logger_.debug(f"Not in a LINE_BOX: {w.get('type')} {w.findtext('name')} "
+                          f"{w.findtext('text') or ''} {bbox(w)}")
 
     apply_classes(root, classes)
+    done = [f"Grouped {len(line_boxes)} heading sections into LINE_BOXes" if line_boxes else "",
+            f"set {no_box} {'other ' if line_boxes else ''}groups to NO_BOX" if no_box else "",
+            f"applied widget classes from {classes_file.name}"]
+    message = ", ".join(d for d in done if d)
+    logger_.info(INDENT + message[0].upper() + message[1:])
     write_bob(tree, path)
 
 
-def report(what, count):
-    """Log how many things a step changed, if it changed any."""
+def report(message, count):
+    """Log a step's message, with {} replaced by how many things it changed, if it changed any."""
     if count:
-        logger_.info(f"{count} {what}")
+        logger_.info(INDENT + message.format(count))
 
 
 def write_bob(tree, path: Path):
@@ -704,7 +759,7 @@ def main(
     existing = [bob for bob in (bob_for(s, output_dir) for s in edls) if bob.exists()]
     if existing and not force:
         logger_.error("These .bob files already exist:\n"
-                      + "".join(f"  {bob}\n" for bob in existing)
+                      + "".join(f"{INDENT}{bob}\n" for bob in existing)
                       + "Re-run with --force to overwrite them.")
         raise typer.Exit(1)
 
@@ -717,7 +772,7 @@ def main(
         else:
             bob = convert(screen, bob_for(screen, output_dir), colors)
         logger_.info(f"[bold]Tidying {shown(bob)}[/bold]", extra={"markup": True})
-        tidy(bob, class_defs)
+        tidy(bob, class_defs, classes)
 
 
 if __name__ == "__main__":
