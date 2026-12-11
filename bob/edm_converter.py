@@ -9,12 +9,16 @@
 The converter leaves every group as the DEFAULT (group box) style. After converting,
 this script:
 
-  * turns each large rectangle that frames a heading section into a LINE_BOX
-    group with the same bounds, and moves the widgets inside it into that group;
-  * removes the extra converter groups that wrap a heading label + its rectangle;
   * replaces EDM traffic-light symbols (embedded displays) with LED widgets;
+  * rewrites the converter's EmbeddedPy scripts as EmbeddedJs;
+  * fixes formula PVs: EDM bit tests (`pv`&2048) become bitAND(), and stray
+    closing brackets in quoted PV names are removed;
   * replaces a title made of decoration groups at the top of the screen with one
     TITLE label, and removes the invisible popup button over it;
+  * removes right-click tooltip actions the converter adds to display buttons;
+  * removes the extra converter groups that wrap a heading label + its rectangle;
+  * turns each large rectangle that frames a heading section into a LINE_BOX
+    group with the same bounds, and moves the widgets inside it into that group;
   * sets every other group to the NO_BOX class;
   * applies the widget classes from dls_class.bcf, the same as opening the screen
     in Phoebus with -settings settings.ini and saving it.
@@ -27,6 +31,7 @@ import copy
 import re
 import shutil
 import subprocess
+import textwrap
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from typing import Annotated
@@ -61,35 +66,67 @@ DECORATION = {"rectangle", "ellipse", "polyline", "polygon", "arc", "label"}
 LED_SYMBOLS = {"symbols-traffic-light-symbol": {1: "good", 2: "warning", 3: "alarm"}}
 # LED class for a symbol driven by one on/off PV: (meaning at 0, meaning at 1) -> class
 LED_CLASSES = {("alarm", "good"): "GOOD_BAD", ("good", "alarm"): "ERROR", ("good", "warning"): "WARNING"}
+# A number in the converter's scripts
+NUM = r"-?[\d.]+(?:e-?\d+)?"
 # One state test in the converter's symbol script
-STATE = re.compile(r"(-?[\d.]+) <= val < (-?[\d.]+):\s*\n\s*"
+STATE = re.compile(rf"({NUM}) <= val < ({NUM}):\s*\n\s*"
                    r"widget\.setPropertyValue\('group_name', 'EDM Group (\d+)'\)")
+
+# Python lines the converter writes in its scripts, and the JavaScript for each
+PY_TO_JS = [
+    (re.compile(r"#(.*)"), r"//\1"),
+    (re.compile(r"from (org\.csstudio\.display\.builder\.runtime\.script) import (\w+)"),
+     r"var \2 = \1.\2;"),
+    (re.compile(r"(\w+) = (PVUtil\.\w+\(pvs\[\d+\]\))"), r"var \1 = \2;"),
+    (re.compile(rf"if ({NUM}) <= (\w+) < ({NUM}):"), r"if (\1 <= \2 && \2 < \3) {"),
+    (re.compile(rf"elif ({NUM}) <= (\w+) < ({NUM}):"), r"} else if (\1 <= \2 && \2 < \3) {"),
+    (re.compile(r"else:"), r"} else {"),
+    (re.compile(r"(widget\.setPropertyValue\('\w+', '[^']*'\))"), r"\1;"),
+]
+
+# A quoted PV name in a formula
+QUOTED_PV = re.compile(r"`([^`]*)`")
+# An EDM CALC bit test, `pv`&number, as the whole left operand. EDM's & is bitwise,
+# but in a Phoebus formula & is logical and, so this is true for any non-zero pv.
+BIT_TEST = re.compile(r"(?<=[=(])(`[^`]*`)\s*&\s*(\d+)(?![\d.])")
 
 
 def geti(w, key):
+    """An integer property of a widget, or 0 if it isn't set."""
     v = w.findtext(key)
     return int(float(v)) if v is not None else 0
 
 
-def seti(w, key, value):
+def property_element(w, key):
+    """A widget's <key> element, added after its <name> (or first) if it doesn't have one."""
     e = w.find(key)
+    if e is None:
+        e = ET.Element(key)
+        name = w.find("name")
+        # Some saved widgets have no <name> (e.g. a group in positioner/TESTING_positioner_embed_state.bob)
+        w.insert(list(w).index(name) + 1 if name is not None else 0, e)
+    return e
+
+
+def seti(w, key, value):
+    """Set an integer property of a widget, leaving it out of the file when 0."""
     if value == 0:
         # 0 is the default x/y, which Phoebus leaves out of the file
+        e = w.find(key)
         if e is not None:
             w.remove(e)
         return
-    if e is None:
-        e = ET.Element(key)
-        w.insert(list(w).index(w.find("name")) + 1, e)
-    e.text = str(value)
+    property_element(w, key).text = str(value)
 
 
 def bbox(w):
+    """A widget's (x, y, width, height), relative to its parent."""
     # Missing width/height means the widget default
     return geti(w, "x"), geti(w, "y"), geti(w, "width") or 100, geti(w, "height") or 20
 
 
 def is_frame(w):
+    """A rectangle big enough to be the frame around a heading section."""
     return (w.get("type") == "rectangle"
             and geti(w, "width") >= MIN_FRAME_WIDTH
             and geti(w, "height") >= MIN_FRAME_HEIGHT)
@@ -97,11 +134,7 @@ def is_frame(w):
 
 def set_class(w, name):
     """Set the widget class; apply_classes() then fills in the class properties."""
-    c = w.find("class")
-    if c is None:
-        c = ET.Element("class")
-        w.insert(list(w).index(w.find("name")) + 1, c)
-    c.text = name
+    property_element(w, "class").text = name
 
 
 def load_classes(bcf: Path):
@@ -147,6 +180,7 @@ def apply_class(w, props):
 
 
 def apply_classes(root, classes):
+    """Apply the class file to the display and every widget that has a class defined."""
     apply_class(root, classes[("display", "DEFAULT")])
     for w in root.iter("widget"):
         props = classes.get((w.get("type"), w.findtext("class") or "DEFAULT"))
@@ -160,6 +194,20 @@ def class_color(classes, widget_type, name, prop):
     c = copy.deepcopy(classes[(widget_type, name)][prop].find("color"))
     c.text = None
     return c
+
+
+def add_color_rules(led, exps, pvs, colors):
+    """Add rules setting an LED's colours from (expression, meaning) pairs."""
+    rules = ET.SubElement(led, "rules")
+    # Set both colours, so the LED shows the state whatever pv0 is
+    for prop in ("on_color", "off_color"):
+        rule = ET.SubElement(rules, "rule", {"name": f"State {prop}", "prop_id": prop,
+                                             "out_exp": "false"})
+        for exp, m in exps:
+            e = ET.SubElement(rule, "exp", {"bool_exp": exp})
+            ET.SubElement(e, "value").append(copy.deepcopy(colors[m]))
+        for pv in pvs:
+            ET.SubElement(rule, "pv_name").text = pv
 
 
 def symbols_to_leds(root, classes):
@@ -187,6 +235,7 @@ def symbols_to_leds(root, classes):
                   for lo, hi, g in STATE.findall(text) if float(lo) < float(hi)]
 
         def meaning(v):
+            """What the symbol shows when val is v."""
             return next((m for lo, hi, m in states if lo <= v < hi), "invalid")
 
         led = ET.Element("widget", {"type": "led", "version": "2.0.0"})
@@ -199,34 +248,98 @@ def symbols_to_leds(root, classes):
         cls = LED_CLASSES.get((meaning(0), meaning(1))) if truth and len(pvs) == 1 else None
         if cls:
             set_class(led, cls)
+        elif truth:
+            # One test per colour, listing the on/off combinations of the PVs
+            combos = {}
+            for v in range(1 << len(pvs)):
+                test = " && ".join(f"pv{i} {'!=' if v >> i & 1 else '=='} 0"
+                                   for i in range(len(pvs)))
+                combos.setdefault(meaning(v), []).append(test)
+            add_color_rules(led, [(" || ".join(tests), m) for m, tests in combos.items()],
+                            pvs, colors)
         else:
-            if truth:
-                # One test per colour, listing the on/off combinations of the PVs
-                combos = {}
-                for v in range(1 << len(pvs)):
-                    test = " && ".join(f"pv{i} {'!=' if v >> i & 1 else '=='} 0"
-                                       for i in range(len(pvs)))
-                    combos.setdefault(meaning(v), []).append(test)
-                exps = [(" || ".join(tests), m) for m, tests in combos.items()]
-            else:
-                exps = [(f"{lo:g} <= pv0 && pv0 < {hi:g}", m) for lo, hi, m in states]
-                # The converter's script shows group 0 for anything unmatched
-                exps.append(("true", "invalid"))
-            rules = ET.SubElement(led, "rules")
-            # Set both colours, so the LED shows the state whatever pv0 is
-            for prop in ("on_color", "off_color"):
-                rule = ET.SubElement(rules, "rule", {"name": f"State {prop}", "prop_id": prop,
-                                                     "out_exp": "false"})
-                for exp, m in exps:
-                    e = ET.SubElement(rule, "exp", {"bool_exp": exp})
-                    ET.SubElement(e, "value").append(copy.deepcopy(colors[m]))
-                for pv in pvs:
-                    ET.SubElement(rule, "pv_name").text = pv
+            exps = [(f"{lo:g} <= pv0 && pv0 < {hi:g}", m) for lo, hi, m in states]
+            # The converter's script shows group 0 for anything unmatched
+            exps.append(("true", "invalid"))
+            add_color_rules(led, exps, pvs, colors)
         parent = parents[w]
         idx = list(parent).index(w)
         parent.remove(w)
         parent.insert(idx, led)
         print(f"LED for {', '.join(pvs)}: " + (f"class {cls}" if cls else "colour rules"))
+
+
+def py_to_js(text):
+    """JavaScript for a converter-written Python script, or None if it has other lines."""
+    js = []
+    open_ifs = []  # indent of each if chain still waiting for its closing brace
+    # Phoebus can save the lines after the first comment indented, so dedent them separately
+    first, _, rest = text.partition("\n")
+    for line in [first.strip(), *textwrap.dedent(rest).splitlines()]:
+        stripped = line.strip()
+        if not stripped:
+            js.append("")
+            continue
+        for pattern, repl in PY_TO_JS:
+            if pattern.fullmatch(stripped):
+                out = pattern.sub(repl, stripped)
+                break
+        else:
+            return None
+        indent = len(line) - len(line.lstrip())
+        continues_chain = stripped.startswith(("elif ", "else:"))
+        while open_ifs and (indent < open_ifs[-1]
+                            or (indent == open_ifs[-1] and not continues_chain)):
+            js.append(" " * open_ifs.pop() + "}")
+        if stripped.startswith("if "):
+            open_ifs.append(indent)
+        js.append(" " * indent + out)
+    while open_ifs:
+        js.append(" " * open_ifs.pop() + "}")
+    return "\n".join(js) + "\n"
+
+
+def scripts_to_js(root):
+    """Rewrite the converter's EmbeddedPy scripts as EmbeddedJs.
+
+    Also fixes scripts already relabelled EmbeddedJs that still hold Python.
+    """
+    for script in root.iter("script"):
+        if script.get("file") not in ("EmbeddedPy", "EmbeddedJs"):
+            continue
+        text = script.find("text")
+        js = py_to_js(text.text or "")
+        if js is None:
+            if script.get("file") == "EmbeddedPy":
+                typer.secho(f"left as Python, not a script this knows how to convert:\n{text.text}",
+                            fg="yellow", err=True)
+            continue
+        script.set("file", "EmbeddedJs")
+        text.text = js
+        print(f"converted script to JavaScript: {script.findtext('pv_name')}")
+
+
+def fix_formula(formula):
+    """A converter-written formula PV with its EDM CALC leftovers fixed."""
+    def drop_paren(m):
+        # The converter sometimes adds an unmatched closing bracket to a PV name: `$(P)X)`
+        name = m.group(1)
+        while name.endswith(")") and name.count(")") > name.count("("):
+            name = name[:-1]
+        return f"`{name}`"
+
+    formula = QUOTED_PV.sub(drop_paren, formula)
+    return BIT_TEST.sub(r"bitAND(\1, \2)", formula)
+
+
+def fix_formulas(root):
+    """Fix the formula PVs the converter writes from EDM CALC expressions."""
+    for pv in root.iter("pv_name"):
+        if (pv.text or "").startswith("="):
+            fixed = fix_formula(pv.text)
+            if fixed != pv.text:
+                print(f"formula {pv.text} -> {fixed}")
+                pv.text = fixed
 
 
 def content_box(g, ox=0, oy=0):
@@ -254,20 +367,20 @@ def title_from_decoration(root):
     """Replace decoration groups across the top of the screen with one TITLE label."""
     groups = [g for g in root.findall("widget")
               if g.get("type") == "group" and g.find("widget") is not None and is_decoration(g)]
-    groups = [g for g in groups
-              if content_box(g)[1] <= TOLERANCE * 3 and content_box(g)[3] <= TITLE_BAND]
+    boxes = {g: content_box(g) for g in groups}
+    groups = [g for g in groups if boxes[g][1] <= TOLERANCE * 3 and boxes[g][3] <= TITLE_BAND]
     if not groups:
         return
     labels = [lbl for g in groups for lbl in g.iter("widget") if lbl.get("type") == "label"]
     # The widest label holds the title text, e.g. the PV name rather than an icon caption
     text = max(labels, key=lambda lbl: geti(lbl, "width")).findtext("text").strip()
-    bottom = max(content_box(g)[3] for g in groups)
+    bottom = max(boxes[g][3] for g in groups)
 
     title = ET.Element("widget", {"type": "label", "version": "2.0.0"})
     ET.SubElement(title, "name").text = "Title"
     set_class(title, TITLE)
     ET.SubElement(title, "text").text = text
-    ET.SubElement(title, "width").text = root.findtext("width") or str(max(content_box(g)[2] for g in groups))
+    ET.SubElement(title, "width").text = root.findtext("width") or str(max(boxes[g][2] for g in groups))
     ET.SubElement(title, "height").text = str(bottom)
     root.insert(list(root).index(groups[0]), title)
     for g in groups:
@@ -322,13 +435,13 @@ def frames_to_groups(root):
         rx, ry, rw, rh = bbox(r)
         # Only labels still at top level: ones already moved into a group have
         # coordinates relative to it
-        heading = [lbl for lbl in root.findall("widget")
-                   if lbl.get("type") == "label"
-                   and 0 < ry - geti(lbl, "y") <= HEADING_GAP and abs(geti(lbl, "x") - rx) <= 5]
-        if not heading:
+        candidates = [lbl for lbl in root.findall("widget")
+                      if lbl.get("type") == "label"
+                      and 0 < ry - geti(lbl, "y") <= HEADING_GAP and abs(geti(lbl, "x") - rx) <= 5]
+        if not candidates:
             # Not a heading section (e.g. a frame in a synoptic), leave it alone
             continue
-        heading = min(heading, key=lambda lbl: ry - geti(lbl, "y"))
+        heading = min(candidates, key=lambda lbl: ry - geti(lbl, "y"))
         g = ET.Element("widget", {"type": "group", "version": "3.0.0"})
         for key, value in [("name", heading.findtext("text").strip()),
                            ("x", rx), ("y", ry), ("width", rw), ("height", rh)]:
@@ -372,21 +485,28 @@ def convert(edl: Path, bob: Path, colors: Path) -> Path:
     return bob
 
 
-def tidy(path: Path, classes):
-    """Regroup a converted screen and apply the widget classes, in place."""
-    tree = ET.parse(path)
-    root = tree.getroot()
-
-    symbols_to_leds(root, classes)
-    title_from_decoration(root)
-    drop_tooltip_actions(root)
-    dissolve_heading_wrappers(root)
-    line_boxes = frames_to_groups(root)
+def groups_to_no_box(root, line_boxes):
+    """Give every group still using the converter's default class the NO_BOX class."""
     for g in root.iter("widget"):
         # Only change converter defaults; keep a class someone has already chosen
         if (g.get("type") == "group" and g not in line_boxes
                 and (g.findtext("class") or "DEFAULT") == "DEFAULT"):
             set_class(g, NO_BOX)
+
+
+def tidy(path: Path, classes):
+    """Tidy a converted screen in place: the steps listed at the top of this file."""
+    tree = ET.parse(path)
+    root = tree.getroot()
+
+    symbols_to_leds(root, classes)
+    scripts_to_js(root)
+    fix_formulas(root)
+    title_from_decoration(root)
+    drop_tooltip_actions(root)
+    dissolve_heading_wrappers(root)
+    line_boxes = frames_to_groups(root)
+    groups_to_no_box(root, line_boxes)
 
     for w in root.findall("widget"):
         if w not in line_boxes:
@@ -394,7 +514,12 @@ def tidy(path: Path, classes):
                   f"{w.findtext('text') or ''} {bbox(w)}")
 
     apply_classes(root, classes)
+    write_bob(tree, path)
 
+
+def write_bob(tree, path: Path):
+    """Write a screen back to its file, keeping the header ElementTree drops."""
+    root = tree.getroot()
     # Keep the XML declaration and "Saved on" comment that ElementTree drops
     header = ""
     with open(path) as f:
@@ -423,7 +548,7 @@ def main(
     force: Annotated[bool, typer.Option(
         "--force", "-f", help="Overwrite .bob files that already exist")] = False,
 ):
-    """Convert EDM screens to .bob with the Phoebus converter, then fix up the groups."""
+    """Convert EDM screens to .bob with the Phoebus converter, then tidy them up."""
     class_defs = load_classes(classes)
     edls = [s for s in screens if s.suffix != ".bob"]
     if edls and shutil.which(PHOEBUS) is None:
@@ -448,7 +573,7 @@ def main(
             bob = screen
         else:
             bob = convert(screen, bob_for(screen, output_dir), colors)
-        typer.secho(f"Regrouping and applying classes to {bob}", bold=True)
+        typer.secho(f"Tidying {bob}", bold=True)
         tidy(bob, class_defs)
 
 
