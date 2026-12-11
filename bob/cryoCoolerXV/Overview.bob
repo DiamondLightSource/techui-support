@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-02 10:30:58 by ryi58813-->
+<!--Saved on 2026-12-14 16:22:12 by ryi58813-->
 <display version="2.0.0">
   <name>Overview</name>
   <x>236</x>
+  <y use_class="true">0</y>
   <width>1250</width>
   <height>950</height>
   <background_color use_class="true">
@@ -11,7 +12,6 @@
   </background_color>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
-  <y use_class="true">0</y>
   <widget type="polyline" version="2.0.0">
     <name>EDM activeLineClass</name>
     <class>LINE_BOX</class>
@@ -102,36 +102,34 @@
         <pv_name>$(P)$(R)EngButtonsVis_STS</pv_name>
       </rule>
     </rules>
-    <widget type="embedded" version="2.0.0">
-      <name>EDM activeSymbolClass</name>
-      <file>Valve.bob</file>
+    <widget type="symbol" version="2.0.0">
+      <name>V10 valve</name>
+      <symbols>
+        <symbol>svgs/Valve_closed.svg</symbol>
+        <symbol>svgs/Valve_open.svg</symbol>
+        <symbol>svgs/Valve_error.svg</symbol>
+      </symbols>
       <x>759</x>
       <y>219</y>
       <width>50</width>
       <height>50</height>
-      <resize>3</resize>
-      <group_name>EDM Group 0</group_name>
-      <transparent>true</transparent>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text># pvs[0] = $(P)$(R)V10_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <initial_index>2</initial_index>
+      <rules>
+        <rule name="Valve state" prop_id="initial_index" out_exp="false">
+          <exp bool_exp="pv0==0">
+            <value>0</value>
+          </exp>
+          <exp bool_exp="pv0==1">
+            <value>1</value>
+          </exp>
+          <exp bool_exp="true">
+            <value>2</value>
+          </exp>
           <pv_name>$(P)$(R)V10_STS</pv_name>
-        </script>
-      </scripts>
+        </rule>
+      </rules>
       <tooltip>$(P)$(R)V10_STS</tooltip>
+      <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
     </widget>
     <widget type="group" version="3.0.0">
       <name>EDM Group 46</name>
@@ -293,17 +291,15 @@ else:
         <states use_class="true">
           <state use_class="true">
             <value use_class="true">0</value>
-            <label use_class="true">
-            </label>
+            <label use_class="true"></label>
             <color use_class="true">
-              <color name="Off" red="60" green="100" blue="60">
+              <color name="Off" red="237" green="237" blue="237">
               </color>
             </color>
           </state>
           <state use_class="true">
             <value use_class="true">1</value>
-            <label use_class="true">
-            </label>
+            <label use_class="true"></label>
             <color use_class="true">
               <color red="76" green="100" blue="171">
               </color>
@@ -311,7 +307,7 @@ else:
           </state>
         </states>
         <fallback_color use_class="true">
-          <color name="Off" red="60" green="100" blue="60">
+          <color name="Off" red="237" green="237" blue="237">
           </color>
         </fallback_color>
       </widget>
@@ -320,8 +316,8 @@ else:
         <text>T10</text>
         <x>9</x>
         <y>13</y>
-        <width>25</width>
-        <height>16</height>
+        <width>24</width>
+        <height>18</height>
         <font use_class="true">
           <font family="Cantarell" style="REGULAR" size="14.0">
           </font>
@@ -337,8 +333,8 @@ else:
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
       <widget type="polyline" version="2.0.0">
         <name>EDM activeLineClass</name>
@@ -358,68 +354,66 @@ else:
         <arrow_length>15</arrow_length>
       </widget>
     </widget>
-    <widget type="embedded" version="2.0.0">
-      <name>EDM activeSymbolClass</name>
-      <file>Valve.bob</file>
+    <widget type="symbol" version="2.0.0">
+      <name>V4 valve</name>
+      <symbols>
+        <symbol>svgs/Valve_closed.svg</symbol>
+        <symbol>svgs/Valve_open.svg</symbol>
+        <symbol>svgs/Valve_error.svg</symbol>
+      </symbols>
       <width>50</width>
       <height>50</height>
-      <resize>3</resize>
-      <group_name>EDM Group 0</group_name>
-      <transparent>true</transparent>
-      <scripts>
-        <script file="EmbeddedPy">
-          <text># pvs[0] = $(P)$(R)V4_STS
-  from org.csstudio.display.builder.runtime.script import PVUtil
-  val = PVUtil.getDouble(pvs[0])
-  if 0.0 &lt;= val &lt; 0.0:
-      widget.setPropertyValue('group_name', 'EDM Group 0')
-  elif 0.0 &lt;= val &lt; 0.0:
-      widget.setPropertyValue('group_name', 'EDM Group 1')
-  elif 0.0 &lt;= val &lt; 1.0:
-      widget.setPropertyValue('group_name', 'EDM Group 2')
-  elif 1.0 &lt;= val &lt; 2.0:
-      widget.setPropertyValue('group_name', 'EDM Group 3')
-  else:
-      widget.setPropertyValue('group_name', 'EDM Group 0')
-  </text>
+      <initial_index>2</initial_index>
+      <rules>
+        <rule name="Valve state" prop_id="initial_index" out_exp="false">
+          <exp bool_exp="pv0==0">
+            <value>0</value>
+          </exp>
+          <exp bool_exp="pv0==1">
+            <value>1</value>
+          </exp>
+          <exp bool_exp="true">
+            <value>2</value>
+          </exp>
           <pv_name>$(P)$(R)V4_STS</pv_name>
-        </script>
-      </scripts>
+        </rule>
+      </rules>
       <tooltip>$(P)$(R)V4_STS</tooltip>
+      <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
     </widget>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>ValveR.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V4 valve</name>
+    <symbols>
+      <symbol>svgs/ValveR_closed.svg</symbol>
+      <symbol>svgs/ValveR_open.svg</symbol>
+      <symbol>svgs/ValveR_error.svg</symbol>
+      <symbol>svgs/ValveR_9.svg</symbol>
+    </symbols>
     <x>338</x>
     <y>205</y>
     <width>50</width>
     <height>65</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V4_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 9.0 &lt;= val &lt; 10.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==9">
+          <value>3</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V4_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V4_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Message Box</name>
@@ -1192,206 +1186,233 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)EghPower_MON</pv_name>
     <x>39</x>
     <y>91</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)P2Pressure_MON</pv_name>
     <x>693</x>
     <y>88</y>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>0</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)BufferPower_MON</pv_name>
     <x>500</x>
     <y>90</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)PumpCurr_MON</pv_name>
     <x>459</x>
     <y>462</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)P1Pressure_MON</pv_name>
     <x>1142</x>
     <y>36</y>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>0</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)T2_Temp_MON</pv_name>
     <x>915</x>
     <y>150</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)T1_Temp_MON</pv_name>
     <x>1085</x>
     <y>150</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)T10_Temp_MON</pv_name>
     <x>941</x>
     <y>361</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)F2Flow_MON</pv_name>
     <x>920</x>
     <y>318</y>
     <width>79</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
@@ -1452,81 +1473,84 @@ else:
     <arrows>1</arrows>
     <arrow_length>15</arrow_length>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>Valve.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V3 valve</name>
+    <symbols>
+      <symbol>svgs/Valve_closed.svg</symbol>
+      <symbol>svgs/Valve_open.svg</symbol>
+      <symbol>svgs/Valve_error.svg</symbol>
+    </symbols>
     <x>464</x>
     <y>220</y>
     <width>50</width>
     <height>50</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V3_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V3_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V3_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)L2Level_MON</pv_name>
     <x>601</x>
     <y>457</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)EGH_Temp_MON</pv_name>
     <x>270</x>
     <y>30</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
@@ -1590,69 +1614,63 @@ else:
       </rule>
     </rules>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>Valve.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V6 valve</name>
+    <symbols>
+      <symbol>svgs/Valve_closed.svg</symbol>
+      <symbol>svgs/Valve_open.svg</symbol>
+      <symbol>svgs/Valve_error.svg</symbol>
+    </symbols>
     <x>662</x>
     <y>220</y>
     <width>50</width>
     <height>50</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V6_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V6_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V6_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>ValveRot.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V1 valve</name>
+    <symbols>
+      <symbol>svgs/ValveRot_closed.svg</symbol>
+      <symbol>svgs/ValveRot_open.svg</symbol>
+      <symbol>svgs/ValveRot_error.svg</symbol>
+    </symbols>
     <x>1122</x>
     <y>234</y>
     <width>50</width>
     <height>50</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V1_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V1_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V1_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="group" version="3.0.0">
     <name>EDM Group 15</name>
@@ -1687,17 +1705,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -1705,7 +1721,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -1714,8 +1730,8 @@ else:
       <text>T1</text>
       <x>13</x>
       <y>13</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -1731,8 +1747,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -1768,17 +1784,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -1786,7 +1800,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -1795,8 +1809,8 @@ else:
       <text>T2</text>
       <x>13</x>
       <y>13</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -1812,8 +1826,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="polyline" version="2.0.0">
@@ -1869,17 +1883,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -1887,7 +1899,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -1896,8 +1908,8 @@ else:
       <text>P1</text>
       <x>12</x>
       <y>13</y>
-      <width>18</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -1913,8 +1925,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -1950,17 +1962,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -1968,7 +1978,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -1977,8 +1987,8 @@ else:
       <text>L1</text>
       <x>13</x>
       <y>12</y>
-      <width>16</width>
-      <height>16</height>
+      <width>15</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -1994,8 +2004,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -2031,17 +2041,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -2049,7 +2057,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -2058,8 +2066,8 @@ else:
       <text>T</text>
       <x>16</x>
       <y>13</y>
-      <width>9</width>
-      <height>16</height>
+      <width>8</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -2075,8 +2083,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="polyline" version="2.0.0">
@@ -2192,17 +2200,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -2210,7 +2216,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -2219,8 +2225,8 @@ else:
       <text>P2</text>
       <x>12</x>
       <y>13</y>
-      <width>18</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -2236,8 +2242,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -2273,17 +2279,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -2291,7 +2295,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -2300,8 +2304,8 @@ else:
       <text>L2</text>
       <x>13</x>
       <y>13</y>
-      <width>16</width>
-      <height>16</height>
+      <width>15</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -2317,8 +2321,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="embedded" version="2.0.0">
@@ -2333,19 +2337,20 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FRBuffer_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)FRBuffer_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)FRBuffer_STS</pv_name>
       </script>
     </scripts>
@@ -2408,25 +2413,28 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)CalcPower_MON</pv_name>
     <x>976</x>
     <y>54</y>
     <width>103</width>
     <height>27</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>0</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
@@ -2468,37 +2476,34 @@ else:
     </line_color>
     <arrow_length>15</arrow_length>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>Valve.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V5 valve</name>
+    <symbols>
+      <symbol>svgs/Valve_closed.svg</symbol>
+      <symbol>svgs/Valve_open.svg</symbol>
+      <symbol>svgs/Valve_error.svg</symbol>
+    </symbols>
     <x>772</x>
     <y>220</y>
     <width>50</width>
     <height>50</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V5_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V5_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V5_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="polyline" version="2.0.0">
     <name>EDM activeLineClass</name>
@@ -2658,21 +2663,22 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR1_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)FR1_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 <= val && val < 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)FR1_STS</pv_name>
       </script>
     </scripts>
@@ -2710,21 +2716,22 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR2_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)FR2_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 <= val && val < 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)FR2_STS</pv_name>
       </script>
     </scripts>
@@ -2742,21 +2749,22 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR4_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)FR4_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 <= val && val < 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)FR4_STS</pv_name>
       </script>
     </scripts>
@@ -2774,21 +2782,22 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR3_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)FR3_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 <= val && val < 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)FR3_STS</pv_name>
       </script>
     </scripts>
@@ -2817,24 +2826,27 @@ else:
   </widget>
   <widget type="textupdate" version="2.0.0">
     <name>EDM activeXTextDspClass_noedit</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)EGHTarget_SP</pv_name>
     <x>270</x>
     <y>55</y>
     <width>58</width>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <background_color>
-      <color red="184" green="195" blue="223">
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="245" green="247" blue="250">
       </color>
     </background_color>
     <precision>1</precision>
-    <horizontal_alignment>1</horizontal_alignment>
-    <vertical_alignment>1</vertical_alignment>
-    <border_color>
-      <color red="196" green="196" blue="196">
+    <horizontal_alignment use_class="true">1</horizontal_alignment>
+    <vertical_alignment use_class="true">1</vertical_alignment>
+    <border_color use_class="true">
+      <color red="203" green="213" blue="225">
       </color>
     </border_color>
   </widget>
@@ -2970,8 +2982,8 @@ else:
       <text>0%</text>
       <x>5</x>
       <y>3</y>
-      <width>21</width>
-      <height>16</height>
+      <width>19</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -2987,8 +2999,8 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="textupdate" version="2.0.0">
@@ -3028,23 +3040,24 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)BUFFER_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 2.0 &lt;= val &lt; 3.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)BUFFER_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 <= val && val < 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else if (2.0 <= val && val < 3.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 4');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)BUFFER_STS</pv_name>
       </script>
     </scripts>
@@ -3061,23 +3074,24 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)EGH_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 2.0 &lt;= val &lt; 3.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)EGH_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 <= val && val < 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else if (2.0 <= val && val < 3.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 4');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)EGH_STS</pv_name>
       </script>
     </scripts>
@@ -3094,21 +3108,22 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)PUMP_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+      <script file="EmbeddedJs">
+        <text><![CDATA[// pvs[0] = $(P)$(R)PUMP_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 <= val && val < 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 <= val && val < 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 <= val && val < 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+]]></text>
         <pv_name>$(P)$(R)PUMP_STS</pv_name>
       </script>
     </scripts>
@@ -3166,17 +3181,15 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -3184,7 +3197,7 @@ else:
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -3193,8 +3206,8 @@ else:
       <text>F2</text>
       <x>12</x>
       <y>12</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -3210,40 +3223,38 @@ else:
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>ValveRot.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V2 valve</name>
+    <symbols>
+      <symbol>svgs/ValveRot_closed.svg</symbol>
+      <symbol>svgs/ValveRot_open.svg</symbol>
+      <symbol>svgs/ValveRot_error.svg</symbol>
+    </symbols>
     <x>868</x>
     <y>234</y>
     <width>50</width>
     <height>50</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V2_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V2_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V2_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="group" version="3.0.0">
     <name>EDM Group 25</name>
@@ -3470,8 +3481,8 @@ else:
     <text>V7</text>
     <x>660</x>
     <y>40</y>
-    <width>18</width>
-    <height>16</height>
+    <width>17</width>
+    <height>18</height>
     <font use_class="true">
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
@@ -3487,16 +3498,16 @@ else:
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
     <text>V8</text>
     <x>880</x>
     <y>38</y>
-    <width>18</width>
-    <height>16</height>
+    <width>17</width>
+    <height>18</height>
     <font use_class="true">
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
@@ -3512,8 +3523,8 @@ else:
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
@@ -3739,7 +3750,7 @@ else:
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS)`?1:0</pv_name>
+        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`?1:0</pv_name>
       </rule>
     </rules>
     <widget type="textentry" version="3.0.0">
@@ -3892,7 +3903,7 @@ else:
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS)`?1:0</pv_name>
+        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`?1:0</pv_name>
       </rule>
     </rules>
     <widget type="action_button" version="3.0.0">
@@ -3937,8 +3948,8 @@ else:
     <widget type="textentry" version="3.0.0">
       <name>EDM activeXTextDspClass</name>
       <pv_name>$(P)$(R)P2_SP</pv_name>
-      <x>5</x>
-      <y>30</y>
+      <x>4</x>
+      <y>29</y>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -3962,31 +3973,31 @@ else:
         </color>
       </border_color>
     </widget>
-  </widget>
-  <widget type="textupdate" version="2.0.0">
-    <name>EDM activeXTextDspClass_noedit</name>
-    <pv_name>$(P)$(R)P2_SP</pv_name>
-    <x>693</x>
-    <y>112</y>
-    <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
+    <widget type="textupdate" version="2.0.0">
+      <name>EDM activeXTextDspClass_noedit</name>
+      <pv_name>$(P)$(R)P2_SP</pv_name>
+      <x>4</x>
+      <y>29</y>
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
-    </font>
-    <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
-    </foreground_color>
-    <background_color use_class="true">
-      <color red="245" green="247" blue="250">
-      </color>
-    </background_color>
-    <precision>0</precision>
-    <horizontal_alignment use_class="true">1</horizontal_alignment>
-    <vertical_alignment use_class="true">1</vertical_alignment>
-    <border_color use_class="true">
-      <color red="203" green="213" blue="225">
-      </color>
-    </border_color>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
+        </color>
+      </background_color>
+      <precision>0</precision>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
+        </color>
+      </border_color>
+    </widget>
   </widget>
   <widget type="group" version="3.0.0">
     <name>EDM Group 29</name>
@@ -5302,38 +5313,38 @@ Step</text>
       </rule>
     </rules>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>ValveR.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>V10 valve</name>
+    <symbols>
+      <symbol>svgs/ValveR_closed.svg</symbol>
+      <symbol>svgs/ValveR_open.svg</symbol>
+      <symbol>svgs/ValveR_error.svg</symbol>
+      <symbol>svgs/ValveR_9.svg</symbol>
+    </symbols>
     <x>1058</x>
     <y>385</y>
     <width>50</width>
     <height>65</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V10_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 9.0 &lt;= val &lt; 10.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-</text>
+    <initial_index>2</initial_index>
+    <rules>
+      <rule name="Valve state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==0">
+          <value>0</value>
+        </exp>
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==9">
+          <value>3</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>2</value>
+        </exp>
         <pv_name>$(P)$(R)V10_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)V10_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="group" version="3.0.0">
     <name>EDM Group 39</name>
@@ -5417,8 +5428,8 @@ else:
         <text>T4</text>
         <x>13</x>
         <y>13</y>
-        <width>17</width>
-        <height>16</height>
+        <width>16</width>
+        <height>18</height>
         <font use_class="true">
           <font family="Cantarell" style="REGULAR" size="14.0">
           </font>
@@ -5434,8 +5445,8 @@ else:
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
       <widget type="polyline" version="2.0.0">
         <name>EDM activeLineClass</name>
@@ -5611,7 +5622,7 @@ else:
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=(`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`)&amp;(`$(P)$(R)Mode_STS)`==128)?1:0</pv_name>
+        <pv_name>=(`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`)&amp;(`$(P)$(R)Mode_STS`==128)?1:0</pv_name>
       </rule>
     </rules>
     <widget type="textentry" version="3.0.0">
@@ -6142,17 +6153,15 @@ EXIST</text>
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
+            <color name="Off" red="237" green="237" blue="237">
             </color>
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true"></label>
           <color use_class="true">
             <color red="76" green="100" blue="171">
             </color>
@@ -6160,7 +6169,7 @@ EXIST</text>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
+        <color name="Off" red="237" green="237" blue="237">
         </color>
       </fallback_color>
     </widget>
@@ -6169,8 +6178,8 @@ EXIST</text>
       <text>F1</text>
       <x>14</x>
       <y>13</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -6186,8 +6195,8 @@ EXIST</text>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -6236,8 +6245,8 @@ EXIST</text>
       <name>EDM activeXTextClass</name>
       <text>100%</text>
       <y>3</y>
-      <width>36</width>
-      <height>16</height>
+      <width>35</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -6253,8 +6262,8 @@ EXIST</text>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -6302,8 +6311,8 @@ EXIST</text>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>50%</text>
-      <width>29</width>
-      <height>16</height>
+      <width>27</width>
+      <height>18</height>
       <font use_class="true">
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
@@ -6319,8 +6328,8 @@ EXIST</text>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
       <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
       <auto_size>true</auto_size>
+      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="group" version="3.0.0">
@@ -6379,7 +6388,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;16384?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 16384)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6419,7 +6428,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;8?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 8)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6459,7 +6468,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;16?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 16)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6521,7 +6530,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;8192?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 8192)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6561,7 +6570,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;32?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 32)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6601,7 +6610,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;1024?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 1024)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6641,7 +6650,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;512?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 512)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6681,7 +6690,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;256?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 256)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6721,7 +6730,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;128?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 128)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6762,7 +6771,7 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;4096?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 4096)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6802,14 +6811,13 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;2048?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 2048)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
-    <class>LINE_BOX</class>
     <actions>
       <action type="write_pv">
         <description>Buffer Top Up</description>
@@ -6823,16 +6831,16 @@ EXIST</text>
     <y>780</y>
     <width>150</width>
     <height>45</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color>
-      <color red="29" green="41" blue="69">
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <rules>
@@ -6843,14 +6851,13 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;4?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 4)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
-    <class>LINE_BOX</class>
     <actions>
       <action type="write_pv">
         <description>Abort</description>
@@ -6864,16 +6871,16 @@ EXIST</text>
     <y>780</y>
     <width>150</width>
     <height>45</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color>
-      <color red="29" green="41" blue="69">
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <rules>
@@ -6884,14 +6891,13 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;2?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 2)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
-    <class>LINE_BOX</class>
     <actions>
       <action type="write_pv">
         <description>OK</description>
@@ -6905,16 +6911,16 @@ EXIST</text>
     <y>780</y>
     <width>150</width>
     <height>45</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color>
-      <color red="29" green="41" blue="69">
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249">
       </color>
     </background_color>
     <rules>
@@ -6925,7 +6931,7 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;64?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 64)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
