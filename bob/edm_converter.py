@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.10"
-# dependencies = ["typer"]
+# dependencies = ["typer", "rich"]
 # ///
 # Written with Claude Code (Claude Opus 5.5, Anthropic).
 """Convert EDM screens to .bob with the Phoebus converter, then tidy up the groups.
@@ -26,8 +26,12 @@ this script:
 Absolute widget positions are unchanged.
 
 Passing a .bob instead of a .edl skips the conversion and only regroups it, in place.
+
+By default it prints one line per step and any warnings; --log-level DEBUG shows
+every change it makes.
 """
 import copy
+import logging
 import re
 import shutil
 import subprocess
@@ -37,9 +41,17 @@ from pathlib import Path
 from typing import Annotated
 
 import typer
+from rich.logging import RichHandler
+from rich.markup import escape
+
+logger_ = logging.getLogger(__name__)
 
 PHOEBUS = "phoebus.sh"
 CONVERTER = "org.csstudio.display.converter.edm.Converter"
+# One Phoebus log line: date, time, level, [logger], message
+PHOEBUS_LOG = re.compile(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d (\w+) \[[^\]]*\] (.*)")
+# Phoebus log levels to pass on as they are; the rest (INFO, CONFIG, FINE...) become DEBUG
+PHOEBUS_LEVELS = {"SEVERE": logging.ERROR, "WARNING": logging.WARNING}
 DEFAULT_COLORS = Path("/dls_sw/prod/tools/RHEL7-x86_64/edm/1-12-89dls2/src/edm/setup/colors.list")
 DEFAULT_CLASSES = Path(__file__).resolve().parent / "dls_class.bcf"
 
@@ -89,6 +101,11 @@ QUOTED_PV = re.compile(r"`([^`]*)`")
 # An EDM CALC bit test, `pv`&number, as the whole left operand. EDM's & is bitwise,
 # but in a Phoebus formula & is logical and, so this is true for any non-zero pv.
 BIT_TEST = re.compile(r"(?<=[=(])(`[^`]*`)\s*&\s*(\d+)(?![\d.])")
+# An EDM CALC PV the converter left untranslated, e.g. CALC\\\{A&1\}($(P)X
+# (its backslashes vary, and the closing bracket can be missing)
+EDM_CALC = re.compile(r"CALC\\*\{(.*?)\\*\}\((.*)")
+# What a CALC expression may hold to be translated: variables A-L, numbers, operators
+CALC_EXPRESSION = re.compile(r"(?:[A-L](?![A-Za-z])|[\d.]+|[-+*/&|!=#<>?:() ])+")
 
 
 def geti(w, key):
@@ -211,7 +228,7 @@ def add_color_rules(led, exps, pvs, colors):
 
 
 def symbols_to_leds(root, classes):
-    """Replace embedded EDM traffic-light symbols with LEDs.
+    """Replace embedded EDM traffic-light symbols with LEDs, and return how many.
 
     A symbol driven by one on/off PV becomes an LED with the matching class.
     Anything else (several PVs, or a PV with more than two values) becomes an
@@ -222,6 +239,7 @@ def symbols_to_leds(root, classes):
               "warning": class_color(classes, "led", "WARNING", "on_color"),
               "invalid": class_color(classes, "multi_state_led", "GOOD_BAD_ERROR", "fallback_color")}
     parents = {c: p for p in root.iter() for c in p}
+    count = 0
     for w in list(root.iter("widget")):
         meanings = LED_SYMBOLS.get(Path(w.findtext("file") or "").stem)
         if w.get("type") != "embedded" or meanings is None:
@@ -266,7 +284,9 @@ def symbols_to_leds(root, classes):
         idx = list(parent).index(w)
         parent.remove(w)
         parent.insert(idx, led)
-        print(f"LED for {', '.join(pvs)}: " + (f"class {cls}" if cls else "colour rules"))
+        logger_.debug(f"LED for {', '.join(pvs)}: " + (f"class {cls}" if cls else "colour rules"))
+        count += 1
+    return count
 
 
 def py_to_js(text):
@@ -300,10 +320,11 @@ def py_to_js(text):
 
 
 def scripts_to_js(root):
-    """Rewrite the converter's EmbeddedPy scripts as EmbeddedJs.
+    """Rewrite the converter's EmbeddedPy scripts as EmbeddedJs, and return how many.
 
     Also fixes scripts already relabelled EmbeddedJs that still hold Python.
     """
+    count = 0
     for script in root.iter("script"):
         if script.get("file") not in ("EmbeddedPy", "EmbeddedJs"):
             continue
@@ -311,12 +332,13 @@ def scripts_to_js(root):
         js = py_to_js(text.text or "")
         if js is None:
             if script.get("file") == "EmbeddedPy":
-                typer.secho(f"left as Python, not a script this knows how to convert:\n{text.text}",
-                            fg="yellow", err=True)
+                logger_.warning(f"Left script as Python, not one this knows how to convert:\n{text.text}")
             continue
         script.set("file", "EmbeddedJs")
         text.text = js
-        print(f"converted script to JavaScript: {script.findtext('pv_name')}")
+        logger_.debug(f"Converted script to JavaScript: {script.findtext('pv_name')}")
+        count += 1
+    return count
 
 
 def fix_formula(formula):
@@ -332,14 +354,77 @@ def fix_formula(formula):
     return BIT_TEST.sub(r"bitAND(\1, \2)", formula)
 
 
+def mixes_and_or(expression):
+    """Whether an expression has 'and' and 'or' operators side by side without brackets.
+
+    CALC does 'and' first, but a Phoebus formula works left to right.
+    """
+    levels = [set()]  # the operators seen at each bracket depth
+    for m in re.finditer(r"[()]|&&?|\|\|?", expression):
+        op = m.group()
+        if op == "(":
+            levels.append(set())
+        elif op == ")":
+            if len(levels) > 1:
+                levels.pop()
+        else:
+            levels[-1].add(op[0])
+        if len(levels[-1]) == 2:
+            return True
+    return False
+
+
+def calc_to_formula(pv):
+    """A Phoebus formula for an untranslated EDM CALC PV.
+
+    Raises ValueError, saying why, if the PV can't be translated reliably.
+    """
+    m = EDM_CALC.fullmatch(pv)
+    if m is None:
+        raise ValueError("not in the form CALC{expression}(pvs)")
+    expression, args = m.groups()
+    if args.count(")") > args.count("("):
+        args = args[:-1]
+    pvs = [a.strip() for a in args.split(",")]
+    if not CALC_EXPRESSION.fullmatch(expression):
+        raise ValueError("uses a function or operator this can't translate")
+    if mixes_and_or(expression):
+        raise ValueError("mixes & and | without brackets, which Phoebus evaluates in a different order")
+    # CALC uses = and # for equal and not equal
+    expression = re.sub(r"(?<![<>!=])=(?!=)", "==", expression).replace("#", "!=")
+    try:
+        expression = re.sub(r"[A-L]", lambda v: f"`{pvs[ord(v.group()) - ord('A')]}`", expression)
+    except IndexError:
+        raise ValueError("uses a variable with no PV for it") from None
+    formula = fix_formula(f"={expression}")
+    # Any single & or | left next to a PV is a CALC bitwise operation on its value,
+    # which would become a logical one in Phoebus
+    if re.search(r"`\s*(?<![&|])[&|](?![&|])|(?<![&|])[&|](?![&|])\s*`", formula):
+        raise ValueError("uses & or | on a PV's value, which is bitwise in CALC but logical in Phoebus")
+    return formula
+
+
 def fix_formulas(root):
-    """Fix the formula PVs the converter writes from EDM CALC expressions."""
+    """Fix the formula PVs the converter writes from EDM CALC expressions, and return how many."""
+    count = 0
     for pv in root.iter("pv_name"):
-        if (pv.text or "").startswith("="):
+        text = pv.text or ""
+        if text.startswith("CALC"):
+            try:
+                formula = calc_to_formula(text)
+            except ValueError as e:
+                logger_.warning(f"Left CALC PV as is, fix it by hand ({e}): {text}")
+                continue
+            logger_.debug(f"CALC {text} -> {formula}")
+            pv.text = formula
+            count += 1
+        elif text.startswith("="):
             fixed = fix_formula(pv.text)
             if fixed != pv.text:
-                print(f"formula {pv.text} -> {fixed}")
+                logger_.debug(f"Formula {pv.text} -> {fixed}")
                 pv.text = fixed
+                count += 1
+    return count
 
 
 def content_box(g, ox=0, oy=0):
@@ -392,8 +477,8 @@ def title_from_decoration(root):
                 and not (b.findtext("text") or "").strip()
                 and geti(b, "y") + bbox(b)[3] <= TITLE_BAND):
             root.remove(b)
-            print(f"removed invisible button over title: {bbox(b)}")
-    print(f"TITLE '{text}' replaces {len(groups)} decoration group(s)")
+            logger_.debug(f"Removed invisible button over title: {bbox(b)}")
+    logger_.info(f"Title '{text}' replaces {len(groups)} decoration group(s)")
 
 
 def drop_tooltip_actions(root):
@@ -401,7 +486,9 @@ def drop_tooltip_actions(root):
 
     The converter merges an invisible EDM button3Popup (right-click tooltip) into
     the related display button under it, as a second open_display action.
+    Returns how many actions were removed.
     """
+    count = 0
     for b in root.iter("widget"):
         actions = b.find("actions")
         if b.get("type") != "action_button" or actions is None:
@@ -411,12 +498,15 @@ def drop_tooltip_actions(root):
         if tooltips and len(tooltips) < len(actions.findall("action")):
             for a in tooltips:
                 actions.remove(a)
-                print(f"removed tooltip action from button '{b.findtext('text') or ''}': "
-                      f"{a.findtext('file')}")
+                logger_.debug(f"Removed tooltip action from button '{b.findtext('text') or ''}': "
+                              f"{a.findtext('file')}")
+                count += 1
+    return count
 
 
 def dissolve_heading_wrappers(root):
-    """Lift the children of top-level groups that contain a heading frame."""
+    """Lift the children of top-level groups that contain a heading frame, and return how many groups."""
+    count = 0
     for g in list(root.findall("widget")):
         if g.get("type") == "group" and any(is_frame(c) for c in g.findall("widget")):
             gx, gy = geti(g, "x"), geti(g, "y")
@@ -426,6 +516,8 @@ def dissolve_heading_wrappers(root):
                 seti(c, "x", geti(c, "x") + gx)
                 seti(c, "y", geti(c, "y") + gy)
                 root.insert(idx + i, c)
+            count += 1
+    return count
 
 
 def frames_to_groups(root):
@@ -462,7 +554,7 @@ def frames_to_groups(root):
                 seti(w, "y", y - ry)
                 g.append(w)
         created.append(g)
-        print(f"LINE_BOX '{g.findtext('name')}': {len(g.findall('widget'))} widgets")
+        logger_.debug(f"LINE_BOX '{g.findtext('name')}': {len(g.findall('widget'))} widgets")
     return created
 
 
@@ -471,27 +563,62 @@ def bob_for(edl: Path, output_dir: Path | None) -> Path:
     return (output_dir or edl.resolve().parent) / f"{edl.stem}.bob"
 
 
+def shown(path: Path) -> str:
+    """A path for a log message: relative to the current directory if it's under it."""
+    path = path.resolve()
+    return escape(str(path.relative_to(Path.cwd()) if path.is_relative_to(Path.cwd()) else path))
+
+
 def convert(edl: Path, bob: Path, colors: Path) -> Path:
     """Run the Phoebus EDM converter on one screen and return the .bob it wrote."""
     # The converter refuses to overwrite, so clear the way (main() has checked --force)
     bob.unlink(missing_ok=True)
+    logger_.info(f"[bold]Converting edl screen {shown(edl)} to {shown(bob)}[/bold]",
+                 extra={"markup": True})
     cmd = [PHOEBUS, "-main", CONVERTER, "-colors", str(colors),
            "-output", str(bob.parent), str(edl)]
-    typer.echo(" ".join(cmd))
-    result = subprocess.run(cmd)
+    logger_.debug(" ".join(cmd))
+    result = subprocess.run(cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
     if result.returncode != 0 or not bob.exists():
-        typer.secho(f"Conversion of {edl} failed (no {bob} written)", fg="red", err=True)
+        logger_.error(f"Conversion of {edl} failed (no {bob} written). Phoebus output:\n"
+                      + result.stdout)
         raise typer.Exit(1)
+    log_phoebus_output(result.stdout)
     return bob
 
 
+def log_phoebus_output(output):
+    """Pass the converter's log on: warnings as they are (repeats once, with a count), the rest as DEBUG."""
+    messages = []  # (level, text), with continuation lines joined on
+    for line in output.splitlines():
+        m = PHOEBUS_LOG.fullmatch(line.strip())
+        if m:
+            messages.append((PHOEBUS_LEVELS.get(m.group(1), logging.DEBUG), m.group(2)))
+        elif messages:
+            level, text = messages[-1]
+            messages[-1] = (level, f"{text}\n{line}")
+        elif line.strip():
+            messages.append((logging.DEBUG, line))
+    counts = {}
+    for level, text in messages:
+        if level == logging.DEBUG:
+            logger_.debug(f"Phoebus: {text}")
+        else:
+            counts[(level, text)] = counts.get((level, text), 0) + 1
+    for (level, text), n in counts.items():
+        logger_.log(level, f"Phoebus: {text}" + (f" ({n} times)" if n > 1 else ""))
+
+
 def groups_to_no_box(root, line_boxes):
-    """Give every group still using the converter's default class the NO_BOX class."""
+    """Give every group still using the converter's default class NO_BOX, and return how many."""
+    count = 0
     for g in root.iter("widget"):
         # Only change converter defaults; keep a class someone has already chosen
         if (g.get("type") == "group" and g not in line_boxes
                 and (g.findtext("class") or "DEFAULT") == "DEFAULT"):
             set_class(g, NO_BOX)
+            count += 1
+    return count
 
 
 def tidy(path: Path, classes):
@@ -499,22 +626,30 @@ def tidy(path: Path, classes):
     tree = ET.parse(path)
     root = tree.getroot()
 
-    symbols_to_leds(root, classes)
-    scripts_to_js(root)
-    fix_formulas(root)
+    report("traffic-light symbols replaced with LEDs", symbols_to_leds(root, classes))
+    report("scripts converted to JavaScript", scripts_to_js(root))
+    report("formula PVs fixed", fix_formulas(root))
     title_from_decoration(root)
-    drop_tooltip_actions(root)
-    dissolve_heading_wrappers(root)
+    report("tooltip actions removed from buttons", drop_tooltip_actions(root))
+    report("heading wrapper groups removed", dissolve_heading_wrappers(root))
     line_boxes = frames_to_groups(root)
-    groups_to_no_box(root, line_boxes)
+    report("LINE_BOX groups made from heading frames", len(line_boxes))
+    report("groups set to NO_BOX", groups_to_no_box(root, line_boxes))
 
-    for w in root.findall("widget"):
-        if w not in line_boxes:
-            print(f"left at top level: {w.get('type')} {w.findtext('name')} "
-                  f"{w.findtext('text') or ''} {bbox(w)}")
+    left = [w for w in root.findall("widget") if w not in line_boxes]
+    for w in left:
+        logger_.debug(f"Left at top level: {w.get('type')} {w.findtext('name')} "
+                      f"{w.findtext('text') or ''} {bbox(w)}")
+    report("widgets left at top level, outside a LINE_BOX", len(left))
 
     apply_classes(root, classes)
     write_bob(tree, path)
+
+
+def report(what, count):
+    """Log how many things a step changed, if it changed any."""
+    if count:
+        logger_.info(f"{count} {what}")
 
 
 def write_bob(tree, path: Path):
@@ -536,6 +671,13 @@ def write_bob(tree, path: Path):
         f.write("\n")
 
 
+def log_level(level: str):
+    """Send log messages at this level and above to the terminal, as techui-builder does."""
+    # No markup by default: widget text and PV names can contain [brackets]
+    logging.basicConfig(level=level.upper(), format="%(message)s",
+                        handlers=[RichHandler(show_time=False, show_path=False)])
+
+
 def main(
     screens: Annotated[list[Path], typer.Argument(
         exists=True, dir_okay=False, help=".edl screens to convert (or .bob files to regroup only)")],
@@ -547,22 +689,23 @@ def main(
         exists=True, dir_okay=False, help="Phoebus widget class file to apply")] = DEFAULT_CLASSES,
     force: Annotated[bool, typer.Option(
         "--force", "-f", help="Overwrite .bob files that already exist")] = False,
+    loglevel: Annotated[str, typer.Option(
+        "--log-level", "-l", help="Set log level to INFO, DEBUG, WARNING, ERROR or CRITICAL",
+        case_sensitive=False, callback=log_level)] = "INFO",
 ):
     """Convert EDM screens to .bob with the Phoebus converter, then tidy them up."""
     class_defs = load_classes(classes)
     edls = [s for s in screens if s.suffix != ".bob"]
     if edls and shutil.which(PHOEBUS) is None:
-        typer.secho(f"{PHOEBUS} not found on PATH. Run 'module load phoebus' and try again.",
-                    fg="red", err=True)
+        logger_.error(f"{PHOEBUS} not found on PATH. Run 'module load phoebus' and try again.")
         raise typer.Exit(1)
 
     # Check everything up front, so nothing is half-converted
     existing = [bob for bob in (bob_for(s, output_dir) for s in edls) if bob.exists()]
     if existing and not force:
-        typer.secho("These .bob files already exist:", fg="red", err=True)
-        for bob in existing:
-            typer.secho(f"  {bob}", fg="red", err=True)
-        typer.secho("Re-run with --force to overwrite them.", fg="red", err=True)
+        logger_.error("These .bob files already exist:\n"
+                      + "".join(f"  {bob}\n" for bob in existing)
+                      + "Re-run with --force to overwrite them.")
         raise typer.Exit(1)
 
     if output_dir is not None:
@@ -573,7 +716,7 @@ def main(
             bob = screen
         else:
             bob = convert(screen, bob_for(screen, output_dir), colors)
-        typer.secho(f"Tidying {bob}", bold=True)
+        logger_.info(f"[bold]Tidying {shown(bob)}[/bold]", extra={"markup": True})
         tidy(bob, class_defs)
 
 
