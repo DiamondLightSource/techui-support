@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-11-25 09:20:06 by ryi58813-->
+<!--Saved on 2026-12-11 13:47:57 by ryi58813-->
 <display version="2.0.0">
   <name>About</name>
   <x>586</x>
-  <y use_class="true">0</y>
   <width>1274</width>
   <height>958</height>
-  <background_color use_class="true">
+  <background_color>
     <color red="245" green="247" blue="250">
     </color>
   </background_color>
@@ -14,20 +13,21 @@
   <grid_step_y>5</grid_step_y>
   <widget type="group" version="3.0.0">
     <name>EDM Group 0</name>
-    <x>876</x>
-    <y>696</y>
-    <width>216</width>
-    <height>105</height>
-    <style use_class="true">0</style>
-    <font use_class="true">
+    <class>NO_BOX</class>
+    <x>902</x>
+    <y>721</y>
+    <width>190</width>
+    <height>63</height>
+    <style>3</style>
+    <font>
       <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="246" green="247" blue="249">
       </color>
     </background_color>
@@ -35,27 +35,19 @@
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>www . f m b - b e r l i n . com</text>
-      <x>8</x>
-      <y>48</y>
-      <width>178</width>
-      <height>16</height>
-      <font use_class="true">
+      <x>5</x>
+      <y>45</y>
+      <width>180</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="picture" version="2.0.0">
       <name>EDM activePngClass</name>
@@ -69,19 +61,19 @@
   <widget type="group" version="3.0.0">
     <name>EDM Group 1</name>
     <x>145</x>
-    <y>697</y>
-    <width>216</width>
-    <height>105</height>
-    <style use_class="true">0</style>
-    <font use_class="true">
+    <y>721</y>
+    <width>194</width>
+    <height>63</height>
+    <style>3</style>
+    <font>
       <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="246" green="247" blue="249">
       </color>
     </background_color>
@@ -99,25 +91,17 @@
       <text>www . f m b - o x f o r d . com</text>
       <x>5</x>
       <y>46</y>
-      <width>183</width>
-      <height>16</height>
-      <font use_class="true">
+      <width>186</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
   <widget type="action_button" version="3.0.0">
@@ -132,15 +116,15 @@
     <x>235</x>
     <y>653</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
@@ -153,22 +137,14 @@ Support</text>
     <x>129</x>
     <y>653</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM shellCmdClass</name>
@@ -182,15 +158,15 @@ Support</text>
     <x>235</x>
     <y>575</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
@@ -203,22 +179,14 @@ Manual</text>
     <x>129</x>
     <y>575</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM shellCmdClass</name>
@@ -232,15 +200,15 @@ Manual</text>
     <x>235</x>
     <y>502</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
@@ -253,22 +221,14 @@ of LN2</text>
     <x>129</x>
     <y>502</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM shellCmdClass</name>
@@ -282,15 +242,15 @@ of LN2</text>
     <x>902</x>
     <y>653</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
@@ -303,22 +263,14 @@ Technical Manual</text>
     <x>1008</x>
     <y>653</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -327,22 +279,14 @@ User Manual</text>
     <x>1008</x>
     <y>575</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM shellCmdClass</name>
@@ -356,15 +300,15 @@ User Manual</text>
     <x>902</x>
     <y>575</y>
     <height>45</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="37" green="99" blue="235">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="241" green="245" blue="249">
       </color>
     </background_color>
@@ -385,39 +329,31 @@ User Manual</text>
     <y>878</y>
     <width>1128</width>
     <height>30</height>
-    <font use_class="true">
+    <font>
       <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
-    </background_color>
-    <horizontal_alignment use_class="true">0</horizontal_alignment>
-    <vertical_alignment use_class="true">0</vertical_alignment>
-    <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="group" version="3.0.0">
     <name>EDM Group 2</name>
-    <x>447</x>
-    <y>681</y>
-    <width>344</width>
-    <height>115</height>
-    <style use_class="true">0</style>
-    <font use_class="true">
+    <x>485</x>
+    <y>698</y>
+    <width>302</width>
+    <height>73</height>
+    <style>3</style>
+    <font>
       <font family="Cantarell" style="REGULAR" size="16.0">
       </font>
     </font>
-    <foreground_color use_class="true">
+    <foreground_color>
       <color red="15" green="23" blue="42">
       </color>
     </foreground_color>
-    <background_color use_class="true">
+    <background_color>
       <color red="246" green="247" blue="249">
       </color>
     </background_color>
@@ -429,24 +365,24 @@ User Manual</text>
       <y>59</y>
       <width>40</width>
       <height>14</height>
-      <font use_class="true">
+      <font>
         <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
+      <background_color>
         <color red="245" green="247" blue="250">
         </color>
       </background_color>
       <transparent>true</transparent>
       <precision>2</precision>
       <show_units>false</show_units>
-      <horizontal_alignment use_class="true">1</horizontal_alignment>
-      <vertical_alignment use_class="true">1</vertical_alignment>
-      <border_color use_class="true">
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <border_color>
         <color red="203" green="213" blue="225">
         </color>
       </border_color>
@@ -455,49 +391,33 @@ User Manual</text>
       <name>EDM activeXTextClass</name>
       <text>PLC Software Version</text>
       <y>59</y>
-      <width>138</width>
-      <height>16</height>
-      <font use_class="true">
+      <width>133</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>IOC Software Version</text>
       <y>39</y>
-      <width>136</width>
-      <height>16</height>
-      <font use_class="true">
+      <width>133</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="textupdate" version="2.0.0">
       <name>EDM activeXTextDspClass_noedit</name>
@@ -506,23 +426,23 @@ User Manual</text>
       <y>39</y>
       <width>40</width>
       <height>14</height>
-      <font use_class="true">
+      <font>
         <font family="Cantarell" style="BOLD" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
+      <background_color>
         <color red="245" green="247" blue="250">
         </color>
       </background_color>
       <transparent>true</transparent>
       <show_units>false</show_units>
-      <horizontal_alignment use_class="true">1</horizontal_alignment>
-      <vertical_alignment use_class="true">1</vertical_alignment>
-      <border_color use_class="true">
+      <horizontal_alignment>1</horizontal_alignment>
+      <vertical_alignment>1</vertical_alignment>
+      <border_color>
         <color red="203" green="213" blue="225">
         </color>
       </border_color>
@@ -532,73 +452,49 @@ User Manual</text>
       <text>$(REV)</text>
       <x>258</x>
       <y>19</y>
-      <width>46</width>
-      <height>16</height>
-      <font use_class="true">
+      <width>43</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>GUI Software Version</text>
       <y>19</y>
-      <width>136</width>
-      <height>16</height>
-      <font use_class="true">
+      <width>133</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>Application</text>
       <x>1</x>
-      <width>69</width>
-      <height>16</height>
-      <font use_class="true">
+      <width>68</width>
+      <height>18</height>
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
       <auto_size>true</auto_size>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
@@ -606,22 +502,14 @@ User Manual</text>
       <x>141</x>
       <width>158</width>
       <height>14</height>
-      <font use_class="true">
+      <font>
         <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
-      <foreground_color use_class="true">
+      <foreground_color>
         <color red="15" green="23" blue="42">
         </color>
       </foreground_color>
-      <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
-      </background_color>
-      <horizontal_alignment use_class="true">0</horizontal_alignment>
-      <vertical_alignment use_class="true">0</vertical_alignment>
-      <rotation_step use_class="true">0</rotation_step>
-      <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
 </display>

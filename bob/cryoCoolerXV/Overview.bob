@@ -1,13 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-02 10:30:58 by ryi58813-->
+<!--Saved on 2026-12-11 13:38:56 by ryi58813-->
 <display version="2.0.0">
   <name>Overview</name>
   <x>236</x>
   <width>1250</width>
   <height>950</height>
   <background_color use_class="true">
-    <color red="245" green="247" blue="250">
-    </color>
+    <color red="245" green="247" blue="250" />
   </background_color>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
@@ -79,16 +78,13 @@
     <height>294</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -113,20 +109,21 @@
       <group_name>EDM Group 0</group_name>
       <transparent>true</transparent>
       <scripts>
-        <script file="EmbeddedPy">
-          <text># pvs[0] = $(P)$(R)V10_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+        <script file="EmbeddedJs">
+          <text>// pvs[0] = $(P)$(R)V10_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
           <pv_name>$(P)$(R)V10_STS</pv_name>
         </script>
@@ -142,16 +139,13 @@ else:
       <height>53</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -172,16 +166,13 @@ else:
         <y>29</y>
         <width>58</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0">
-          </font>
+          <font family="Cantarell" style="REGULAR" size="14.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42">
-          </color>
+          <color red="15" green="23" blue="42" />
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255">
-          </color>
+          <color red="229" green="235" blue="255" />
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -190,8 +181,7 @@ else:
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223">
-          </color>
+          <color red="184" green="195" blue="223" />
         </border_color>
       </widget>
       <widget type="textupdate" version="2.0.0">
@@ -201,23 +191,19 @@ else:
         <y>28</y>
         <width>58</width>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0">
-          </font>
+          <font family="Cantarell" style="BOLD" size="14.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42">
-          </color>
+          <color red="15" green="23" blue="42" />
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250">
-          </color>
+          <color red="245" green="247" blue="250" />
         </background_color>
         <precision>0</precision>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225">
-          </color>
+          <color red="203" green="213" blue="225" />
         </border_color>
       </widget>
       <widget type="action_button" version="3.0.0">
@@ -236,16 +222,13 @@ else:
         <width>45</width>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0">
-          </font>
+          <font family="Cantarell" style="BOLD" size="14.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235">
-          </color>
+          <color red="37" green="99" blue="235" />
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249">
-          </color>
+          <color red="241" green="245" blue="249" />
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -269,16 +252,13 @@ else:
       <height>38</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="multi_state_led" version="2.0.0">
@@ -293,26 +273,21 @@ else:
         <states use_class="true">
           <state use_class="true">
             <value use_class="true">0</value>
-            <label use_class="true">
-            </label>
+            <label use_class="true" />
             <color use_class="true">
-              <color name="Off" red="60" green="100" blue="60">
-              </color>
+              <color name="Off" red="60" green="100" blue="60" />
             </color>
           </state>
           <state use_class="true">
             <value use_class="true">1</value>
-            <label use_class="true">
-            </label>
+            <label use_class="true" />
             <color use_class="true">
-              <color red="76" green="100" blue="171">
-              </color>
+              <color red="76" green="100" blue="171" />
             </color>
           </state>
         </states>
         <fallback_color use_class="true">
-          <color name="Off" red="60" green="100" blue="60">
-          </color>
+          <color name="Off" red="60" green="100" blue="60" />
         </fallback_color>
       </widget>
       <widget type="label" version="2.0.0">
@@ -320,19 +295,16 @@ else:
         <text>T10</text>
         <x>9</x>
         <y>13</y>
-        <width>25</width>
-        <height>16</height>
+        <width>24</width>
+        <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0">
-          </font>
+          <font family="Cantarell" style="REGULAR" size="14.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42">
-          </color>
+          <color red="15" green="23" blue="42" />
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255">
-          </color>
+          <color name="Background" red="255" green="255" blue="255" />
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
@@ -367,21 +339,22 @@ else:
       <group_name>EDM Group 0</group_name>
       <transparent>true</transparent>
       <scripts>
-        <script file="EmbeddedPy">
-          <text># pvs[0] = $(P)$(R)V4_STS
-  from org.csstudio.display.builder.runtime.script import PVUtil
-  val = PVUtil.getDouble(pvs[0])
-  if 0.0 &lt;= val &lt; 0.0:
-      widget.setPropertyValue('group_name', 'EDM Group 0')
-  elif 0.0 &lt;= val &lt; 0.0:
-      widget.setPropertyValue('group_name', 'EDM Group 1')
-  elif 0.0 &lt;= val &lt; 1.0:
-      widget.setPropertyValue('group_name', 'EDM Group 2')
-  elif 1.0 &lt;= val &lt; 2.0:
-      widget.setPropertyValue('group_name', 'EDM Group 3')
-  else:
-      widget.setPropertyValue('group_name', 'EDM Group 0')
-  </text>
+        <script file="EmbeddedJs">
+          <text>// pvs[0] = $(P)$(R)V4_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
+</text>
           <pv_name>$(P)$(R)V4_STS</pv_name>
         </script>
       </scripts>
@@ -399,22 +372,23 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V4_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 9.0 &lt;= val &lt; 10.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V4_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else if (9.0 &lt;= val &amp;&amp; val &lt; 10.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 4');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V4_STS</pv_name>
       </script>
@@ -430,16 +404,13 @@ else:
     <height>70</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -456,7 +427,7 @@ else:
     <widget type="label" version="2.0.0">
       <name>Message</name>
       <class>CENTRAL</class>
-      <text></text>
+      <text />
       <x>5</x>
       <y>5</y>
       <width>1034</width>
@@ -534,7 +505,7 @@ else:
             <value>Keep Cryocooler Cold, Close V3 &amp; V6.</value>
           </exp>
           <exp bool_exp="true">
-            <value></value>
+            <value />
           </exp>
           <pv_name>$(P)$(R)Mode_STS</pv_name>
           <pv_name>$(P)$(R)Step_STS</pv_name>
@@ -551,16 +522,13 @@ else:
     <height>198</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="progressbar" version="2.0.0">
@@ -571,12 +539,10 @@ else:
       <width>1029</width>
       <height>189</height>
       <fill_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </fill_color>
       <background_color use_class="true">
-        <color red="226" green="232" blue="240">
-        </color>
+        <color red="226" green="232" blue="240" />
       </background_color>
       <horizontal>false</horizontal>
       <limits_from_pv>false</limits_from_pv>
@@ -761,16 +727,13 @@ else:
     <height>96</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="arc" version="2.0.0">
@@ -1464,20 +1427,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V3_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V3_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V3_STS</pv_name>
       </script>
@@ -1602,20 +1566,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V6_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V6_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V6_STS</pv_name>
       </script>
@@ -1634,20 +1599,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V1_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V1_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V1_STS</pv_name>
       </script>
@@ -1663,16 +1629,13 @@ else:
     <height>40</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -1687,26 +1650,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -1714,19 +1672,16 @@ else:
       <text>T1</text>
       <x>13</x>
       <y>13</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -1744,16 +1699,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -1768,26 +1720,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -1795,19 +1742,16 @@ else:
       <text>T2</text>
       <x>13</x>
       <y>13</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -1845,16 +1789,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -1869,26 +1810,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -1896,19 +1832,16 @@ else:
       <text>P1</text>
       <x>12</x>
       <y>13</y>
-      <width>18</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -1926,16 +1859,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -1950,26 +1880,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -1977,19 +1902,16 @@ else:
       <text>L1</text>
       <x>13</x>
       <y>12</y>
-      <width>16</width>
-      <height>16</height>
+      <width>15</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -2007,16 +1929,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -2031,26 +1950,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -2058,19 +1972,16 @@ else:
       <text>T</text>
       <x>16</x>
       <y>13</y>
-      <width>9</width>
-      <height>16</height>
+      <width>8</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -2168,16 +2079,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -2192,26 +2100,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -2219,19 +2122,16 @@ else:
       <text>P2</text>
       <x>12</x>
       <y>13</y>
-      <width>18</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -2249,16 +2149,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -2273,26 +2170,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -2300,19 +2192,16 @@ else:
       <text>L2</text>
       <x>13</x>
       <y>13</y>
-      <width>16</width>
-      <height>16</height>
+      <width>15</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -2333,18 +2222,19 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FRBuffer_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)FRBuffer_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)FRBuffer_STS</pv_name>
       </script>
@@ -2480,20 +2370,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V5_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V5_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V5_STS</pv_name>
       </script>
@@ -2658,20 +2549,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR1_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)FR1_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 &lt;= val &amp;&amp; val &lt; 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)FR1_STS</pv_name>
       </script>
@@ -2710,20 +2602,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR2_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)FR2_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 &lt;= val &amp;&amp; val &lt; 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)FR2_STS</pv_name>
       </script>
@@ -2742,20 +2635,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR4_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)FR4_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 &lt;= val &amp;&amp; val &lt; 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)FR4_STS</pv_name>
       </script>
@@ -2774,20 +2668,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)FR3_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)FR3_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 &lt;= val &amp;&amp; val &lt; 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)FR3_STS</pv_name>
       </script>
@@ -2847,16 +2742,13 @@ else:
     <height>130</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -2877,23 +2769,19 @@ else:
       <y>105</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>1</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -2903,23 +2791,19 @@ else:
       <y>5</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>1</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
   </widget>
@@ -2932,16 +2816,13 @@ else:
     <height>20</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="polyline" version="2.0.0">
@@ -2970,19 +2851,16 @@ else:
       <text>0%</text>
       <x>5</x>
       <y>3</y>
-      <width>21</width>
-      <height>16</height>
+      <width>19</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -2998,23 +2876,19 @@ else:
     <y>590</y>
     <width>58</width>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="245" green="247" blue="250">
-      </color>
+      <color red="245" green="247" blue="250" />
     </background_color>
     <precision>1</precision>
     <horizontal_alignment use_class="true">1</horizontal_alignment>
     <vertical_alignment use_class="true">1</vertical_alignment>
     <border_color use_class="true">
-      <color red="203" green="213" blue="225">
-      </color>
+      <color red="203" green="213" blue="225" />
     </border_color>
   </widget>
   <widget type="embedded" version="2.0.0">
@@ -3028,22 +2902,23 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)BUFFER_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 2.0 &lt;= val &lt; 3.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)BUFFER_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 &lt;= val &amp;&amp; val &lt; 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else if (2.0 &lt;= val &amp;&amp; val &lt; 3.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 4');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)BUFFER_STS</pv_name>
       </script>
@@ -3061,22 +2936,23 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)EGH_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 8.0 &lt;= val &lt; 9.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 2.0 &lt;= val &lt; 3.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)EGH_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (8.0 &lt;= val &amp;&amp; val &lt; 9.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else if (2.0 &lt;= val &amp;&amp; val &lt; 3.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 4');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)EGH_STS</pv_name>
       </script>
@@ -3094,20 +2970,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)PUMP_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)PUMP_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)PUMP_STS</pv_name>
       </script>
@@ -3142,16 +3019,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -3166,26 +3040,21 @@ else:
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -3193,19 +3062,16 @@ else:
       <text>F2</text>
       <x>12</x>
       <y>12</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -3225,20 +3091,21 @@ else:
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V2_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V2_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V2_STS</pv_name>
       </script>
@@ -3254,16 +3121,13 @@ else:
     <height>50</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="polygon" version="2.0.0">
@@ -3383,16 +3247,13 @@ else:
     <height>48</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="polygon" version="2.0.0">
@@ -3470,19 +3331,16 @@ else:
     <text>V7</text>
     <x>660</x>
     <y>40</y>
-    <width>18</width>
-    <height>16</height>
+    <width>17</width>
+    <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
+      <color name="Background" red="255" green="255" blue="255" />
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
@@ -3495,19 +3353,16 @@ else:
     <text>V8</text>
     <x>880</x>
     <y>38</y>
-    <width>18</width>
-    <height>16</height>
+    <width>17</width>
+    <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
+      <color name="Background" red="255" green="255" blue="255" />
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
@@ -3531,16 +3386,13 @@ else:
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3570,16 +3422,13 @@ else:
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3609,16 +3458,13 @@ else:
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3648,16 +3494,13 @@ else:
     <width>60</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3687,16 +3530,13 @@ else:
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3719,16 +3559,13 @@ else:
     <height>53</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -3739,7 +3576,7 @@ else:
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS)`?1:0</pv_name>
+        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`?1:0</pv_name>
       </rule>
     </rules>
     <widget type="textentry" version="3.0.0">
@@ -3749,16 +3586,13 @@ else:
       <y>29</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="229" green="235" blue="255">
-        </color>
+        <color red="229" green="235" blue="255" />
       </background_color>
       <precision use_class="true">-1</precision>
       <show_units use_class="true">true</show_units>
@@ -3767,8 +3601,7 @@ else:
       <enabled use_class="true">true</enabled>
       <border_width use_class="true">1</border_width>
       <border_color use_class="true">
-        <color red="184" green="195" blue="223">
-        </color>
+        <color red="184" green="195" blue="223" />
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -3778,23 +3611,19 @@ else:
       <y>5</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>0</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -3804,23 +3633,19 @@ else:
       <y>28</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>0</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
     <widget type="action_button" version="3.0.0">
@@ -3839,16 +3664,13 @@ else:
       <width>45</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3872,16 +3694,13 @@ else:
     <height>53</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -3892,7 +3711,7 @@ else:
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS)`?1:0</pv_name>
+        <pv_name>=`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`?1:0</pv_name>
       </rule>
     </rules>
     <widget type="action_button" version="3.0.0">
@@ -3911,16 +3730,13 @@ else:
       <width>45</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3940,16 +3756,13 @@ else:
       <x>5</x>
       <y>30</y>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="229" green="235" blue="255">
-        </color>
+        <color red="229" green="235" blue="255" />
       </background_color>
       <precision use_class="true">-1</precision>
       <show_units use_class="true">true</show_units>
@@ -3958,8 +3771,7 @@ else:
       <enabled use_class="true">true</enabled>
       <border_width use_class="true">1</border_width>
       <border_color use_class="true">
-        <color red="184" green="195" blue="223">
-        </color>
+        <color red="184" green="195" blue="223" />
       </border_color>
     </widget>
   </widget>
@@ -3969,23 +3781,19 @@ else:
     <x>693</x>
     <y>112</y>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="245" green="247" blue="250">
-      </color>
+      <color red="245" green="247" blue="250" />
     </background_color>
     <precision>0</precision>
     <horizontal_alignment use_class="true">1</horizontal_alignment>
     <vertical_alignment use_class="true">1</vertical_alignment>
     <border_color use_class="true">
-      <color red="203" green="213" blue="225">
-      </color>
+      <color red="203" green="213" blue="225" />
     </border_color>
   </widget>
   <widget type="group" version="3.0.0">
@@ -3997,16 +3805,13 @@ else:
     <height>102</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -4018,16 +3823,13 @@ else:
       <height>38</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="ellipse" version="2.0.0">
@@ -4149,16 +3951,13 @@ else:
       <height>33</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="ellipse" version="2.0.0">
@@ -4254,16 +4053,13 @@ else:
       <height>38</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="ellipse" version="2.0.0">
@@ -4385,16 +4181,13 @@ else:
       <height>33</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="ellipse" version="2.0.0">
@@ -4574,16 +4367,13 @@ Filling</text>
       <height>40</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="ellipse" version="2.0.0">
@@ -4675,16 +4465,13 @@ Filling</text>
         <height>40</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0">
-          </font>
+          <font family="Cantarell" style="REGULAR" size="16.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42">
-          </color>
+          <color red="15" green="23" blue="42" />
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249">
-          </color>
+          <color red="246" green="247" blue="249" />
         </background_color>
         <transparent>true</transparent>
         <widget type="ellipse" version="2.0.0">
@@ -4818,16 +4605,13 @@ Step</text>
       <height>20</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -4837,16 +4621,13 @@ Step</text>
         <height>20</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0">
-          </font>
+          <font family="Cantarell" style="REGULAR" size="16.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42">
-          </color>
+          <color red="15" green="23" blue="42" />
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249">
-          </color>
+          <color red="246" green="247" blue="249" />
         </background_color>
         <transparent>true</transparent>
         <widget type="rectangle" version="2.0.0">
@@ -5084,16 +4865,13 @@ Step</text>
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5123,16 +4901,13 @@ Step</text>
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5162,16 +4937,13 @@ Step</text>
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5201,16 +4973,13 @@ Step</text>
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5240,16 +5009,13 @@ Step</text>
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5279,16 +5045,13 @@ Step</text>
     <width>40</width>
     <height>40</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5313,22 +5076,23 @@ Step</text>
     <group_name>EDM Group 0</group_name>
     <transparent>true</transparent>
     <scripts>
-      <script file="EmbeddedPy">
-        <text># pvs[0] = $(P)$(R)V10_STS
-from org.csstudio.display.builder.runtime.script import PVUtil
-val = PVUtil.getDouble(pvs[0])
-if 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
-elif 0.0 &lt;= val &lt; 0.0:
-    widget.setPropertyValue('group_name', 'EDM Group 1')
-elif 0.0 &lt;= val &lt; 1.0:
-    widget.setPropertyValue('group_name', 'EDM Group 2')
-elif 1.0 &lt;= val &lt; 2.0:
-    widget.setPropertyValue('group_name', 'EDM Group 3')
-elif 9.0 &lt;= val &lt; 10.0:
-    widget.setPropertyValue('group_name', 'EDM Group 4')
-else:
-    widget.setPropertyValue('group_name', 'EDM Group 0')
+      <script file="EmbeddedJs">
+        <text>// pvs[0] = $(P)$(R)V10_STS
+var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
+var val = PVUtil.getDouble(pvs[0]);
+if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 0.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 1');
+} else if (0.0 &lt;= val &amp;&amp; val &lt; 1.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 2');
+} else if (1.0 &lt;= val &amp;&amp; val &lt; 2.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 3');
+} else if (9.0 &lt;= val &amp;&amp; val &lt; 10.0) {
+    widget.setPropertyValue('group_name', 'EDM Group 4');
+} else {
+    widget.setPropertyValue('group_name', 'EDM Group 0');
+}
 </text>
         <pv_name>$(P)$(R)V10_STS</pv_name>
       </script>
@@ -5344,16 +5108,13 @@ else:
     <height>82</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="polyline" version="2.0.0">
@@ -5384,16 +5145,13 @@ else:
       <height>39</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="16.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249">
-        </color>
+        <color red="246" green="247" blue="249" />
       </background_color>
       <transparent>true</transparent>
       <widget type="ellipse" version="2.0.0">
@@ -5417,19 +5175,16 @@ else:
         <text>T4</text>
         <x>13</x>
         <y>13</y>
-        <width>17</width>
-        <height>16</height>
+        <width>16</width>
+        <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0">
-          </font>
+          <font family="Cantarell" style="REGULAR" size="14.0" />
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42">
-          </color>
+          <color red="15" green="23" blue="42" />
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255">
-          </color>
+          <color name="Background" red="255" green="255" blue="255" />
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
@@ -5462,23 +5217,19 @@ else:
       <y>5</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>1</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
   </widget>
@@ -5491,16 +5242,13 @@ else:
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="textupdate" version="2.0.0">
@@ -5510,23 +5258,19 @@ else:
       <y>11</y>
       <width>84</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>1</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
   </widget>
@@ -5537,23 +5281,19 @@ else:
     <y>280</y>
     <width>58</width>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="245" green="247" blue="250">
-      </color>
+      <color red="245" green="247" blue="250" />
     </background_color>
     <precision>0</precision>
     <horizontal_alignment use_class="true">1</horizontal_alignment>
     <vertical_alignment use_class="true">1</vertical_alignment>
     <border_color use_class="true">
-      <color red="203" green="213" blue="225">
-      </color>
+      <color red="203" green="213" blue="225" />
     </border_color>
   </widget>
   <widget type="textupdate" version="2.0.0">
@@ -5563,23 +5303,19 @@ else:
     <y>458</y>
     <width>58</width>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="245" green="247" blue="250">
-      </color>
+      <color red="245" green="247" blue="250" />
     </background_color>
     <precision>0</precision>
     <horizontal_alignment use_class="true">1</horizontal_alignment>
     <vertical_alignment use_class="true">1</vertical_alignment>
     <border_color use_class="true">
-      <color red="203" green="213" blue="225">
-      </color>
+      <color red="203" green="213" blue="225" />
     </border_color>
   </widget>
   <widget type="group" version="3.0.0">
@@ -5591,16 +5327,13 @@ else:
     <height>53</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -5611,7 +5344,7 @@ else:
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=(`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`)&amp;(`$(P)$(R)Mode_STS)`==128)?1:0</pv_name>
+        <pv_name>=(`$(P)$(R)Pwd1_OK_STS`|`$(P)$(R)Pwd2_OK_STS`|`$(P)$(R)Pwd3_OK_STS`)&amp;(`$(P)$(R)Mode_STS`==128)?1:0</pv_name>
       </rule>
     </rules>
     <widget type="textentry" version="3.0.0">
@@ -5621,16 +5354,13 @@ else:
       <y>29</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="229" green="235" blue="255">
-        </color>
+        <color red="229" green="235" blue="255" />
       </background_color>
       <precision use_class="true">-1</precision>
       <show_units use_class="true">true</show_units>
@@ -5639,8 +5369,7 @@ else:
       <enabled use_class="true">true</enabled>
       <border_width use_class="true">1</border_width>
       <border_color use_class="true">
-        <color red="184" green="195" blue="223">
-        </color>
+        <color red="184" green="195" blue="223" />
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -5650,23 +5379,19 @@ else:
       <y>28</y>
       <width>58</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>0</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
     <widget type="action_button" version="3.0.0">
@@ -5685,16 +5410,13 @@ else:
       <width>45</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5718,16 +5440,13 @@ else:
     <height>65</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -5748,23 +5467,19 @@ else:
       <y>35</y>
       <width>60</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>0</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
     <widget type="textentry" version="3.0.0">
@@ -5774,16 +5489,13 @@ else:
       <y>10</y>
       <width>60</width>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="229" green="235" blue="255">
-        </color>
+        <color red="229" green="235" blue="255" />
       </background_color>
       <precision use_class="true">-1</precision>
       <show_units use_class="true">true</show_units>
@@ -5792,8 +5504,7 @@ else:
       <enabled use_class="true">true</enabled>
       <border_width use_class="true">1</border_width>
       <border_color use_class="true">
-        <color red="184" green="195" blue="223">
-        </color>
+        <color red="184" green="195" blue="223" />
       </border_color>
     </widget>
     <widget type="action_button" version="3.0.0">
@@ -5812,16 +5523,13 @@ else:
       <width>45</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -5845,16 +5553,13 @@ else:
     <height>195</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -5917,16 +5622,13 @@ else:
     <height>195</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -5988,16 +5690,13 @@ else:
     <height>53</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <rules>
@@ -6065,23 +5764,19 @@ EXIST</text>
       <width>115</width>
       <height>25</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250">
-        </color>
+        <color red="245" green="247" blue="250" />
       </background_color>
       <precision>0</precision>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225">
-        </color>
+        <color red="203" green="213" blue="225" />
       </border_color>
     </widget>
   </widget>
@@ -6093,16 +5788,13 @@ EXIST</text>
     <width>1128</width>
     <height>30</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255">
-      </color>
+      <color name="Background" red="255" green="255" blue="255" />
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
@@ -6118,16 +5810,13 @@ EXIST</text>
     <height>38</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="multi_state_led" version="2.0.0">
@@ -6142,26 +5831,21 @@ EXIST</text>
       <states use_class="true">
         <state use_class="true">
           <value use_class="true">0</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color name="Off" red="60" green="100" blue="60">
-            </color>
+            <color name="Off" red="60" green="100" blue="60" />
           </color>
         </state>
         <state use_class="true">
           <value use_class="true">1</value>
-          <label use_class="true">
-          </label>
+          <label use_class="true" />
           <color use_class="true">
-            <color red="76" green="100" blue="171">
-            </color>
+            <color red="76" green="100" blue="171" />
           </color>
         </state>
       </states>
       <fallback_color use_class="true">
-        <color name="Off" red="60" green="100" blue="60">
-        </color>
+        <color name="Off" red="60" green="100" blue="60" />
       </fallback_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -6169,19 +5853,16 @@ EXIST</text>
       <text>F1</text>
       <x>14</x>
       <y>13</y>
-      <width>17</width>
-      <height>16</height>
+      <width>16</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -6199,16 +5880,13 @@ EXIST</text>
     <height>20</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="polyline" version="2.0.0">
@@ -6236,19 +5914,16 @@ EXIST</text>
       <name>EDM activeXTextClass</name>
       <text>100%</text>
       <y>3</y>
-      <width>36</width>
-      <height>16</height>
+      <width>35</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -6266,16 +5941,13 @@ EXIST</text>
     <height>20</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="polyline" version="2.0.0">
@@ -6302,19 +5974,16 @@ EXIST</text>
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>50%</text>
-      <width>29</width>
-      <height>16</height>
+      <width>27</width>
+      <height>18</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0">
-        </font>
+        <font family="Cantarell" style="REGULAR" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42">
-        </color>
+        <color red="15" green="23" blue="42" />
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255">
-        </color>
+        <color name="Background" red="255" green="255" blue="255" />
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -6332,16 +6001,13 @@ EXIST</text>
     <height>53</height>
     <style use_class="true">3</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="action_button" version="3.0.0">
@@ -6360,16 +6026,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6379,7 +6042,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;16384?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 16384)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6400,16 +6063,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6419,7 +6079,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;8?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 8)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6440,16 +6100,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6459,7 +6116,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;16?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 16)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6474,16 +6131,13 @@ EXIST</text>
     <height>55</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0">
-      </font>
+      <font family="Cantarell" style="REGULAR" size="16.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42">
-      </color>
+      <color red="15" green="23" blue="42" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249">
-      </color>
+      <color red="246" green="247" blue="249" />
     </background_color>
     <transparent>true</transparent>
     <widget type="action_button" version="3.0.0">
@@ -6502,16 +6156,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6521,7 +6172,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;8192?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 8192)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6542,16 +6193,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6561,7 +6209,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;32?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 32)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6582,16 +6230,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6601,7 +6246,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;1024?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 1024)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6622,16 +6267,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6641,7 +6283,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;512?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 512)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6662,16 +6304,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6681,7 +6320,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;256?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 256)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6702,16 +6341,13 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
-        </font>
+        <font family="Cantarell" style="BOLD" size="14.0" />
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
-        </color>
+        <color red="37" green="99" blue="235" />
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
-        </color>
+        <color red="241" green="245" blue="249" />
       </background_color>
       <rules>
         <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6721,7 +6357,7 @@ EXIST</text>
           <exp bool_exp="true">
             <value>false</value>
           </exp>
-          <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;128?1:0</pv_name>
+          <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 128)?1:0</pv_name>
         </rule>
       </rules>
       <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6743,16 +6379,13 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6762,7 +6395,7 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;4096?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 4096)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
@@ -6783,16 +6416,13 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
-      </font>
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
-      </color>
+      <color red="37" green="99" blue="235" />
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
-      </color>
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6802,14 +6432,13 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;2048?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 2048)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
-    <class>LINE_BOX</class>
     <actions>
       <action type="write_pv">
         <description>Buffer Top Up</description>
@@ -6823,17 +6452,14 @@ EXIST</text>
     <y>780</y>
     <width>150</width>
     <height>45</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
-      </font>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235" />
     </foreground_color>
-    <background_color>
-      <color red="29" green="41" blue="69">
-      </color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6843,14 +6469,13 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;4?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 4)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
-    <class>LINE_BOX</class>
     <actions>
       <action type="write_pv">
         <description>Abort</description>
@@ -6864,17 +6489,14 @@ EXIST</text>
     <y>780</y>
     <width>150</width>
     <height>45</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
-      </font>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235" />
     </foreground_color>
-    <background_color>
-      <color red="29" green="41" blue="69">
-      </color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6884,14 +6506,13 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;2?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 2)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
-    <class>LINE_BOX</class>
     <actions>
       <action type="write_pv">
         <description>OK</description>
@@ -6905,17 +6526,14 @@ EXIST</text>
     <y>780</y>
     <width>150</width>
     <height>45</height>
-    <font>
-      <font family="Arial" style="REGULAR" size="14.0">
-      </font>
+    <font use_class="true">
+      <font family="Cantarell" style="BOLD" size="14.0" />
     </font>
-    <foreground_color>
-      <color red="255" green="255" blue="255">
-      </color>
+    <foreground_color use_class="true">
+      <color red="37" green="99" blue="235" />
     </foreground_color>
-    <background_color>
-      <color red="29" green="41" blue="69">
-      </color>
+    <background_color use_class="true">
+      <color red="241" green="245" blue="249" />
     </background_color>
     <rules>
       <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -6925,7 +6543,7 @@ EXIST</text>
         <exp bool_exp="true">
           <value>false</value>
         </exp>
-        <pv_name>=`$(P)$(R)ButtonsVis_STS`&amp;64?1:0</pv_name>
+        <pv_name>=bitAND(`$(P)$(R)ButtonsVis_STS`, 64)?1:0</pv_name>
       </rule>
     </rules>
     <border_alarm_sensitive>false</border_alarm_sensitive>
