@@ -15,7 +15,8 @@ this script:
     become (`pv`-0) so a PV served as a string is added as a number, and stray
     closing brackets in quoted PV names are removed;
   * replaces a title made of decoration groups at the top of the screen with one
-    TITLE label, and removes the invisible popup button over it;
+    TITLE label (or a textupdate styled like one, when the title bar shows a PV),
+    and removes the invisible popup button over it;
   * removes right-click tooltip actions the converter adds to display buttons;
   * warns about EDM local PVs (LOC\\name=...) the converter left untranslated,
     with the Phoebus loc:// PV to use instead;
@@ -507,35 +508,68 @@ def content_box(g, ox=0, oy=0):
             max(b[2] for b in boxes), max(b[3] for b in boxes))
 
 
+def part_types(g):
+    """The widget types in a group, not counting groups."""
+    return {w.get("type") for w in g.iter("widget") if w is not g and w.get("type") != "group"}
+
+
 def is_decoration(g):
     """A group of only shapes and labels, with at least one of each."""
-    types = [w.get("type") for w in g.iter("widget") if w is not g and w.get("type") != "group"]
-    return (types and set(types) <= DECORATION
-            and "label" in types and any(t != "label" for t in types))
+    types = part_types(g)
+    return bool(types) and types <= DECORATION and "label" in types and types != {"label"}
 
 
-def title_from_decoration(root):
-    """Replace decoration groups across the top of the screen with one TITLE label.
+def title_from_decoration(root, classes):
+    """Replace decoration groups across the top of the screen with one title widget.
 
-    Returns the title text and how many groups it replaced, or None if there was no title.
+    Usually a TITLE label. If the title bar shows its text from a PV (a textupdate,
+    e.g. $(P):NAME.DESC in the DLS title bar), it's a textupdate with the TITLE look.
+    Returns a description of the title and how many groups it replaced, or None if
+    there was no title.
     """
-    groups = [g for g in root.findall("widget")
-              if g.get("type") == "group" and g.find("widget") is not None and is_decoration(g)]
-    boxes = {g: content_box(g) for g in groups}
-    groups = [g for g in groups if boxes[g][1] <= TOLERANCE * 3 and boxes[g][3] <= TITLE_BAND]
-    if not groups:
-        return None
-    labels = [lbl for g in groups for lbl in g.iter("widget") if lbl.get("type") == "label"]
-    # The widest label holds the title text, e.g. the PV name rather than an icon caption
-    text = max(labels, key=lambda lbl: geti(lbl, "width")).findtext("text").strip()
+    top = [g for g in root.findall("widget") if g.get("type") == "group" and g.find("widget") is not None]
+    boxes = {g: content_box(g) for g in top}
+    top = [g for g in top if boxes[g][1] <= TOLERANCE * 3 and boxes[g][3] <= TITLE_BAND]
+    bar = [g for g in top if part_types(g) <= DECORATION | {"textupdate"}]
+    updates = [w for g in bar for w in g.iter("widget") if w.get("type") == "textupdate"]
+    if updates:
+        # The logo, the bar and the circle at its end all make up the title bar
+        groups = bar
+        # The widest one shows the title, e.g. $(P):NAME.DESC rather than the circle's $(P):NAME
+        pv = max(updates, key=lambda w: geti(w, "width")).findtext("pv_name")
+        title = ET.Element("widget", {"type": "textupdate", "version": "2.0.0"})
+        ET.SubElement(title, "name").text = "Title"
+        # No class file defines a TITLE textupdate, so it keeps the TITLE label's look set here
+        set_class(title, TITLE)
+        ET.SubElement(title, "pv_name").text = pv
+        described = f"showing PV {pv}"
+    else:
+        groups = [g for g in top if is_decoration(g)]
+        if not groups:
+            return None
+        labels = [lbl for g in groups for lbl in g.iter("widget") if lbl.get("type") == "label"]
+        # The widest label holds the title text, e.g. the PV name rather than an icon caption
+        text = max(labels, key=lambda lbl: geti(lbl, "width")).findtext("text").strip()
+        title = ET.Element("widget", {"type": "label", "version": "2.0.0"})
+        ET.SubElement(title, "name").text = "Title"
+        set_class(title, TITLE)
+        ET.SubElement(title, "text").text = text
+        described = f"'{text}'"
     bottom = max(boxes[g][3] for g in groups)
-
-    title = ET.Element("widget", {"type": "label", "version": "2.0.0"})
-    ET.SubElement(title, "name").text = "Title"
-    set_class(title, TITLE)
-    ET.SubElement(title, "text").text = text
     ET.SubElement(title, "width").text = root.findtext("width") or str(max(boxes[g][2] for g in groups))
     ET.SubElement(title, "height").text = str(bottom)
+    if title.get("type") == "textupdate":
+        for tag, e in classes[("label", TITLE)].items():
+            if tag in ("font", "foreground_color", "background_color",
+                       "horizontal_alignment", "vertical_alignment"):
+                own = copy.deepcopy(e)
+                own.attrib.pop("use_class", None)
+                for c in own.iter():
+                    if c.text is not None and not c.text.strip():
+                        c.text = None
+                title.append(own)
+        # Labels are transparent by default, textupdates aren't
+        ET.SubElement(title, "transparent").text = "true"
     root.insert(list(root).index(groups[0]), title)
     for g in groups:
         root.remove(g)
@@ -547,7 +581,7 @@ def title_from_decoration(root):
                 and geti(b, "y") + bbox(b)[3] <= TITLE_BAND):
             root.remove(b)
             logger_.debug(f"Removed invisible button over title: {bbox(b)}")
-    return text, len(groups)
+    return described, len(groups)
 
 
 def drop_tooltip_actions(root):
@@ -752,10 +786,10 @@ def tidy(path: Path, classes, classes_file: Path):
     report("Replaced {} traffic-light symbols with LEDs", symbols_to_leds(root, classes))
     report("Converted {} scripts to JavaScript", scripts_to_js(root))
     report("Fixed {} formula PVs", fix_formulas(root))
-    title = title_from_decoration(root)
+    title = title_from_decoration(root, classes)
     if title:
-        text, groups = title
-        logger_.info(f"{INDENT}Made title '{text}' from {groups} decoration groups")
+        described, groups = title
+        logger_.info(f"{INDENT}Made title {described} from {groups} decoration groups")
     report("Removed {} tooltip actions from buttons", drop_tooltip_actions(root))
     check_local_pvs(root)
     check_shell_commands(root)
