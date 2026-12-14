@@ -266,6 +266,21 @@ support_modules:
       - file: "$(IOC)/enzLoCuM4.pvi.bob"
         type: "related"
 
+  fw102.fw102:
+    prefix: "{{ P }}"
+    macros:
+      - P
+      - R
+      - FILTER1
+      - FILTER2
+      - FILTER3
+      - FILTER4
+      - FILTER5
+      - FILTER6
+    screens:
+      - file: "fw102/fw102.bob"
+        type: embedded
+
   # Detectors
 
   fastcs_eiger.EigerController:
