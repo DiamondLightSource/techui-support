@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-14 15:48:11 by ryi58813-->
+<display version="2.0.0">
+  <name>Photon Flux Diode $(P)$(R)</name>
+  <x>685</x>
+  <y use_class="true">0</y>
+  <width>235</width>
+  <height>161</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="group" version="3.0.0">
+    <name>$(label)</name>
+    <width>235</width>
+    <height>160</height>
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="label" version="2.0.0">
+      <name>EDM activeXTextClass</name>
+      <class>CUSTOM</class>
+      <text>Photon Flux:</text>
+      <y>4</y>
+      <width>86</width>
+      <height>26</height>
+      <font>
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color>
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>EDM activeXTextDspClass_noedit</name>
+      <pv_name>$(P)$(R):FLUX</pv_name>
+      <x>89</x>
+      <y>4</y>
+      <height>25</height>
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
+        </color>
+      </background_color>
+      <format>2</format>
+      <precision>4</precision>
+      <show_units>false</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>EDM activeXTextClass</name>
+      <class>CUSTOM</class>
+      <text>Responsivity:</text>
+      <y>34</y>
+      <width>86</width>
+      <height>25</height>
+      <font>
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color>
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>EDM activeXTextClass</name>
+      <class>CUSTOM</class>
+      <text>Diode Current:</text>
+      <y>64</y>
+      <width>97</width>
+      <height>25</height>
+      <font>
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color>
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <vertical_alignment>1</vertical_alignment>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>EDM activeXTextDspClass_noedit</name>
+      <pv_name>$(P)$(R):RESPONSIVITY</pv_name>
+      <x>89</x>
+      <y>34</y>
+      <height>25</height>
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
+        </color>
+      </background_color>
+      <format>2</format>
+      <precision>4</precision>
+      <show_units>false</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="textupdate" version="2.0.0">
+      <name>EDM activeXTextDspClass_noedit</name>
+      <pv_name>$(P)$(R):FCURR</pv_name>
+      <x>89</x>
+      <y>64</y>
+      <height>25</height>
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="245" green="247" blue="250">
+        </color>
+      </background_color>
+      <format>2</format>
+      <precision>4</precision>
+      <show_units>false</show_units>
+      <horizontal_alignment use_class="true">1</horizontal_alignment>
+      <vertical_alignment use_class="true">1</vertical_alignment>
+      <border_color use_class="true">
+        <color red="203" green="213" blue="225">
+        </color>
+      </border_color>
+    </widget>
+    <widget type="action_button" version="3.0.0">
+      <name>EDM relatedDisplayClass</name>
+      <actions>
+        <action type="open_display">
+          <description>Open Display</description>
+          <file>FluxResponsivity.bob</file>
+          <macros>
+            <P>$(P)</P>
+            <R>$(R)</R>
+          </macros>
+          <target>tab</target>
+        </action>
+      </actions>
+      <text>Coefficients</text>
+      <x>84</x>
+      <y>95</y>
+      <width>110</width>
+      <height>25</height>
+      <font use_class="true">
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="37" green="99" blue="235">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="241" green="245" blue="249">
+        </color>
+      </background_color>
+      <tooltip>$(actions)</tooltip>
+    </widget>
+  </widget>
+</display>

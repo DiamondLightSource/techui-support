@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-14 15:42:51 by ryi58813-->
+<display version="2.0.0">
+  <name>DCM feedback</name>
+  <x>731</x>
+  <y use_class="true">0</y>
+  <width>609</width>
+  <height>272</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="xyplot" version="3.0.0">
+    <name>EDM xyGraphClass</name>
+    <x>10</x>
+    <y>35</y>
+    <width>590</width>
+    <height>200</height>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <title>Waveform</title>
+    <title_font>
+      <font family="arial" style="REGULAR" size="8.0">
+      </font>
+    </title_font>
+    <show_legend>false</show_legend>
+    <x_axis>
+      <title>time [sample]</title>
+      <autoscale>false</autoscale>
+      <log_scale>false</log_scale>
+      <minimum>0.0</minimum>
+      <maximum>2000.0</maximum>
+      <show_grid>false</show_grid>
+      <title_font>
+        <font family="arial" style="REGULAR" size="8.0">
+        </font>
+      </title_font>
+      <scale_font>
+        <font family="arial" style="REGULAR" size="8.0">
+        </font>
+      </scale_font>
+      <visible>true</visible>
+    </x_axis>
+    <y_axes>
+      <y_axis>
+        <title>voltage [V]</title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>100.0</maximum>
+        <show_grid>false</show_grid>
+        <title_font>
+          <font family="arial" style="REGULAR" size="8.0">
+          </font>
+        </title_font>
+        <scale_font>
+          <font family="arial" style="REGULAR" size="8.0">
+          </font>
+        </scale_font>
+        <on_right>false</on_right>
+        <visible>true</visible>
+        <color>
+          <color name="grey-12" red="70" green="70" blue="70">
+          </color>
+        </color>
+      </y_axis>
+      <y_axis>
+        <title></title>
+        <autoscale>true</autoscale>
+        <log_scale>false</log_scale>
+        <minimum>0.0</minimum>
+        <maximum>100.0</maximum>
+        <show_grid>false</show_grid>
+        <title_font>
+          <font family="arial" style="REGULAR" size="8.0">
+          </font>
+        </title_font>
+        <scale_font>
+          <font family="arial" style="REGULAR" size="8.0">
+          </font>
+        </scale_font>
+        <on_right>false</on_right>
+        <visible>false</visible>
+        <color>
+          <color name="Text" red="0" green="0" blue="0">
+          </color>
+        </color>
+      </y_axis>
+    </y_axes>
+    <traces>
+      <trace>
+        <name></name>
+        <x_pv></x_pv>
+        <y_pv>$(I):WAVEFORM</y_pv>
+        <err_pv></err_pv>
+        <axis>0</axis>
+        <trace_type>1</trace_type>
+        <color>
+          <color name="Green LED: On" red="0" green="255" blue="0">
+          </color>
+        </color>
+        <line_width>1</line_width>
+        <line_style>0</line_style>
+        <point_type>0</point_type>
+        <point_size>10</point_size>
+        <visible>true</visible>
+      </trace>
+    </traces>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Title</name>
+    <class>TITLE</class>
+    <pv_name>$(P):NAME.DESC</pv_name>
+    <width>609</width>
+    <height>31</height>
+    <font>
+      <font family="Cantarell" style="BOLD" size="22.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+  </widget>
+</display>

@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-14 15:31:31 by ryi58813-->
+<display version="2.0.0">
+  <name>Femto Amplifier</name>
+  <x>833</x>
+  <y use_class="true">0</y>
+  <width>235</width>
+  <height>120</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="group" version="3.0.0">
+    <name>$(label)</name>
+    <width>232</width>
+    <height>117</height>
+    <style use_class="true">0</style>
+    <font use_class="true">
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
+    </font>
+    <foreground_color use_class="true">
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color use_class="true">
+      <color red="246" green="247" blue="249">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+    <widget type="group" version="3.0.0">
+      <name>EDM Group 0</name>
+      <class>NO_BOX</class>
+      <y>49</y>
+      <width>190</width>
+      <height>30</height>
+      <style use_class="true">3</style>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="246" green="247" blue="249">
+        </color>
+      </background_color>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="EDM visibility" prop_id="visible" out_exp="false">
+          <exp bool_exp="pv0&gt;=1.0 &amp;&amp; pv0&lt;2.0">
+            <value>true</value>
+          </exp>
+          <exp bool_exp="true">
+            <value>false</value>
+          </exp>
+          <pv_name>$(AMP):HASACDC</pv_name>
+        </rule>
+      </rules>
+      <widget type="choice" version="2.0.0">
+        <name>EDM activeChoiceButtonClass</name>
+        <pv_name>$(AMP):ACDC</pv_name>
+        <x>90</x>
+        <y>5</y>
+        <width>95</width>
+        <height>20</height>
+        <font use_class="true">
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
+        </font>
+        <foreground_color use_class="true">
+          <color red="15" green="23" blue="42">
+          </color>
+        </foreground_color>
+        <background_color use_class="true">
+          <color red="229" green="235" blue="255">
+          </color>
+        </background_color>
+        <selected_color use_class="true">
+          <color red="37" green="99" blue="235">
+          </color>
+        </selected_color>
+        <items>
+          <item>Item 1</item>
+          <item>Item 2</item>
+        </items>
+      </widget>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>EDM activeXTextClass</name>
+      <text>Gain</text>
+      <y>4</y>
+      <width>40</width>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
+    </widget>
+    <widget type="combo" version="2.0.0">
+      <name>EDM activeMenuButtonClass</name>
+      <pv_name>$(AMP):GAIN</pv_name>
+      <x>44</x>
+      <y>4</y>
+      <width>140</width>
+      <height>21</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="229" green="235" blue="255">
+        </color>
+      </background_color>
+      <border_alarm_sensitive>false</border_alarm_sensitive>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>EDM Group 1</name>
+      <class>NO_BOX</class>
+      <y>24</y>
+      <width>115</width>
+      <height>29</height>
+      <style use_class="true">3</style>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color red="246" green="247" blue="249">
+        </color>
+      </background_color>
+      <transparent>true</transparent>
+      <rules>
+        <rule name="EDM visibility" prop_id="visible" out_exp="false">
+          <exp bool_exp="pv0&gt;=1.0 &amp;&amp; pv0&lt;2.0">
+            <value>true</value>
+          </exp>
+          <exp bool_exp="true">
+            <value>false</value>
+          </exp>
+          <pv_name>$(AMP):HASOL</pv_name>
+        </rule>
+      </rules>
+      <widget type="byte_monitor" version="2.0.0">
+        <name>EDM ByteClass</name>
+        <pv_name>$(AMP):OL</pv_name>
+        <x>92</x>
+        <y>6</y>
+        <width>18</width>
+        <height>18</height>
+        <numBits>1</numBits>
+        <horizontal>false</horizontal>
+        <square>true</square>
+        <off_color use_class="true">
+          <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+          </color>
+        </off_color>
+        <on_color use_class="true">
+          <color name="Write_Background" red="128" green="255" blue="255">
+          </color>
+        </on_color>
+        <foreground_color use_class="true">
+          <color red="15" green="23" blue="42">
+          </color>
+        </foreground_color>
+        <font use_class="true">
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
+        </font>
+      </widget>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>EDM activeXTextClass</name>
+      <text>Overload</text>
+      <x>-1</x>
+      <y>29</y>
+      <width>85</width>
+      <height>18</height>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
+    </widget>
+    <widget type="label" version="2.0.0">
+      <name>EDM activeXTextClass</name>
+      <text>Coupling</text>
+      <x>-1</x>
+      <y>54</y>
+      <width>80</width>
+      <font use_class="true">
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
+      </font>
+      <foreground_color use_class="true">
+        <color red="15" green="23" blue="42">
+        </color>
+      </foreground_color>
+      <background_color use_class="true">
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
+      </background_color>
+      <horizontal_alignment use_class="true">0</horizontal_alignment>
+      <vertical_alignment use_class="true">0</vertical_alignment>
+      <rotation_step use_class="true">0</rotation_step>
+      <wrap_words use_class="true">true</wrap_words>
+    </widget>
+  </widget>
+</display>
