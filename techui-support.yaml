@@ -168,6 +168,14 @@ support_modules:
       - file: temperature/temperature-embed.bob
         type: embedded
 
+  femto.femto200:
+    prefix: "{{ P }}"
+    macros:
+      - P
+    screens:
+      - file: femto/femto-embed-small.bob
+        type: embedded
+
   # Motion Controllers
 
   pmac.dls_pmac_asyn_motor:
@@ -265,6 +273,21 @@ support_modules:
     screens:
       - file: "$(IOC)/enzLoCuM4.pvi.bob"
         type: "related"
+
+  fw102.fw102:
+    prefix: "{{ P }}"
+    macros:
+      - P
+      - R
+      - FILTER1
+      - FILTER2
+      - FILTER3
+      - FILTER4
+      - FILTER5
+      - FILTER6
+    screens:
+      - file: "fw102/fw102.bob"
+        type: embedded
 
   # Detectors
 

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--Saved on 2026-12-14 15:34:11 by ryi58813-->
+<display version="2.0.0">
+  <name>Device - $(P)</name>
+  <x>176</x>
+  <y use_class="true">0</y>
+  <width>465</width>
+  <height>315</height>
+  <background_color use_class="true">
+    <color red="245" green="247" blue="250">
+    </color>
+  </background_color>
+  <grid_step_x>5</grid_step_x>
+  <grid_step_y>5</grid_step_y>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activePipClass</name>
+    <macros>
+      <label>$(I1)</label>
+      <AMP>$(AMP1)</AMP>
+      <I>$(I1)</I>
+    </macros>
+    <file>femto-embed-small.bob</file>
+    <y>40</y>
+    <width>235</width>
+    <height>140</height>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activePipClass</name>
+    <macros>
+      <label>$(I2)</label>
+      <AMP>$(AMP2)</AMP>
+      <I>$(I2)</I>
+    </macros>
+    <file>femto-embed-small.bob</file>
+    <x>230</x>
+    <y>40</y>
+    <width>235</width>
+    <height>140</height>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="textupdate" version="2.0.0">
+    <name>Title</name>
+    <class>TITLE</class>
+    <pv_name>$(P):NAME.DESC</pv_name>
+    <width>465</width>
+    <height>31</height>
+    <font>
+      <font family="Cantarell" style="BOLD" size="22.0">
+      </font>
+    </font>
+    <foreground_color>
+      <color red="15" green="23" blue="42">
+      </color>
+    </foreground_color>
+    <background_color>
+      <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+      </color>
+    </background_color>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activePipClass</name>
+    <macros>
+      <label>$(I3)</label>
+      <AMP>$(AMP3)</AMP>
+      <I>$(I3)</I>
+    </macros>
+    <file>femto-embed-small.bob</file>
+    <y>175</y>
+    <width>235</width>
+    <height>140</height>
+    <transparent>true</transparent>
+  </widget>
+  <widget type="embedded" version="2.0.0">
+    <name>EDM activePipClass</name>
+    <macros>
+      <label>$(I4)</label>
+      <AMP>$(AMP4)</AMP>
+      <I>$(I4)</I>
+    </macros>
+    <file>femto-embed-small.bob</file>
+    <x>230</x>
+    <y>175</y>
+    <width>235</width>
+    <height>140</height>
+    <transparent>true</transparent>
+  </widget>
+</display>
