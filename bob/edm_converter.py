@@ -17,6 +17,9 @@ this script:
   * replaces a title made of decoration groups at the top of the screen with one
     TITLE label, and removes the invisible popup button over it;
   * removes right-click tooltip actions the converter adds to display buttons;
+  * warns about EDM local PVs (LOC\\name=...) the converter left untranslated,
+    with the Phoebus loc:// PV to use instead;
+  * warns about buttons running EDM shell commands, which won't work in Phoebus;
   * logs an error for each button the converter merged from overlapping EDM buttons,
     which has to be split by hand;
   * removes the extra converter groups that wrap a heading label + its rectangle;
@@ -57,6 +60,20 @@ CONVERTER = "org.csstudio.display.converter.edm.Converter"
 PHOEBUS_LOG = re.compile(r"\d{4}-\d\d-\d\d \d\d:\d\d:\d\d (\w+) \[[^\]]*\] (.*)")
 # Phoebus log levels to pass on as they are; the rest (INFO, CONFIG, FINE...) become DEBUG
 PHOEBUS_LEVELS = {"SEVERE": logging.ERROR, "WARNING": logging.WARNING}
+# How to fix what some Phoebus converter warnings describe, logged under any warning
+# containing the key, in this order: general hints first, then ones for a widget class
+PHOEBUS_HINTS = {
+    "Cannot convert EDM message 'push' button":
+        "Replace it by hand with a bool_button (Toggle or Push mode, as the .edl button) "
+        "that writes both values",
+    "is not convertible":
+        "The converter left these widgets out. Add them by hand referring to the .edl",
+    "Edm_multiLineTextUpdateClass is not convertible":
+        "A multiLineTextUpdate can be a textupdate with wrap_words on",
+    "Edm_menuMuxPVClass is not convertible":
+        "A menuMuxPV set macros for the screen from PV values, so widgets using them won't "
+        "connect. Pass the macros when opening the screen, using the .edl's symbol and PV lists",
+}
 DEFAULT_COLORS = Path("/dls_sw/prod/tools/RHEL7-x86_64/edm/1-12-89dls2/src/edm/setup/colors.list")
 DEFAULT_CLASSES = Path(__file__).resolve().parent / "dls_class.bcf"
 
@@ -98,7 +115,7 @@ PY_TO_JS = [
     (re.compile(rf"if ({NUM}) <= (\w+) < ({NUM}):"), r"if (\1 <= \2 && \2 < \3) {"),
     (re.compile(rf"elif ({NUM}) <= (\w+) < ({NUM}):"), r"} else if (\1 <= \2 && \2 < \3) {"),
     (re.compile(r"else:"), r"} else {"),
-    (re.compile(r"(widget\.setPropertyValue\('\w+', '[^']*'\))"), r"\1;"),
+    (re.compile(r"(widget\.setPropertyValue\('\w+', .+\))"), r"\1;"),
 ]
 
 # A quoted PV name in a formula
@@ -109,6 +126,10 @@ BIT_TEST = re.compile(r"(?<=[=(])(`[^`]*`)\s*&\s*(\d+)(?![\d.])")
 # An EDM CALC PV the converter left untranslated, e.g. CALC\\\{A&1\}($(P)X
 # (its backslashes vary, and the closing bracket can be missing)
 EDM_CALC = re.compile(r"CALC\\*\{(.*?)\\*\}\((.*)")
+# An EDM local PV the converter left untranslated, e.g. LOC\\$(!W)tab=e:0,Front,Instr
+EDM_LOC = re.compile(r"LOC\\+([^=]*)=(\w):(.*)")
+# Phoebus loc:// types for EDM local PV types
+LOC_TYPES = {"d": "VDouble", "i": "VLong", "s": "VString", "e": "VEnum"}
 # What a CALC expression may hold to be translated: variables A-L, numbers, operators
 CALC_EXPRESSION = re.compile(r"(?:[A-L](?![A-Za-z])|[\d.]+|[-+*/&|!=#<>?:() ])+")
 
@@ -443,6 +464,35 @@ def fix_formulas(root):
     return count
 
 
+def loc_to_phoebus(pv):
+    """The Phoebus loc:// PV for an EDM local PV, or None if its type isn't known."""
+    m = EDM_LOC.fullmatch(pv)
+    if not m or m[2] not in LOC_TYPES:
+        return None
+    # $(!W) makes the name unique to the EDM window, as $(DID) does to the Phoebus display
+    name, kind, value = m[1].replace("$(!W)", "$(DID)"), m[2], m[3]
+    if kind == "e":
+        default, *labels = value.split(",")
+        value = default + ", [" + ", ".join(f'"{label}"' for label in labels) + "]"
+    elif kind == "s":
+        value = f'"{value}"'
+    return f"loc://{name}<{LOC_TYPES[kind]}>({value})"
+
+
+def code(text):
+    """Rich markup to show text as code, for a message logged with markup on and no highlighter."""
+    return f"[bold cyan]{escape(text)}[/]"
+
+
+def check_local_pvs(root):
+    """Log a warning for each EDM local PV the converter left untranslated."""
+    for text in dict.fromkeys(pv.text for pv in root.iter("pv_name") if (pv.text or "").startswith("LOC")):
+        fix = loc_to_phoebus(text)
+        logger_.warning(f"{INDENT}EDM local PV {code(text)} won't connect. Replace it by hand with"
+                        + (f":\n{INDENT * 2}{code(fix)}" if fix else f" a {code('loc://')} PV"),
+                        extra={"markup": True, "highlighter": None})  # don't recolour the code
+
+
 def content_box(g, ox=0, oy=0):
     """Absolute (left, top, right, bottom) of the widgets inside a group."""
     ox, oy = ox + geti(g, "x"), oy + geti(g, "y")
@@ -521,6 +571,18 @@ def drop_tooltip_actions(root):
                               f"{a.findtext('file')}")
                 count += 1
     return count
+
+
+def check_shell_commands(root):
+    """Log a warning for each button the converter gave an EDM shell command."""
+    for b in root.iter("widget"):
+        for a in b.findall("actions/action[@type='command']"):
+            logger_.warning(f"{INDENT}Button '{escape(b.findtext('text') or '')}' "
+                            f"at ({geti(b, 'x')}, {geti(b, 'y')}) runs an EDM shell command. Phoebus runs it "
+                            f"without a shell, so $(...) (read as a macro), |, && and ~ won't work. "
+                            f"Check it by hand, e.g. replace it with an action that opens the file:\n"
+                            f"{INDENT * 2}{code(a.findtext('command') or '')}",
+                            extra={"markup": True, "highlighter": None})  # don't recolour the code
 
 
 def check_merged_buttons(root):
@@ -645,7 +707,7 @@ def convert(edl: Path, bob: Path, colors: Path) -> Path:
 
 
 def log_phoebus_output(output):
-    """Pass the converter's log on: warnings as they are (repeats once, with a count), the rest as DEBUG."""
+    """Pass the converter's log on: warnings once (with a count) and any fix hint, the rest as DEBUG."""
     messages = []  # (level, text), with continuation lines joined on
     for line in output.splitlines():
         m = PHOEBUS_LOG.fullmatch(line.strip())
@@ -664,6 +726,7 @@ def log_phoebus_output(output):
             counts[(level, text)] = counts.get((level, text), 0) + 1
     for (level, text), n in counts.items():
         message = f"Phoebus: {text}" + (f" ({n} times)" if n > 1 else "")
+        message += "".join(f"\n{hint}" for key, hint in PHOEBUS_HINTS.items() if key in text)
         # Any continuation lines (e.g. a stack trace) go one level further in
         first, *rest = message.split("\n")
         logger_.log(level, INDENT + first + "".join(f"\n{INDENT * 2}{line}" for line in rest))
@@ -694,6 +757,8 @@ def tidy(path: Path, classes, classes_file: Path):
         text, groups = title
         logger_.info(f"{INDENT}Made title '{text}' from {groups} decoration groups")
     report("Removed {} tooltip actions from buttons", drop_tooltip_actions(root))
+    check_local_pvs(root)
+    check_shell_commands(root)
     check_merged_buttons(root)
 
     dissolve_heading_wrappers(root)
