@@ -835,7 +835,20 @@ def main(
         raise typer.Exit(1)
 
     # Check everything up front, so nothing is half-converted
-    existing = [bob for bob in (bob_for(s, output_dir) for s in edls) if bob.exists()]
+    # (a screen matched by more than one glob is only converted once)
+    screens = list({s.resolve(): s for s in screens}.values())
+    edls = [s for s in screens if s.suffix != ".bob"]
+    targets = {}
+    for edl in edls:
+        targets.setdefault(bob_for(edl, output_dir), []).append(edl)
+    clashes = {bob: sources for bob, sources in targets.items() if len(sources) > 1}
+    if clashes:
+        logger_.error("These .edl screens would be written to the same .bob file:\n"
+                      + "".join(f"{INDENT}{bob}: " + ", ".join(map(str, sources)) + "\n"
+                                for bob, sources in clashes.items())
+                      + "Convert them in separate runs with different --output-dir.")
+        raise typer.Exit(1)
+    existing = [bob for bob in targets if bob.exists()]
     if existing and not force:
         logger_.error("These .bob files already exist:\n"
                       + "".join(f"{INDENT}{bob}\n" for bob in existing)
