@@ -2325,36 +2325,30 @@
       <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>Heater.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FRBuffer heater</name>
+    <symbols>
+      <symbol>svgs/Heater_off.svg</symbol>
+      <symbol>svgs/Heater_on.svg</symbol>
+    </symbols>
     <x>570</x>
     <y>345</y>
     <width>20</width>
     <height>110</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FRBuffer_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)FRBuffer_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)FRBuffer_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)FRBuffer_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="rectangle" version="2.0.0">
     <name>EDM activeRectangleClass</name>
@@ -2651,38 +2645,34 @@ if (0.0 <= val && val < 0.0) {
     </foreground_color>
     <auto_size>true</auto_size>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR1 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>160</x>
     <y>55</y>
     <width>13</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR1_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)FR1_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)FR1_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)FR1_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="polyline" version="2.0.0">
     <name>EDM activeLineClass</name>
@@ -2704,104 +2694,92 @@ if (0.0 <= val && val < 0.0) {
     </line_color>
     <arrow_length>15</arrow_length>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR2 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>180</x>
     <y>55</y>
     <width>14</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR2_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)FR2_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)FR2_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)FR2_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR4 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>160</x>
     <y>105</y>
     <width>13</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR4_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)FR4_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)FR4_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)FR4_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR3 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>180</x>
     <y>105</y>
     <width>14</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR3_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)FR3_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)FR3_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)FR3_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -3029,73 +3007,71 @@ if (0.0 <= val && val < 0.0) {
       </color>
     </border_color>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>HeaterPower.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>BUFFER heater</name>
+    <symbols>
+      <symbol>svgs/HeaterPower_off.svg</symbol>
+      <symbol>svgs/HeaterPower_on.svg</symbol>
+      <symbol>svgs/HeaterPower_enabled.svg</symbol>
+      <symbol>svgs/HeaterPower_error.svg</symbol>
+    </symbols>
     <x>561</x>
     <y>80</y>
     <width>40</width>
     <height>40</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)BUFFER_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else if (2.0 <= val && val < 3.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 4');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)BUFFER_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)BUFFER_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==2">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>3</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)BUFFER_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>HeaterPower.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>EGH heater</name>
+    <symbols>
+      <symbol>svgs/HeaterPower_off.svg</symbol>
+      <symbol>svgs/HeaterPower_on.svg</symbol>
+      <symbol>svgs/HeaterPower_enabled.svg</symbol>
+      <symbol>svgs/HeaterPower_error.svg</symbol>
+    </symbols>
     <x>97</x>
     <y>80</y>
     <width>40</width>
     <height>40</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)EGH_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else if (2.0 <= val && val < 3.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 4');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
-        <pv_name>$(P)$(R)EGH_STS</pv_name>
-      </script>
-    </scripts>
     <tooltip>$(P)$(R)EGH_STS</tooltip>
+    <initial_index>0</initial_index>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==2">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>3</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
+        <pv_name>$(P)$(R)EGH_STS</pv_name>
+      </rule>
+    </rules>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>EDM activeSymbolClass</name>
