@@ -83,7 +83,7 @@
       <widget type="symbol" version="2.0.0">
         <name>ring_on</name>
         <symbols>
-          <symbol>techui-support/symbols/ring-on.svg</symbol>
+          <symbol>../symbols/ring-on.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -123,7 +123,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>ring_off</name>
         <symbols>
-          <symbol>techui-support/symbols/ring-off.svg</symbol>
+          <symbol>../symbols/ring-off.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -163,7 +163,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>light_source</name>
         <symbols>
-          <symbol>techui-support/symbols/light-source.svg</symbol>
+          <symbol>../symbols/light-source.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -203,7 +203,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>radiation</name>
         <symbols>
-          <symbol>techui-support/symbols/radiation.svg</symbol>
+          <symbol>../symbols/radiation.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -243,7 +243,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>beamstop</name>
         <symbols>
-          <symbol>techui-support/symbols/beamstop.svg</symbol>
+          <symbol>../symbols/beamstop.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -305,7 +305,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>DCM</name>
         <symbols>
-          <symbol>techui-support/symbols/DCM.svg</symbol>
+          <symbol>../symbols/DCM.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -345,7 +345,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>lens</name>
         <symbols>
-          <symbol>techui-support/symbols/lens.svg</symbol>
+          <symbol>../symbols/lens.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -385,7 +385,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>flip_horizontal_2</name>
         <symbols>
-          <symbol>techui-support/symbols/flip-horizontal-2.svg</symbol>
+          <symbol>../symbols/flip-horizontal-2.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -425,7 +425,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>flip_vertical_2</name>
         <symbols>
-          <symbol>techui-support/symbols/flip-vertical-2.svg</symbol>
+          <symbol>../symbols/flip-vertical-2.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -465,7 +465,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>aperture</name>
         <symbols>
-          <symbol>techui-support/symbols/aperture.svg</symbol>
+          <symbol>../symbols/aperture.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -505,7 +505,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>slits</name>
         <symbols>
-          <symbol>techui-support/symbols/slits.svg</symbol>
+          <symbol>../symbols/slits.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -545,7 +545,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>filter_wheel</name>
         <symbols>
-          <symbol>techui-support/symbols/filter-wheel.svg</symbol>
+          <symbol>../symbols/filter-wheel.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -585,7 +585,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square_centerline_dashed_horizontal</name>
         <symbols>
-          <symbol>techui-support/symbols/square-centerline-dashed-horizontal.svg</symbol>
+          <symbol>../symbols/square-centerline-dashed-horizontal.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -625,7 +625,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square_centerline_dashed_vertical</name>
         <symbols>
-          <symbol>techui-support/symbols/square-centerline-dashed-vertical.svg</symbol>
+          <symbol>../symbols/square-centerline-dashed-vertical.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -665,7 +665,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square_split_horizontal</name>
         <symbols>
-          <symbol>techui-support/symbols/square-split-horizontal.svg</symbol>
+          <symbol>../symbols/square-split-horizontal.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -705,7 +705,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square_split_vertical</name>
         <symbols>
-          <symbol>techui-support/symbols/square-split-vertical.svg</symbol>
+          <symbol>../symbols/square-split-vertical.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -732,6 +732,46 @@ $(pv_value)</tooltip>
         <vertical_alignment>0</vertical_alignment>
         <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-split-vertical.svg</tooltip>
+      </widget>
+    </widget>
+    <widget type="group" version="3.0.0">
+      <name>mirror_rectangular_Group</name>
+      <x>424</x>
+      <y>176</y>
+      <width>120</width>
+      <height>64</height>
+      <style>3</style>
+      <transparent>true</transparent>
+      <widget type="symbol" version="2.0.0">
+        <name>mirror_rectangular</name>
+        <symbols>
+          <symbol>../symbols/mirror-rectangular.svg</symbol>
+        </symbols>
+        <x>48</x>
+        <y>4</y>
+        <width>24</width>
+        <height>24</height>
+        <tooltip>$(pv_name)
+$(pv_value)</tooltip>
+      </widget>
+      <widget type="label" version="2.0.0">
+        <name>mirror_rectangular_Label</name>
+        <text>Mirror</text>
+        <x>0</x>
+        <y>32</y>
+        <width>120</width>
+        <height>32</height>
+        <font>
+          <font family="Cantarell" style="BOLD" size="10.0">
+          </font>
+        </font>
+        <foreground_color>
+          <color red="15" green="23" blue="42"></color>
+        </foreground_color>
+        <horizontal_alignment>1</horizontal_alignment>
+        <vertical_alignment>0</vertical_alignment>
+        <wrap_words>true</wrap_words>
+        <tooltip>techui-support/symbols/mirror-rectangular.svg</tooltip>
       </widget>
     </widget>
 
@@ -767,7 +807,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>shutter_closed</name>
         <symbols>
-          <symbol>techui-support/symbols/shutter-closed.svg</symbol>
+          <symbol>../symbols/shutter-closed.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -807,7 +847,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>shutter_opening</name>
         <symbols>
-          <symbol>techui-support/symbols/shutter-opening.svg</symbol>
+          <symbol>../symbols/shutter-opening.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -847,7 +887,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>shutter_closing</name>
         <symbols>
-          <symbol>techui-support/symbols/shutter-closing.svg</symbol>
+          <symbol>../symbols/shutter-closing.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -887,7 +927,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>shutter_open</name>
         <symbols>
-          <symbol>techui-support/symbols/shutter-open.svg</symbol>
+          <symbol>../symbols/shutter-open.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -927,7 +967,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>shutter_fault</name>
         <symbols>
-          <symbol>techui-support/symbols/shutter-fault.svg</symbol>
+          <symbol>../symbols/shutter-fault.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -967,7 +1007,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>gate_valve_closed</name>
         <symbols>
-          <symbol>techui-support/symbols/gate-valve-closed.svg</symbol>
+          <symbol>../symbols/gate-valve-closed.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1007,7 +1047,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>gate_valve_open</name>
         <symbols>
-          <symbol>techui-support/symbols/gate-valve-open.svg</symbol>
+          <symbol>../symbols/gate-valve-open.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1047,7 +1087,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>pneumatic</name>
         <symbols>
-          <symbol>techui-support/symbols/pneumatic.svg</symbol>
+          <symbol>../symbols/pneumatic.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1109,7 +1149,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>img</name>
         <symbols>
-          <symbol>techui-support/symbols/img.svg</symbol>
+          <symbol>../symbols/img.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1149,7 +1189,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>pirg</name>
         <symbols>
-          <symbol>techui-support/symbols/pirg.svg</symbol>
+          <symbol>../symbols/pirg.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1189,7 +1229,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>ionp</name>
         <symbols>
-          <symbol>techui-support/symbols/ionp.svg</symbol>
+          <symbol>../symbols/ionp.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1229,7 +1269,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>rga</name>
         <symbols>
-          <symbol>techui-support/symbols/rga.svg</symbol>
+          <symbol>../symbols/rga.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1291,7 +1331,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>camera</name>
         <symbols>
-          <symbol>techui-support/symbols/camera.svg</symbol>
+          <symbol>../symbols/camera.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1331,7 +1371,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>oscilloscope</name>
         <symbols>
-          <symbol>techui-support/symbols/oscilloscope.svg</symbol>
+          <symbol>../symbols/oscilloscope.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1371,7 +1411,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>qbpm</name>
         <symbols>
-          <symbol>techui-support/symbols/qbpm.svg</symbol>
+          <symbol>../symbols/qbpm.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1411,7 +1451,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>xbpm</name>
         <symbols>
-          <symbol>techui-support/symbols/xbpm.svg</symbol>
+          <symbol>../symbols/xbpm.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1451,7 +1491,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square_activity</name>
         <symbols>
-          <symbol>techui-support/symbols/square-activity.svg</symbol>
+          <symbol>../symbols/square-activity.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1491,7 +1531,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>low_current_monitor</name>
         <symbols>
-          <symbol>techui-support/symbols/low-current-monitor.svg</symbol>
+          <symbol>../symbols/low-current-monitor.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1531,7 +1571,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>detector</name>
         <symbols>
-          <symbol>techui-support/symbols/detector.svg</symbol>
+          <symbol>../symbols/detector.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1571,7 +1611,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>target</name>
         <symbols>
-          <symbol>techui-support/symbols/target.svg</symbol>
+          <symbol>../symbols/target.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1633,7 +1673,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>translation_stage</name>
         <symbols>
-          <symbol>techui-support/symbols/translation-stage.svg</symbol>
+          <symbol>../symbols/translation-stage.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1673,7 +1713,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>rotation_stage</name>
         <symbols>
-          <symbol>techui-support/symbols/rotation-stage.svg</symbol>
+          <symbol>../symbols/rotation-stage.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1713,7 +1753,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>hexapod</name>
         <symbols>
-          <symbol>techui-support/symbols/hexapod.svg</symbol>
+          <symbol>../symbols/hexapod.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1753,7 +1793,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>rail</name>
         <symbols>
-          <symbol>techui-support/symbols/rail.svg</symbol>
+          <symbol>../symbols/rail.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1793,7 +1833,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>table</name>
         <symbols>
-          <symbol>techui-support/symbols/table.svg</symbol>
+          <symbol>../symbols/table.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1833,7 +1873,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>camera_lens</name>
         <symbols>
-          <symbol>techui-support/symbols/camera-lens.svg</symbol>
+          <symbol>../symbols/camera-lens.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1873,7 +1913,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>custom_robot_arm</name>
         <symbols>
-          <symbol>techui-support/symbols/custom-robot-arm.svg</symbol>
+          <symbol>../symbols/custom-robot-arm.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1913,7 +1953,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>motor_controller</name>
         <symbols>
-          <symbol>techui-support/symbols/motor-controller.svg</symbol>
+          <symbol>../symbols/motor-controller.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -1953,7 +1993,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>cog</name>
         <symbols>
-          <symbol>techui-support/symbols/cog.svg</symbol>
+          <symbol>../symbols/cog.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2015,7 +2055,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>cryocooler</name>
         <symbols>
-          <symbol>techui-support/symbols/cryocooler.svg</symbol>
+          <symbol>../symbols/cryocooler.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2055,7 +2095,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>cell</name>
         <symbols>
-          <symbol>techui-support/symbols/cell.svg</symbol>
+          <symbol>../symbols/cell.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2095,7 +2135,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>panda</name>
         <symbols>
-          <symbol>techui-support/symbols/panda.svg</symbol>
+          <symbol>../symbols/panda.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2135,7 +2175,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>pandabox</name>
         <symbols>
-          <symbol>techui-support/symbols/pandabox.svg</symbol>
+          <symbol>../symbols/pandabox.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2197,7 +2237,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square</name>
         <symbols>
-          <symbol>techui-support/symbols/square.svg</symbol>
+          <symbol>../symbols/square.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2237,7 +2277,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>square_square</name>
         <symbols>
-          <symbol>techui-support/symbols/square-square.svg</symbol>
+          <symbol>../symbols/square-square.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2277,7 +2317,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>rectangle_horizontal</name>
         <symbols>
-          <symbol>techui-support/symbols/rectangle-horizontal.svg</symbol>
+          <symbol>../symbols/rectangle-horizontal.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2317,7 +2357,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>rectangle_vertical</name>
         <symbols>
-          <symbol>techui-support/symbols/rectangle-vertical.svg</symbol>
+          <symbol>../symbols/rectangle-vertical.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
@@ -2357,7 +2397,7 @@ $(pv_value)</tooltip>
       <widget type="symbol" version="2.0.0">
         <name>diamond</name>
         <symbols>
-          <symbol>techui-support/symbols/diamond.svg</symbol>
+          <symbol>../symbols/diamond.svg</symbol>
         </symbols>
         <x>48</x>
         <y>4</y>
