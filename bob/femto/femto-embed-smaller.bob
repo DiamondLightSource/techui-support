@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-14 15:31:31 by ryi58813-->
+<!--Saved on 2026-12-17 08:46:56 by ryi58813-->
 <display version="2.0.0">
   <name>Femto Amplifier</name>
+  <macros>
+    <AMP>$(P)</AMP>
+  </macros>
   <x>833</x>
   <y use_class="true">0</y>
   <width>235</width>
@@ -195,7 +198,6 @@
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>Overload</text>
-      <x>-1</x>
       <y>29</y>
       <width>85</width>
       <height>18</height>
@@ -219,7 +221,6 @@
     <widget type="label" version="2.0.0">
       <name>EDM activeXTextClass</name>
       <text>Coupling</text>
-      <x>-1</x>
       <y>54</y>
       <width>80</width>
       <font use_class="true">
