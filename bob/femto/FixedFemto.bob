@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-14 15:44:23 by ryi58813-->
+<!--Saved on 2026-12-17 08:46:34 by ryi58813-->
 <display version="2.0.0">
   <name>Motor box small</name>
+  <macros>
+    <AMP>$(P)</AMP>
+  </macros>
   <x>933</x>
   <y use_class="true">0</y>
   <width>225</width>
@@ -220,7 +223,7 @@
       <actions>
         <action type="open_display">
           <description>Open Display</description>
-          <file>BL13-FemtoWaveform.bob</file>
+          <file>FemtoWaveform.bob</file>
           <target>tab</target>
         </action>
       </actions>
