@@ -1,15 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  Symbol catalogue for techui-support (54 symbols).
-  Copy a symbol+label group (e.g. camera_Group) and paste it into your index.bob.
-  Then rename the symbol widget to the component key in techui.yaml (e.g. dcam1)
-  so techui-builder autofills its pv_name, description and file.
-  Generated: do not hand-edit; regenerate from the list in catalogue.sh.
--->
+<!--Saved on 2026-12-17 09:53:16 by sfx44126-->
 <display version="2.0.0">
   <name>Symbol Catalogue</name>
-  <width>1208</width>
-  <height>1184</height>
+  <width>1032</width>
+  <height>1072</height>
   <background_color>
     <color red="245" green="247" blue="250">
     </color>
@@ -21,8 +15,8 @@
     <class>TITLE</class>
     <text>techui-support Symbol Catalogue</text>
     <x use_class="true">0</x>
-    <y>16</y>
-    <width>1208</width>
+    <y use_class="true">0</y>
+    <width>1032</width>
     <height>32</height>
     <font use_class="true">
       <font name="Header 1" family="Liberation Sans" style="BOLD" size="22.0">
@@ -40,44 +34,41 @@
     <text>Copy a symbol + label group into your index.bob, then rename the symbol widget to its component key in techui.yaml so techui-builder autofills it. Hover a label to see the SVG path.</text>
     <x>24</x>
     <y>52</y>
-    <width>1160</width>
+    <width>984</width>
     <height>24</height>
     <font>
       <font family="Cantarell" style="REGULAR" size="12.0">
       </font>
     </font>
     <foreground_color>
-      <color red="100" green="116" blue="139"></color>
+      <color red="100" green="116" blue="139">
+      </color>
     </foreground_color>
     <horizontal_alignment>1</horizontal_alignment>
-    <wrap_words>true</wrap_words>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Source</name>
-    <text>Source</text>
     <x>24</x>
     <y>96</y>
-    <width>568</width>
-    <height>288</height>
+    <width>480</width>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>ring_on_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -85,8 +76,8 @@
         <symbols>
           <symbol>../symbols/ring-on.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -95,29 +86,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>ring_on_Label</name>
         <text>Ring On</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/ring-on.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>ring_off_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -125,8 +114,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/ring-off.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -135,29 +124,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>ring_off_Label</name>
         <text>Ring Off</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/ring-off.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>light_source_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -165,8 +152,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/light-source.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -175,29 +162,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>light_source_Label</name>
         <text>Light Source</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/light-source.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>radiation_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -205,8 +190,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/radiation.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -215,29 +200,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>radiation_Label</name>
         <text>Radiation Monitor</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/radiation.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>beamstop_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -245,8 +228,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/beamstop.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -255,51 +238,46 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>beamstop_Label</name>
         <text>Beamstop</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/beamstop.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Optics</name>
-    <text>Optics</text>
-    <x>616</x>
+    <x>528</x>
     <y>96</y>
-    <width>568</width>
-    <height>288</height>
+    <width>480</width>
+    <height>280</height>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>DCM_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -307,8 +285,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/DCM.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -317,29 +295,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>DCM_Label</name>
         <text>DCM</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/DCM.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>lens_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -347,8 +323,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/lens.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -357,29 +333,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>lens_Label</name>
         <text>Lens</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/lens.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>flip_horizontal_2_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -387,8 +361,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/flip-horizontal-2.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -397,29 +371,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>flip_horizontal_2_Label</name>
         <text>Horiz. Focusing Mirror</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/flip-horizontal-2.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>flip_vertical_2_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -427,8 +399,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/flip-vertical-2.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -437,29 +409,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>flip_vertical_2_Label</name>
         <text>Vert. Focusing Mirror</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/flip-vertical-2.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>aperture_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -467,8 +437,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/aperture.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -477,29 +447,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>aperture_Label</name>
         <text>Aperture</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/aperture.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>slits_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -507,8 +475,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/slits.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -517,29 +485,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>slits_Label</name>
         <text>Slits</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/slits.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>filter_wheel_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -547,8 +513,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/filter-wheel.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -557,29 +523,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>filter_wheel_Label</name>
         <text>Filter Wheel</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/filter-wheel.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>square_centerline_dashed_horizontal_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -587,8 +551,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square-centerline-dashed-horizontal.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -597,29 +561,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_centerline_dashed_horizontal_Label</name>
         <text>Centreline Horiz.</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-centerline-dashed-horizontal.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>square_centerline_dashed_vertical_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>176</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -627,8 +589,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square-centerline-dashed-vertical.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -637,29 +599,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_centerline_dashed_vertical_Label</name>
         <text>Centreline Vert.</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-centerline-dashed-vertical.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>square_split_horizontal_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>176</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -667,8 +627,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square-split-horizontal.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -677,29 +637,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_split_horizontal_Label</name>
         <text>Split Horiz.</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-split-horizontal.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>square_split_vertical_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>176</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -707,8 +665,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square-split-vertical.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -717,29 +675,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_split_vertical_Label</name>
         <text>Split Vert.</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-split-vertical.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>mirror_rectangular_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>176</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -747,8 +703,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/mirror-rectangular.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -757,51 +713,45 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>mirror_rectangular_Label</name>
         <text>Mirror</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/mirror-rectangular.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Shutters/Valves</name>
-    <text>Shutters/Valves</text>
     <x>24</x>
-    <y>408</y>
-    <width>568</width>
-    <height>208</height>
+    <y>320</y>
+    <width>480</width>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>shutter_closed_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -809,8 +759,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/shutter-closed.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -819,29 +769,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>shutter_closed_Label</name>
         <text>Shutter (Closed)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/shutter-closed.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>shutter_opening_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -849,8 +797,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/shutter-opening.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -859,29 +807,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>shutter_opening_Label</name>
         <text>Shutter (Opening)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/shutter-opening.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>shutter_closing_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -889,8 +835,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/shutter-closing.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -899,29 +845,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>shutter_closing_Label</name>
         <text>Shutter (Closing)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/shutter-closing.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>shutter_open_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -929,8 +873,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/shutter-open.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -939,29 +883,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>shutter_open_Label</name>
         <text>Shutter (Open)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/shutter-open.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>shutter_fault_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -969,8 +911,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/shutter-fault.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -979,29 +921,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>shutter_fault_Label</name>
         <text>Shutter (Fault)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/shutter-fault.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>gate_valve_closed_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1009,8 +949,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/gate-valve-closed.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1019,29 +959,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>gate_valve_closed_Label</name>
         <text>Gate Valve (Closed)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/gate-valve-closed.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>gate_valve_open_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1049,8 +987,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/gate-valve-open.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1059,29 +997,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>gate_valve_open_Label</name>
         <text>Gate Valve (Open)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/gate-valve-open.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>pneumatic_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1089,8 +1025,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/pneumatic.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1099,51 +1035,46 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>pneumatic_Label</name>
         <text>Pneumatics</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/pneumatic.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Vacuum</name>
-    <text>Vacuum</text>
-    <x>616</x>
-    <y>408</y>
-    <width>568</width>
-    <height>208</height>
+    <x>528</x>
+    <y>400</y>
+    <width>480</width>
+    <height>120</height>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>img_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1151,8 +1082,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/img.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1161,29 +1092,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>img_Label</name>
         <text>IMG</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/img.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>pirg_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1191,8 +1120,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/pirg.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1201,29 +1130,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>pirg_Label</name>
         <text>Pirani Gauge</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/pirg.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>ionp_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1231,8 +1158,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/ionp.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1241,29 +1168,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>ionp_Label</name>
         <text>Ion Pump</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/ionp.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>rga_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1271,8 +1196,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/rga.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1281,51 +1206,45 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>rga_Label</name>
         <text>RGA</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/rga.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Diagnostics/Detectors</name>
-    <text>Diagnostics/Detectors</text>
     <x>24</x>
-    <y>640</y>
-    <width>568</width>
-    <height>288</height>
+    <y>544</y>
+    <width>480</width>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>camera_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1333,8 +1252,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/camera.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1343,29 +1262,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>camera_Label</name>
         <text>Camera</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/camera.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>oscilloscope_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1373,8 +1290,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/oscilloscope.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1383,29 +1300,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>oscilloscope_Label</name>
         <text>Oscilloscope</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/oscilloscope.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>qbpm_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1413,8 +1328,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/qbpm.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1423,29 +1338,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>qbpm_Label</name>
         <text>Quad BPM</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/qbpm.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>xbpm_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1453,8 +1366,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/xbpm.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1463,29 +1376,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>xbpm_Label</name>
         <text>Cross BPM</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/xbpm.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>square_activity_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1493,8 +1404,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square-activity.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1503,29 +1414,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_activity_Label</name>
         <text>Diagnostic</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-activity.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>low_current_monitor_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1533,8 +1442,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/low-current-monitor.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1543,29 +1452,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>low_current_monitor_Label</name>
         <text>Low Current Monitor</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/low-current-monitor.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>detector_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1573,8 +1480,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/detector.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1583,29 +1490,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>detector_Label</name>
         <text>Detector</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/detector.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>target_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1613,8 +1518,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/target.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1623,51 +1528,46 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>target_Label</name>
         <text>Target</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/target.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Motion</name>
-    <text>Motion</text>
-    <x>616</x>
-    <y>640</y>
-    <width>568</width>
-    <height>288</height>
+    <x>528</x>
+    <y>544</y>
+    <width>480</width>
+    <height>280</height>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>translation_stage_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1675,8 +1575,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/translation-stage.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1685,29 +1585,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>translation_stage_Label</name>
         <text>Translation Stage</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/translation-stage.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>rotation_stage_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1715,8 +1613,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/rotation-stage.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1725,29 +1623,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>rotation_stage_Label</name>
         <text>Rotation Stage</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/rotation-stage.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>hexapod_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1755,8 +1651,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/hexapod.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1765,29 +1661,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>hexapod_Label</name>
         <text>Hexapod</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/hexapod.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>rail_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1795,8 +1689,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/rail.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1805,29 +1699,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>rail_Label</name>
         <text>Rail</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/rail.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>table_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1835,8 +1727,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/table.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1845,29 +1737,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>table_Label</name>
         <text>Table</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/table.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>camera_lens_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1875,8 +1765,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/camera-lens.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1885,29 +1775,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>camera_lens_Label</name>
         <text>Goniometer</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/camera-lens.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>custom_robot_arm_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1915,8 +1803,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/custom-robot-arm.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1925,29 +1813,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>custom_robot_arm_Label</name>
         <text>Robot</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/custom-robot-arm.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>motor_controller_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1955,8 +1841,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/motor-controller.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -1965,29 +1851,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>motor_controller_Label</name>
         <text>Motor Controller</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/motor-controller.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>cog_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>176</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -1995,8 +1879,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/cog.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2005,51 +1889,46 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>cog_Label</name>
         <text>Cog</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/cog.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Sample Environment</name>
-    <text>Sample Environment</text>
     <x>24</x>
-    <y>952</y>
-    <width>568</width>
-    <height>208</height>
+    <y>768</y>
+    <width>480</width>
+    <height>120</height>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>cryocooler_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2057,8 +1936,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/cryocooler.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2067,29 +1946,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>cryocooler_Label</name>
         <text>Cryocooler</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/cryocooler.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>cell_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2097,8 +1974,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/cell.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2107,29 +1984,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>cell_Label</name>
         <text>Cell</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/cell.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>panda_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2137,8 +2012,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/panda.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2147,29 +2022,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>panda_Label</name>
         <text>PandABox</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/panda.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>pandabox_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2177,8 +2050,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/pandabox.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2187,51 +2060,45 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>pandabox_Label</name>
         <text>PandABox (alt)</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/pandabox.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
   <widget type="group" version="3.0.0">
     <name>Generic Shapes</name>
-    <text>Generic Shapes</text>
-    <x>616</x>
-    <y>952</y>
-    <width>568</width>
-    <height>208</height>
+    <x>528</x>
+    <y>848</y>
+    <width>480</width>
     <font>
       <font family="Cantarell" style="BOLD" size="14.0">
       </font>
     </font>
     <foreground_color>
-      <color red="15" green="23" blue="42"></color>
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
-    <background_color>
-      <color red="255" green="255" blue="255"></color>
-    </background_color>
     <line_color>
-      <color red="37" green="99" blue="235"></color>
+      <color red="37" green="99" blue="235">
+      </color>
     </line_color>
     <widget type="group" version="3.0.0">
       <name>square_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2239,8 +2106,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2249,29 +2116,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_Label</name>
         <text>Square</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>square_square_Group</name>
-      <x>152</x>
+      <x>120</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2279,8 +2144,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/square-square.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2289,29 +2154,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>square_square_Label</name>
         <text>Square in Square</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/square-square.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>rectangle_horizontal_Group</name>
-      <x>288</x>
+      <x>232</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2319,8 +2182,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/rectangle-horizontal.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2329,29 +2192,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>rectangle_horizontal_Label</name>
         <text>Rectangle Horiz.</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/rectangle-horizontal.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>rectangle_vertical_Group</name>
-      <x>424</x>
+      <x>344</x>
       <y>16</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2359,8 +2220,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/rectangle-vertical.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2369,29 +2230,27 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>rectangle_vertical_Label</name>
         <text>Rectangle Vert.</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/rectangle-vertical.svg</tooltip>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
       <name>diamond_Group</name>
-      <x>16</x>
+      <x>8</x>
       <y>96</y>
-      <width>120</width>
-      <height>64</height>
+      <width>96</width>
+      <height>66</height>
       <style>3</style>
       <transparent>true</transparent>
       <widget type="symbol" version="2.0.0">
@@ -2399,8 +2258,8 @@ $(pv_value)</tooltip>
         <symbols>
           <symbol>../symbols/diamond.svg</symbol>
         </symbols>
-        <x>48</x>
-        <y>4</y>
+        <x>36</x>
+        <y>2</y>
         <width>24</width>
         <height>24</height>
         <tooltip>$(pv_name)
@@ -2409,23 +2268,20 @@ $(pv_value)</tooltip>
       <widget type="label" version="2.0.0">
         <name>diamond_Label</name>
         <text>Diamond</text>
-        <x>0</x>
-        <y>32</y>
-        <width>120</width>
-        <height>32</height>
+        <y>26</y>
+        <width>96</width>
+        <height>40</height>
         <font>
-          <font family="Cantarell" style="BOLD" size="10.0">
+          <font family="Cantarell" style="BOLD" size="12.0">
           </font>
         </font>
         <foreground_color>
-          <color red="15" green="23" blue="42"></color>
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <horizontal_alignment>1</horizontal_alignment>
-        <vertical_alignment>0</vertical_alignment>
-        <wrap_words>true</wrap_words>
         <tooltip>techui-support/symbols/diamond.svg</tooltip>
       </widget>
     </widget>
-
   </widget>
 </display>
