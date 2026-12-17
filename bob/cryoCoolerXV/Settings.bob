@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-11 13:44:08 by ryi58813-->
+<!--Saved on 2026-12-16 15:11:16 by ryi58813-->
 <display version="2.0.0">
   <name>Settings</name>
   <x>5</x>
+  <y use_class="true">0</y>
   <width>1274</width>
   <height>910</height>
   <background_color use_class="true">
-    <color red="245" green="247" blue="250" />
+    <color red="245" green="247" blue="250">
+    </color>
   </background_color>
   <grid_step_x>5</grid_step_x>
   <grid_step_y>5</grid_step_y>
-  <y use_class="true">0</y>
   <widget type="group" version="3.0.0">
     <name>Alarm Settings</name>
     <class>LINE_BOX</class>
@@ -20,13 +21,16 @@
     <height>285</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="textupdate" version="2.0.0">
@@ -36,20 +40,24 @@
       <y>9</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="group" version="3.0.0">
@@ -61,13 +69,16 @@
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -96,13 +107,16 @@
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -123,13 +137,16 @@
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -138,7 +155,8 @@
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -151,13 +169,16 @@
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -186,13 +207,16 @@
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -213,13 +237,16 @@
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -228,7 +255,8 @@
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -246,13 +274,16 @@ Pump Speed Limit</text>
       <width>114</width>
       <height>163</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0" />
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255" />
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -266,20 +297,24 @@ Pump Speed Limit</text>
       <y>65</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -289,20 +324,24 @@ Pump Speed Limit</text>
       <y>121</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="group" version="3.0.0">
@@ -314,13 +353,16 @@ Pump Speed Limit</text>
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -349,13 +391,16 @@ Pump Speed Limit</text>
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -376,13 +421,16 @@ Pump Speed Limit</text>
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -391,7 +439,8 @@ Pump Speed Limit</text>
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -403,13 +452,16 @@ Pump Speed Limit</text>
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -438,13 +490,16 @@ Pump Speed Limit</text>
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -465,13 +520,16 @@ Pump Speed Limit</text>
         <y>29</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -480,7 +538,8 @@ Pump Speed Limit</text>
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
       <widget type="textupdate" version="2.0.0">
@@ -490,20 +549,24 @@ Pump Speed Limit</text>
         <y>4</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250" />
+          <color red="245" green="247" blue="250">
+          </color>
         </background_color>
         <precision>1</precision>
         <show_units>false</show_units>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225" />
+          <color red="203" green="213" blue="225">
+          </color>
         </border_color>
       </widget>
       <widget type="label" version="2.0.0">
@@ -513,13 +576,16 @@ Pump Speed Limit</text>
         <width>114</width>
         <height>22</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
@@ -537,13 +603,16 @@ Pump Speed Limit</text>
     <height>285</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -555,13 +624,16 @@ Pump Speed Limit</text>
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -590,13 +662,16 @@ Pump Speed Limit</text>
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -617,13 +692,16 @@ Pump Speed Limit</text>
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -632,7 +710,8 @@ Pump Speed Limit</text>
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -645,13 +724,16 @@ Pump Speed Limit</text>
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -680,13 +762,16 @@ Pump Speed Limit</text>
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -707,13 +792,16 @@ Pump Speed Limit</text>
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -722,7 +810,8 @@ Pump Speed Limit</text>
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -741,13 +830,16 @@ Stop Fill (%)</text>
       <width>114</width>
       <height>168</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0" />
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255" />
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -761,20 +853,24 @@ Stop Fill (%)</text>
       <y>65</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -784,20 +880,24 @@ Stop Fill (%)</text>
       <y>121</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="group" version="3.0.0">
@@ -809,13 +909,16 @@ Stop Fill (%)</text>
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="action_button" version="3.0.0">
@@ -833,13 +936,16 @@ Stop Fill (%)</text>
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -862,16 +968,20 @@ Stop Fill (%)</text>
         <numBits>1</numBits>
         <square>true</square>
         <off_color use_class="true">
-          <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+          <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+          </color>
         </off_color>
         <on_color use_class="true">
-          <color name="Write_Background" red="128" green="255" blue="255" />
+          <color name="Write_Background" red="128" green="255" blue="255">
+          </color>
         </on_color>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
       </widget>
     </widget>
@@ -883,13 +993,16 @@ Stop Fill (%)</text>
       <height>111</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="label" version="2.0.0">
@@ -903,13 +1016,16 @@ PID Fill Mode</text>
         <width>119</width>
         <height>106</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
@@ -924,13 +1040,16 @@ PID Fill Mode</text>
         <height>111</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="group" version="3.0.0">
@@ -941,13 +1060,16 @@ PID Fill Mode</text>
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <widget type="byte_monitor" version="2.0.0">
@@ -959,16 +1081,20 @@ PID Fill Mode</text>
             <numBits>1</numBits>
             <square>true</square>
             <off_color use_class="true">
-              <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+              <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+              </color>
             </off_color>
             <on_color use_class="true">
-              <color name="Write_Background" red="128" green="255" blue="255" />
+              <color name="Write_Background" red="128" green="255" blue="255">
+              </color>
             </on_color>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
           </widget>
           <widget type="action_button" version="3.0.0">
@@ -986,13 +1112,16 @@ PID Fill Mode</text>
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1014,13 +1143,16 @@ PID Fill Mode</text>
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -1049,13 +1181,16 @@ PID Fill Mode</text>
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1076,13 +1211,16 @@ PID Fill Mode</text>
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -1091,7 +1229,8 @@ PID Fill Mode</text>
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -1102,20 +1241,24 @@ PID Fill Mode</text>
           <y>5</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -1130,13 +1273,16 @@ PID Fill Mode</text>
     <height>735</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -1148,13 +1294,16 @@ PID Fill Mode</text>
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -1183,13 +1332,16 @@ PID Fill Mode</text>
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
       </widget>
       <widget type="byte_monitor" version="2.0.0">
@@ -1201,16 +1353,20 @@ PID Fill Mode</text>
         <numBits>1</numBits>
         <square>true</square>
         <off_color use_class="true">
-          <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+          <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+          </color>
         </off_color>
         <on_color use_class="true">
-          <color name="Write_Background" red="128" green="255" blue="255" />
+          <color name="Write_Background" red="128" green="255" blue="255">
+          </color>
         </on_color>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
       </widget>
     </widget>
@@ -1244,13 +1400,16 @@ Buffer PID Interval
       <width>117</width>
       <height>449</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0" />
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255" />
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -1264,20 +1423,24 @@ Buffer PID Interval
       <y>10</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -1287,20 +1450,24 @@ Buffer PID Interval
       <y>67</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -1310,20 +1477,24 @@ Buffer PID Interval
       <y>123</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -1333,20 +1504,24 @@ Buffer PID Interval
       <y>179</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -1356,20 +1531,24 @@ Buffer PID Interval
       <y>235</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="group" version="3.0.0">
@@ -1381,13 +1560,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -1416,13 +1598,16 @@ Buffer PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1443,13 +1628,16 @@ Buffer PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -1458,7 +1646,8 @@ Buffer PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -1471,13 +1660,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -1487,13 +1679,16 @@ Buffer PID Interval
         <height>55</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <rules>
@@ -1522,13 +1717,16 @@ Buffer PID Interval
           <y>5</y>
           <height>45</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="37" green="99" blue="235" />
+            <color red="37" green="99" blue="235">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="241" green="245" blue="249" />
+            <color red="241" green="245" blue="249">
+            </color>
           </background_color>
           <rules>
             <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1549,13 +1747,16 @@ Buffer PID Interval
           <y>30</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="14.0" />
+            <font family="Cantarell" style="REGULAR" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="229" green="235" blue="255" />
+            <color red="229" green="235" blue="255">
+            </color>
           </background_color>
           <precision use_class="true">-1</precision>
           <show_units use_class="true">true</show_units>
@@ -1564,7 +1765,8 @@ Buffer PID Interval
           <enabled use_class="true">true</enabled>
           <border_width use_class="true">1</border_width>
           <border_color use_class="true">
-            <color red="184" green="195" blue="223" />
+            <color red="184" green="195" blue="223">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -1575,20 +1777,24 @@ Buffer PID Interval
         <y>5</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250" />
+          <color red="245" green="247" blue="250">
+          </color>
         </background_color>
         <precision>0</precision>
         <show_units>false</show_units>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225" />
+          <color red="203" green="213" blue="225">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -1601,13 +1807,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -1617,13 +1826,16 @@ Buffer PID Interval
         <height>55</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <rules>
@@ -1652,13 +1864,16 @@ Buffer PID Interval
           <y>5</y>
           <height>45</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="37" green="99" blue="235" />
+            <color red="37" green="99" blue="235">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="241" green="245" blue="249" />
+            <color red="241" green="245" blue="249">
+            </color>
           </background_color>
           <rules>
             <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1679,13 +1894,16 @@ Buffer PID Interval
           <y>30</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="14.0" />
+            <font family="Cantarell" style="REGULAR" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="229" green="235" blue="255" />
+            <color red="229" green="235" blue="255">
+            </color>
           </background_color>
           <precision use_class="true">-1</precision>
           <show_units use_class="true">true</show_units>
@@ -1694,7 +1912,8 @@ Buffer PID Interval
           <enabled use_class="true">true</enabled>
           <border_width use_class="true">1</border_width>
           <border_color use_class="true">
-            <color red="184" green="195" blue="223" />
+            <color red="184" green="195" blue="223">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -1705,20 +1924,24 @@ Buffer PID Interval
         <y>5</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250" />
+          <color red="245" green="247" blue="250">
+          </color>
         </background_color>
         <precision>0</precision>
         <show_units>false</show_units>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225" />
+          <color red="203" green="213" blue="225">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -1731,13 +1954,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -1747,13 +1973,16 @@ Buffer PID Interval
         <height>55</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <rules>
@@ -1782,13 +2011,16 @@ Buffer PID Interval
           <y>5</y>
           <height>45</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="37" green="99" blue="235" />
+            <color red="37" green="99" blue="235">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="241" green="245" blue="249" />
+            <color red="241" green="245" blue="249">
+            </color>
           </background_color>
           <rules>
             <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1809,13 +2041,16 @@ Buffer PID Interval
           <y>30</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="14.0" />
+            <font family="Cantarell" style="REGULAR" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="229" green="235" blue="255" />
+            <color red="229" green="235" blue="255">
+            </color>
           </background_color>
           <precision use_class="true">-1</precision>
           <show_units use_class="true">true</show_units>
@@ -1824,7 +2059,8 @@ Buffer PID Interval
           <enabled use_class="true">true</enabled>
           <border_width use_class="true">1</border_width>
           <border_color use_class="true">
-            <color red="184" green="195" blue="223" />
+            <color red="184" green="195" blue="223">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -1835,20 +2071,24 @@ Buffer PID Interval
         <y>5</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250" />
+          <color red="245" green="247" blue="250">
+          </color>
         </background_color>
         <precision>0</precision>
         <show_units>false</show_units>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225" />
+          <color red="203" green="213" blue="225">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -1861,13 +2101,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -1896,13 +2139,16 @@ Buffer PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -1923,13 +2169,16 @@ Buffer PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -1938,7 +2187,8 @@ Buffer PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -1951,13 +2201,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -1986,13 +2239,16 @@ Buffer PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2013,13 +2269,16 @@ Buffer PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -2028,7 +2287,8 @@ Buffer PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -2041,13 +2301,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -2076,13 +2339,16 @@ Buffer PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2103,13 +2369,16 @@ Buffer PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -2118,7 +2387,8 @@ Buffer PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -2131,13 +2401,16 @@ Buffer PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -2166,13 +2439,16 @@ Buffer PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2193,13 +2469,16 @@ Buffer PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -2208,7 +2487,8 @@ Buffer PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -2221,13 +2501,16 @@ Buffer PID Interval
       <height>223</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -2238,13 +2521,16 @@ Buffer PID Interval
         <height>223</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="group" version="3.0.0">
@@ -2255,13 +2541,16 @@ Buffer PID Interval
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -2290,13 +2579,16 @@ Buffer PID Interval
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2317,13 +2609,16 @@ Buffer PID Interval
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -2332,7 +2627,8 @@ Buffer PID Interval
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -2343,20 +2639,24 @@ Buffer PID Interval
           <y>173</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="group" version="3.0.0">
@@ -2367,13 +2667,16 @@ Buffer PID Interval
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -2402,13 +2705,16 @@ Buffer PID Interval
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2429,13 +2735,16 @@ Buffer PID Interval
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -2444,7 +2753,8 @@ Buffer PID Interval
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -2455,20 +2765,24 @@ Buffer PID Interval
           <y>117</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="group" version="3.0.0">
@@ -2479,13 +2793,16 @@ Buffer PID Interval
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -2514,13 +2831,16 @@ Buffer PID Interval
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2541,13 +2861,16 @@ Buffer PID Interval
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -2556,7 +2879,8 @@ Buffer PID Interval
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -2567,20 +2891,24 @@ Buffer PID Interval
           <y>61</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="group" version="3.0.0">
@@ -2590,13 +2918,16 @@ Buffer PID Interval
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -2625,13 +2956,16 @@ Buffer PID Interval
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2652,13 +2986,16 @@ Buffer PID Interval
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -2667,7 +3004,8 @@ Buffer PID Interval
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -2678,20 +3016,24 @@ Buffer PID Interval
           <y>5</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -2714,13 +3056,16 @@ V4 PID Interval
       <width>117</width>
       <height>224</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0" />
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255" />
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -2736,19 +3081,22 @@ V4 PID Interval
     <width>78</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Run Settings</name>
@@ -2759,13 +3107,16 @@ V4 PID Interval
     <height>400</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -2777,13 +3128,16 @@ V4 PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -2812,13 +3166,16 @@ V4 PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2839,13 +3196,16 @@ V4 PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -2854,7 +3214,8 @@ V4 PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -2867,13 +3228,16 @@ V4 PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -2902,13 +3266,16 @@ V4 PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -2929,13 +3296,16 @@ V4 PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -2944,7 +3314,8 @@ V4 PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -2957,13 +3328,16 @@ V4 PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -2992,13 +3366,16 @@ V4 PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3019,13 +3396,16 @@ V4 PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -3034,7 +3414,8 @@ V4 PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -3047,13 +3428,16 @@ V4 PID Interval
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <rules>
@@ -3082,13 +3466,16 @@ V4 PID Interval
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="37" green="99" blue="235" />
+          <color red="37" green="99" blue="235">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="241" green="245" blue="249" />
+          <color red="241" green="245" blue="249">
+          </color>
         </background_color>
         <rules>
           <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3109,13 +3496,16 @@ V4 PID Interval
         <y>30</y>
         <width>120</width>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -3124,7 +3514,8 @@ V4 PID Interval
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
     </widget>
@@ -3135,20 +3526,24 @@ V4 PID Interval
       <y>179</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -3158,20 +3553,24 @@ V4 PID Interval
       <y>123</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -3181,20 +3580,24 @@ V4 PID Interval
       <y>67</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="textupdate" version="2.0.0">
@@ -3204,20 +3607,24 @@ V4 PID Interval
       <y>10</y>
       <width>120</width>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0" />
+        <font family="Cantarell" style="BOLD" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="245" green="247" blue="250" />
+        <color red="245" green="247" blue="250">
+        </color>
       </background_color>
       <precision>0</precision>
       <show_units>false</show_units>
       <horizontal_alignment use_class="true">1</horizontal_alignment>
       <vertical_alignment use_class="true">1</vertical_alignment>
       <border_color use_class="true">
-        <color red="203" green="213" blue="225" />
+        <color red="203" green="213" blue="225">
+        </color>
       </border_color>
     </widget>
     <widget type="label" version="2.0.0">
@@ -3237,13 +3644,16 @@ EGH Target (C)</text>
       <width>114</width>
       <height>220</height>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="14.0" />
+        <font family="Cantarell" style="REGULAR" size="14.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color name="Background" red="255" green="255" blue="255" />
+        <color name="Background" red="255" green="255" blue="255">
+        </color>
       </background_color>
       <horizontal_alignment use_class="true">0</horizontal_alignment>
       <vertical_alignment use_class="true">0</vertical_alignment>
@@ -3258,13 +3668,16 @@ EGH Target (C)</text>
       <height>167</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="label" version="2.0.0">
@@ -3280,13 +3693,16 @@ Buffer TopUp Hr
         <width>114</width>
         <height>167</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
@@ -3301,13 +3717,16 @@ Buffer TopUp Hr
         <height>167</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="group" version="3.0.0">
@@ -3318,13 +3737,16 @@ Buffer TopUp Hr
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -3353,13 +3775,16 @@ Buffer TopUp Hr
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3380,13 +3805,16 @@ Buffer TopUp Hr
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -3395,7 +3823,8 @@ Buffer TopUp Hr
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -3406,20 +3835,24 @@ Buffer TopUp Hr
           <y>117</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="group" version="3.0.0">
@@ -3430,13 +3863,16 @@ Buffer TopUp Hr
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -3465,13 +3901,16 @@ Buffer TopUp Hr
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3492,13 +3931,16 @@ Buffer TopUp Hr
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -3507,7 +3949,8 @@ Buffer TopUp Hr
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -3518,20 +3961,24 @@ Buffer TopUp Hr
           <y>61</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="group" version="3.0.0">
@@ -3541,13 +3988,16 @@ Buffer TopUp Hr
           <height>55</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <rules>
@@ -3576,13 +4026,16 @@ Buffer TopUp Hr
             <y>5</y>
             <height>45</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="37" green="99" blue="235" />
+              <color red="37" green="99" blue="235">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="241" green="245" blue="249" />
+              <color red="241" green="245" blue="249">
+              </color>
             </background_color>
             <rules>
               <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -3603,13 +4056,16 @@ Buffer TopUp Hr
             <y>30</y>
             <width>120</width>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -3618,7 +4074,8 @@ Buffer TopUp Hr
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -3629,37 +4086,28 @@ Buffer TopUp Hr
           <y>5</y>
           <width>120</width>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <precision>0</precision>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
       </widget>
     </widget>
-  </widget>
-  <widget type="polyline" version="2.0.0">
-    <name>EDM activeLineClass</name>
-    <x>195</x>
-    <y>6</y>
-    <width>1</width>
-    <height>450</height>
-    <line_width>1</line_width>
-    <line_color>
-      <color name="Black" red="0" green="0" blue="0">
-      </color>
-    </line_color>
-    <arrow_length>15</arrow_length>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -3669,19 +4117,22 @@ Buffer TopUp Hr
     <width>49</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Logging</name>
@@ -3692,13 +4143,16 @@ Buffer TopUp Hr
     <height>126</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -3710,13 +4164,16 @@ Buffer TopUp Hr
       <height>55</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="combo" version="2.0.0">
@@ -3726,13 +4183,16 @@ Buffer TopUp Hr
         <y>5</y>
         <height>45</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <border_alarm_sensitive>false</border_alarm_sensitive>
       </widget>
@@ -3744,19 +4204,22 @@ Buffer TopUp Hr
         <width>206</width>
         <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
@@ -3768,13 +4231,16 @@ Buffer TopUp Hr
       <height>24</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="textentry" version="3.0.0">
@@ -3784,13 +4250,16 @@ Buffer TopUp Hr
         <y>5</y>
         <height>14</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="229" green="235" blue="255" />
+          <color red="229" green="235" blue="255">
+          </color>
         </background_color>
         <precision use_class="true">-1</precision>
         <show_units use_class="true">true</show_units>
@@ -3799,7 +4268,8 @@ Buffer TopUp Hr
         <enabled use_class="true">true</enabled>
         <border_width use_class="true">1</border_width>
         <border_color use_class="true">
-          <color red="184" green="195" blue="223" />
+          <color red="184" green="195" blue="223">
+          </color>
         </border_color>
       </widget>
       <widget type="label" version="2.0.0">
@@ -3810,19 +4280,22 @@ Buffer TopUp Hr
         <width>79</width>
         <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
@@ -3834,13 +4307,16 @@ Buffer TopUp Hr
       <height>24</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="textupdate" version="2.0.0">
@@ -3851,19 +4327,23 @@ Buffer TopUp Hr
         <width>234</width>
         <height>14</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250" />
+          <color red="245" green="247" blue="250">
+          </color>
         </background_color>
         <show_units>false</show_units>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225" />
+          <color red="203" green="213" blue="225">
+          </color>
         </border_color>
       </widget>
       <widget type="label" version="2.0.0">
@@ -3874,19 +4354,22 @@ Buffer TopUp Hr
         <width>97</width>
         <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
     </widget>
   </widget>
@@ -3898,13 +4381,16 @@ Buffer TopUp Hr
     <width>150</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
@@ -3920,13 +4406,16 @@ Buffer TopUp Hr
     <height>91</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -3938,13 +4427,16 @@ Buffer TopUp Hr
       <height>24</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="label" version="2.0.0">
@@ -3955,19 +4447,22 @@ Buffer TopUp Hr
         <width>29</width>
         <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
       <widget type="group" version="3.0.0">
         <name>EDM Group 15</name>
@@ -3977,13 +4472,16 @@ Buffer TopUp Hr
         <height>24</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="textupdate" version="2.0.0">
@@ -3994,19 +4492,23 @@ Buffer TopUp Hr
           <width>28</width>
           <height>14</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="textupdate" version="2.0.0">
@@ -4017,19 +4519,23 @@ Buffer TopUp Hr
           <width>28</width>
           <height>14</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="textupdate" version="2.0.0">
@@ -4040,19 +4546,23 @@ Buffer TopUp Hr
           <width>50</width>
           <height>14</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -4066,13 +4576,16 @@ Buffer TopUp Hr
       <height>25</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="textupdate" version="2.0.0">
@@ -4083,19 +4596,23 @@ Buffer TopUp Hr
         <width>28</width>
         <height>14</height>
         <font use_class="true">
-          <font family="Cantarell" style="BOLD" size="14.0" />
+          <font family="Cantarell" style="BOLD" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="245" green="247" blue="250" />
+          <color red="245" green="247" blue="250">
+          </color>
         </background_color>
         <show_units>false</show_units>
         <horizontal_alignment use_class="true">1</horizontal_alignment>
         <vertical_alignment use_class="true">1</vertical_alignment>
         <border_color use_class="true">
-          <color red="203" green="213" blue="225" />
+          <color red="203" green="213" blue="225">
+          </color>
         </border_color>
       </widget>
       <widget type="label" version="2.0.0">
@@ -4106,19 +4623,22 @@ Buffer TopUp Hr
         <width>57</width>
         <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
     </widget>
     <widget type="group" version="3.0.0">
@@ -4130,13 +4650,16 @@ Buffer TopUp Hr
       <height>24</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -4147,13 +4670,16 @@ Buffer TopUp Hr
         <height>24</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="textupdate" version="2.0.0">
@@ -4164,19 +4690,23 @@ Buffer TopUp Hr
           <width>28</width>
           <height>14</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="textupdate" version="2.0.0">
@@ -4187,19 +4717,23 @@ Buffer TopUp Hr
           <width>28</width>
           <height>14</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
         <widget type="textupdate" version="2.0.0">
@@ -4210,19 +4744,23 @@ Buffer TopUp Hr
           <width>28</width>
           <height>14</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="245" green="247" blue="250" />
+            <color red="245" green="247" blue="250">
+            </color>
           </background_color>
           <show_units>false</show_units>
           <horizontal_alignment use_class="true">1</horizontal_alignment>
           <vertical_alignment use_class="true">1</vertical_alignment>
           <border_color use_class="true">
-            <color red="203" green="213" blue="225" />
+            <color red="203" green="213" blue="225">
+            </color>
           </border_color>
         </widget>
       </widget>
@@ -4234,19 +4772,22 @@ Buffer TopUp Hr
         <width>30</width>
         <height>18</height>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="14.0" />
+          <font family="Cantarell" style="REGULAR" size="14.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color name="Background" red="255" green="255" blue="255" />
+          <color name="Background" red="255" green="255" blue="255">
+          </color>
         </background_color>
         <horizontal_alignment use_class="true">0</horizontal_alignment>
         <vertical_alignment use_class="true">0</vertical_alignment>
         <rotation_step use_class="true">0</rotation_step>
-        <wrap_words use_class="true">true</wrap_words>
         <auto_size>true</auto_size>
+        <wrap_words use_class="true">true</wrap_words>
       </widget>
     </widget>
   </widget>
@@ -4258,19 +4799,22 @@ Buffer TopUp Hr
     <width>76</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -4280,19 +4824,22 @@ Buffer TopUp Hr
     <width>115</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -4302,19 +4849,22 @@ Buffer TopUp Hr
     <width>90</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -4324,19 +4874,22 @@ Buffer TopUp Hr
     <width>59</width>
     <height>18</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>
     <rotation_step use_class="true">0</rotation_step>
-    <wrap_words use_class="true">true</wrap_words>
     <auto_size>true</auto_size>
+    <wrap_words use_class="true">true</wrap_words>
   </widget>
   <widget type="group" version="3.0.0">
     <name>Password</name>
@@ -4347,13 +4900,16 @@ Buffer TopUp Hr
     <height>121</height>
     <style use_class="true">2</style>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="16.0" />
+      <font family="Cantarell" style="REGULAR" size="16.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="246" green="247" blue="249" />
+      <color red="246" green="247" blue="249">
+      </color>
     </background_color>
     <transparent>true</transparent>
     <widget type="group" version="3.0.0">
@@ -4365,13 +4921,16 @@ Buffer TopUp Hr
       <height>112</height>
       <style use_class="true">3</style>
       <font use_class="true">
-        <font family="Cantarell" style="REGULAR" size="16.0" />
+        <font family="Cantarell" style="REGULAR" size="16.0">
+        </font>
       </font>
       <foreground_color use_class="true">
-        <color red="15" green="23" blue="42" />
+        <color red="15" green="23" blue="42">
+        </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="246" green="247" blue="249" />
+        <color red="246" green="247" blue="249">
+        </color>
       </background_color>
       <transparent>true</transparent>
       <widget type="group" version="3.0.0">
@@ -4381,13 +4940,16 @@ Buffer TopUp Hr
         <height>55</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="action_button" version="3.0.0">
@@ -4405,13 +4967,16 @@ Buffer TopUp Hr
           <y>5</y>
           <height>45</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="37" green="99" blue="235" />
+            <color red="37" green="99" blue="235">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="241" green="245" blue="249" />
+            <color red="241" green="245" blue="249">
+            </color>
           </background_color>
           <rules>
             <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -4433,13 +4998,16 @@ Buffer TopUp Hr
           <height>26</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <widget type="label" version="2.0.0">
@@ -4450,19 +5018,22 @@ Buffer TopUp Hr
             <width>95</width>
             <height>18</height>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color name="Background" red="255" green="255" blue="255" />
+              <color name="Background" red="255" green="255" blue="255">
+              </color>
             </background_color>
             <horizontal_alignment use_class="true">0</horizontal_alignment>
             <vertical_alignment use_class="true">0</vertical_alignment>
             <rotation_step use_class="true">0</rotation_step>
-            <wrap_words use_class="true">true</wrap_words>
             <auto_size>true</auto_size>
+            <wrap_words use_class="true">true</wrap_words>
           </widget>
           <widget type="textentry" version="3.0.0">
             <name>EDM activeXTextDspClass</name>
@@ -4472,13 +5043,16 @@ Buffer TopUp Hr
             <width>101</width>
             <height>16</height>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="229" green="235" blue="255" />
+              <color red="229" green="235" blue="255">
+              </color>
             </background_color>
             <precision use_class="true">-1</precision>
             <show_units use_class="true">true</show_units>
@@ -4487,7 +5061,8 @@ Buffer TopUp Hr
             <enabled use_class="true">true</enabled>
             <border_width use_class="true">1</border_width>
             <border_color use_class="true">
-              <color red="184" green="195" blue="223" />
+              <color red="184" green="195" blue="223">
+              </color>
             </border_color>
           </widget>
         </widget>
@@ -4499,13 +5074,16 @@ Buffer TopUp Hr
           <height>26</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <widget type="textupdate" version="2.0.0">
@@ -4516,20 +5094,24 @@ Buffer TopUp Hr
             <width>101</width>
             <height>16</height>
             <font use_class="true">
-              <font family="Cantarell" style="BOLD" size="14.0" />
+              <font family="Cantarell" style="BOLD" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color red="245" green="247" blue="250" />
+              <color red="245" green="247" blue="250">
+              </color>
             </background_color>
             <precision>0</precision>
             <show_units>false</show_units>
             <horizontal_alignment use_class="true">1</horizontal_alignment>
             <vertical_alignment use_class="true">1</vertical_alignment>
             <border_color use_class="true">
-              <color red="203" green="213" blue="225" />
+              <color red="203" green="213" blue="225">
+              </color>
             </border_color>
           </widget>
           <widget type="label" version="2.0.0">
@@ -4540,19 +5122,22 @@ Buffer TopUp Hr
             <width>109</width>
             <height>18</height>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color name="Background" red="255" green="255" blue="255" />
+              <color name="Background" red="255" green="255" blue="255">
+              </color>
             </background_color>
             <horizontal_alignment use_class="true">0</horizontal_alignment>
             <vertical_alignment use_class="true">0</vertical_alignment>
             <rotation_step use_class="true">0</rotation_step>
-            <wrap_words use_class="true">true</wrap_words>
             <auto_size>true</auto_size>
+            <wrap_words use_class="true">true</wrap_words>
           </widget>
         </widget>
       </widget>
@@ -4564,13 +5149,16 @@ Buffer TopUp Hr
         <height>56</height>
         <style use_class="true">3</style>
         <font use_class="true">
-          <font family="Cantarell" style="REGULAR" size="16.0" />
+          <font family="Cantarell" style="REGULAR" size="16.0">
+          </font>
         </font>
         <foreground_color use_class="true">
-          <color red="15" green="23" blue="42" />
+          <color red="15" green="23" blue="42">
+          </color>
         </foreground_color>
         <background_color use_class="true">
-          <color red="246" green="247" blue="249" />
+          <color red="246" green="247" blue="249">
+          </color>
         </background_color>
         <transparent>true</transparent>
         <widget type="action_button" version="3.0.0">
@@ -4588,13 +5176,16 @@ Buffer TopUp Hr
           <y>6</y>
           <height>45</height>
           <font use_class="true">
-            <font family="Cantarell" style="BOLD" size="14.0" />
+            <font family="Cantarell" style="BOLD" size="14.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="37" green="99" blue="235" />
+            <color red="37" green="99" blue="235">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="241" green="245" blue="249" />
+            <color red="241" green="245" blue="249">
+            </color>
           </background_color>
           <rules>
             <rule name="EDM visibility" prop_id="visible" out_exp="false">
@@ -4615,13 +5206,16 @@ Buffer TopUp Hr
           <height>24</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <widget type="byte_monitor" version="2.0.0">
@@ -4634,16 +5228,20 @@ Buffer TopUp Hr
             <numBits>1</numBits>
             <square>true</square>
             <off_color use_class="true">
-              <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+              <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+              </color>
             </off_color>
             <on_color use_class="true">
-              <color name="Write_Background" red="128" green="255" blue="255" />
+              <color name="Write_Background" red="128" green="255" blue="255">
+              </color>
             </on_color>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
           </widget>
           <widget type="label" version="2.0.0">
@@ -4654,19 +5252,22 @@ Buffer TopUp Hr
             <width>63</width>
             <height>18</height>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color name="Background" red="255" green="255" blue="255" />
+              <color name="Background" red="255" green="255" blue="255">
+              </color>
             </background_color>
             <horizontal_alignment use_class="true">0</horizontal_alignment>
             <vertical_alignment use_class="true">0</vertical_alignment>
             <rotation_step use_class="true">0</rotation_step>
-            <wrap_words use_class="true">true</wrap_words>
             <auto_size>true</auto_size>
+            <wrap_words use_class="true">true</wrap_words>
           </widget>
         </widget>
         <widget type="group" version="3.0.0">
@@ -4677,13 +5278,16 @@ Buffer TopUp Hr
           <height>24</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <widget type="byte_monitor" version="2.0.0">
@@ -4696,16 +5300,20 @@ Buffer TopUp Hr
             <numBits>1</numBits>
             <square>true</square>
             <off_color use_class="true">
-              <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+              <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+              </color>
             </off_color>
             <on_color use_class="true">
-              <color name="Write_Background" red="128" green="255" blue="255" />
+              <color name="Write_Background" red="128" green="255" blue="255">
+              </color>
             </on_color>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
           </widget>
           <widget type="label" version="2.0.0">
@@ -4716,19 +5324,22 @@ Buffer TopUp Hr
             <width>63</width>
             <height>18</height>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color name="Background" red="255" green="255" blue="255" />
+              <color name="Background" red="255" green="255" blue="255">
+              </color>
             </background_color>
             <horizontal_alignment use_class="true">0</horizontal_alignment>
             <vertical_alignment use_class="true">0</vertical_alignment>
             <rotation_step use_class="true">0</rotation_step>
-            <wrap_words use_class="true">true</wrap_words>
             <auto_size>true</auto_size>
+            <wrap_words use_class="true">true</wrap_words>
           </widget>
         </widget>
         <widget type="group" version="3.0.0">
@@ -4739,13 +5350,16 @@ Buffer TopUp Hr
           <height>24</height>
           <style use_class="true">3</style>
           <font use_class="true">
-            <font family="Cantarell" style="REGULAR" size="16.0" />
+            <font family="Cantarell" style="REGULAR" size="16.0">
+            </font>
           </font>
           <foreground_color use_class="true">
-            <color red="15" green="23" blue="42" />
+            <color red="15" green="23" blue="42">
+            </color>
           </foreground_color>
           <background_color use_class="true">
-            <color red="246" green="247" blue="249" />
+            <color red="246" green="247" blue="249">
+            </color>
           </background_color>
           <transparent>true</transparent>
           <widget type="byte_monitor" version="2.0.0">
@@ -4758,16 +5372,20 @@ Buffer TopUp Hr
             <numBits>1</numBits>
             <square>true</square>
             <off_color use_class="true">
-              <color name="Transparent" red="255" green="255" blue="255" alpha="0" />
+              <color name="Transparent" red="255" green="255" blue="255" alpha="0">
+              </color>
             </off_color>
             <on_color use_class="true">
-              <color name="Write_Background" red="128" green="255" blue="255" />
+              <color name="Write_Background" red="128" green="255" blue="255">
+              </color>
             </on_color>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
           </widget>
           <widget type="label" version="2.0.0">
@@ -4778,19 +5396,22 @@ Buffer TopUp Hr
             <width>63</width>
             <height>18</height>
             <font use_class="true">
-              <font family="Cantarell" style="REGULAR" size="14.0" />
+              <font family="Cantarell" style="REGULAR" size="14.0">
+              </font>
             </font>
             <foreground_color use_class="true">
-              <color red="15" green="23" blue="42" />
+              <color red="15" green="23" blue="42">
+              </color>
             </foreground_color>
             <background_color use_class="true">
-              <color name="Background" red="255" green="255" blue="255" />
+              <color name="Background" red="255" green="255" blue="255">
+              </color>
             </background_color>
             <horizontal_alignment use_class="true">0</horizontal_alignment>
             <vertical_alignment use_class="true">0</vertical_alignment>
             <rotation_step use_class="true">0</rotation_step>
-            <wrap_words use_class="true">true</wrap_words>
             <auto_size>true</auto_size>
+            <wrap_words use_class="true">true</wrap_words>
           </widget>
         </widget>
       </widget>
@@ -4804,13 +5425,16 @@ Buffer TopUp Hr
     <width>1128</width>
     <height>30</height>
     <font use_class="true">
-      <font family="Cantarell" style="REGULAR" size="14.0" />
+      <font family="Cantarell" style="REGULAR" size="14.0">
+      </font>
     </font>
     <foreground_color use_class="true">
-      <color red="15" green="23" blue="42" />
+      <color red="15" green="23" blue="42">
+      </color>
     </foreground_color>
     <background_color use_class="true">
-      <color name="Background" red="255" green="255" blue="255" />
+      <color name="Background" red="255" green="255" blue="255">
+      </color>
     </background_color>
     <horizontal_alignment use_class="true">0</horizontal_alignment>
     <vertical_alignment use_class="true">0</vertical_alignment>

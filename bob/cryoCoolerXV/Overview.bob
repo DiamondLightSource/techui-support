@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--Saved on 2026-12-14 16:22:12 by ryi58813-->
+<!--Saved on 2026-12-16 15:10:24 by ryi58813-->
 <display version="2.0.0">
   <name>Overview</name>
   <x>236</x>
@@ -35,8 +35,8 @@
   <widget type="rectangle" version="2.0.0">
     <name>EDM activeRectangleClass</name>
     <class>LINE_BOX</class>
-    <x>125</x>
-    <y>148</y>
+    <x>133</x>
+    <y>142</y>
     <width>1078</width>
     <height>485</height>
     <line_width>1</line_width>
@@ -73,8 +73,8 @@
   <widget type="group" version="3.0.0">
     <name>EDM Group 0</name>
     <class>NO_BOX</class>
-    <x>338</x>
-    <y>220</y>
+    <x>343</x>
+    <y>212</y>
     <width>817</width>
     <height>294</height>
     <style use_class="true">3</style>
@@ -109,8 +109,8 @@
         <symbol>svgs/Valve_open.svg</symbol>
         <symbol>svgs/Valve_error.svg</symbol>
       </symbols>
-      <x>759</x>
-      <y>219</y>
+      <x>720</x>
+      <y>180</y>
       <width>50</width>
       <height>50</height>
       <initial_index>2</initial_index>
@@ -694,36 +694,21 @@
   </widget>
   <widget type="progressbar" version="2.0.0">
     <name>EDM activeBarClass</name>
-    <class>LINE_BOX</class>
     <pv_name>$(P)$(R)L2Level_MON</pv_name>
-    <x>544</x>
+    <x>545</x>
     <y>335</y>
     <width>118</width>
     <height>145</height>
-    <fill_color>
-      <color red="76" green="100" blue="171">
+    <fill_color use_class="true">
+      <color red="37" green="99" blue="235">
       </color>
     </fill_color>
+    <background_color use_class="true">
+      <color red="226" green="232" blue="240">
+      </color>
+    </background_color>
     <horizontal>false</horizontal>
     <limits_from_pv>false</limits_from_pv>
-  </widget>
-  <widget type="polyline" version="2.0.0">
-    <name>EDM activeLineClass</name>
-    <class>LINE_BOX</class>
-    <x>306</x>
-    <y>124</y>
-    <width>1</width>
-    <height>1</height>
-    <points>
-      <point x="0.0" y="0.0">
-      </point>
-    </points>
-    <line_width>2</line_width>
-    <line_color>
-      <color name="Black" red="0" green="0" blue="0">
-      </color>
-    </line_color>
-    <arrow_length>15</arrow_length>
   </widget>
   <widget type="polyline" version="2.0.0">
     <name>EDM activeLineClass</name>
@@ -2325,36 +2310,29 @@
       <wrap_words use_class="true">true</wrap_words>
     </widget>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>Heater.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FRBuffer heater</name>
+    <symbols>
+      <symbol>svgs/Heater_off.svg</symbol>
+      <symbol>svgs/Heater_on.svg</symbol>
+    </symbols>
     <x>570</x>
     <y>345</y>
     <width>20</width>
     <height>110</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FRBuffer_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)FRBuffer_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)FRBuffer_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="rectangle" version="2.0.0">
     <name>EDM activeRectangleClass</name>
@@ -2651,38 +2629,33 @@ if (0.0 <= val && val < 0.0) {
     </foreground_color>
     <auto_size>true</auto_size>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR1 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>160</x>
     <y>55</y>
     <width>13</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR1_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)FR1_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)FR1_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="polyline" version="2.0.0">
     <name>EDM activeLineClass</name>
@@ -2704,104 +2677,89 @@ if (0.0 <= val && val < 0.0) {
     </line_color>
     <arrow_length>15</arrow_length>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR2 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>180</x>
     <y>55</y>
     <width>14</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR2_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)FR2_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)FR2_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR4 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>160</x>
     <y>105</y>
     <width>13</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR4_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)FR4_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)FR4_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <class>LINE_BOX</class>
-    <file>HeaterS.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>FR3 heater</name>
+    <symbols>
+      <symbol>svgs/HeaterS_off.svg</symbol>
+      <symbol>svgs/HeaterS_on.svg</symbol>
+      <symbol>svgs/HeaterS_error.svg</symbol>
+    </symbols>
     <x>180</x>
     <y>105</y>
     <width>14</width>
     <height>43</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)FR3_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)FR3_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)FR3_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="label" version="2.0.0">
     <name>EDM activeXTextClass</name>
@@ -3029,73 +2987,69 @@ if (0.0 <= val && val < 0.0) {
       </color>
     </border_color>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>HeaterPower.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>BUFFER heater</name>
+    <symbols>
+      <symbol>svgs/HeaterPower_off.svg</symbol>
+      <symbol>svgs/HeaterPower_on.svg</symbol>
+      <symbol>svgs/HeaterPower_enabled.svg</symbol>
+      <symbol>svgs/HeaterPower_error.svg</symbol>
+    </symbols>
     <x>561</x>
     <y>80</y>
     <width>40</width>
     <height>40</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)BUFFER_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else if (2.0 <= val && val < 3.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 4');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==2">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>3</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)BUFFER_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)BUFFER_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
-  <widget type="embedded" version="2.0.0">
-    <name>EDM activeSymbolClass</name>
-    <file>HeaterPower.bob</file>
+  <widget type="symbol" version="2.0.0">
+    <name>EGH heater</name>
+    <symbols>
+      <symbol>svgs/HeaterPower_off.svg</symbol>
+      <symbol>svgs/HeaterPower_on.svg</symbol>
+      <symbol>svgs/HeaterPower_enabled.svg</symbol>
+      <symbol>svgs/HeaterPower_error.svg</symbol>
+    </symbols>
     <x>97</x>
     <y>80</y>
     <width>40</width>
     <height>40</height>
-    <resize>3</resize>
-    <group_name>EDM Group 0</group_name>
-    <transparent>true</transparent>
-    <scripts>
-      <script file="EmbeddedJs">
-        <text><![CDATA[// pvs[0] = $(P)$(R)EGH_STS
-var PVUtil = org.csstudio.display.builder.runtime.script.PVUtil;
-var val = PVUtil.getDouble(pvs[0]);
-if (0.0 <= val && val < 0.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-} else if (0.0 <= val && val < 1.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 1');
-} else if (1.0 <= val && val < 2.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 2');
-} else if (8.0 <= val && val < 9.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 3');
-} else if (2.0 <= val && val < 3.0) {
-    widget.setPropertyValue('group_name', 'EDM Group 4');
-} else {
-    widget.setPropertyValue('group_name', 'EDM Group 0');
-}
-]]></text>
+    <rules>
+      <rule name="Heater state" prop_id="initial_index" out_exp="false">
+        <exp bool_exp="pv0==1">
+          <value>1</value>
+        </exp>
+        <exp bool_exp="pv0==2">
+          <value>2</value>
+        </exp>
+        <exp bool_exp="pv0==8">
+          <value>3</value>
+        </exp>
+        <exp bool_exp="true">
+          <value>0</value>
+        </exp>
         <pv_name>$(P)$(R)EGH_STS</pv_name>
-      </script>
-    </scripts>
+      </rule>
+    </rules>
     <tooltip>$(P)$(R)EGH_STS</tooltip>
+    <fallback_symbol use_class="true">https://cs-web-symbol.diamond.ac.uk/catalogue/default_symbol.png</fallback_symbol>
   </widget>
   <widget type="embedded" version="2.0.0">
     <name>EDM activeSymbolClass</name>
@@ -6355,6 +6309,7 @@ EXIST</text>
     <transparent>true</transparent>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Engineering Mode</description>
@@ -6369,15 +6324,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6395,6 +6350,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Pause</description>
@@ -6409,15 +6365,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6435,6 +6391,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Resume</description>
@@ -6449,15 +6406,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6497,6 +6454,7 @@ EXIST</text>
     <transparent>true</transparent>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Pump &amp; Flush</description>
@@ -6511,15 +6469,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6537,6 +6495,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Go To Run</description>
@@ -6551,15 +6510,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6577,6 +6536,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Fill Load</description>
@@ -6591,15 +6551,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6617,6 +6577,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Fill CC</description>
@@ -6631,15 +6592,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6657,6 +6618,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Stop</description>
@@ -6671,15 +6633,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6697,6 +6659,7 @@ EXIST</text>
     </widget>
     <widget type="action_button" version="3.0.0">
       <name>EDM activeMessageButtonClass</name>
+      <class>DEFAULT_PV</class>
       <actions>
         <action type="write_pv">
           <description>Exchange Dewar</description>
@@ -6711,15 +6674,15 @@ EXIST</text>
       <width>150</width>
       <height>45</height>
       <font use_class="true">
-        <font family="Cantarell" style="BOLD" size="14.0">
+        <font family="Cantarell" style="REGULAR" size="14.0">
         </font>
       </font>
       <foreground_color use_class="true">
-        <color red="37" green="99" blue="235">
+        <color red="255" green="255" blue="255">
         </color>
       </foreground_color>
       <background_color use_class="true">
-        <color red="241" green="245" blue="249">
+        <color red="37" green="99" blue="235">
         </color>
       </background_color>
       <rules>
@@ -6738,6 +6701,7 @@ EXIST</text>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
+    <class>DEFAULT_PV</class>
     <actions>
       <action type="write_pv">
         <description>Warm Load</description>
@@ -6752,15 +6716,15 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
+      <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
     <rules>
@@ -6778,6 +6742,7 @@ EXIST</text>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
+    <class>DEFAULT_PV</class>
     <actions>
       <action type="write_pv">
         <description>Warm System</description>
@@ -6792,15 +6757,15 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
+      <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
     <rules>
@@ -6818,6 +6783,7 @@ EXIST</text>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
+    <class>DEFAULT_PV</class>
     <actions>
       <action type="write_pv">
         <description>Buffer Top Up</description>
@@ -6832,15 +6798,15 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
+      <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
     <rules>
@@ -6858,6 +6824,7 @@ EXIST</text>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
+    <class>DEFAULT_PV</class>
     <actions>
       <action type="write_pv">
         <description>Abort</description>
@@ -6872,15 +6839,15 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
+      <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
     <rules>
@@ -6898,6 +6865,7 @@ EXIST</text>
   </widget>
   <widget type="action_button" version="3.0.0">
     <name>EDM activeMessageButtonClass</name>
+    <class>DEFAULT_PV</class>
     <actions>
       <action type="write_pv">
         <description>OK</description>
@@ -6912,15 +6880,15 @@ EXIST</text>
     <width>150</width>
     <height>45</height>
     <font use_class="true">
-      <font family="Cantarell" style="BOLD" size="14.0">
+      <font family="Cantarell" style="REGULAR" size="14.0">
       </font>
     </font>
     <foreground_color use_class="true">
-      <color red="37" green="99" blue="235">
+      <color red="255" green="255" blue="255">
       </color>
     </foreground_color>
     <background_color use_class="true">
-      <color red="241" green="245" blue="249">
+      <color red="37" green="99" blue="235">
       </color>
     </background_color>
     <rules>
